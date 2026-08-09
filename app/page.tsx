@@ -12,6 +12,10 @@ import {
 
 type CategoryId = "mix" | "football" | "music" | "movies";
 type WorldCategoryId = Exclude<CategoryId, "mix">;
+type Theme = "light" | "dark";
+
+const THEME_STORAGE_KEY = "infer-iq-theme";
+let themeTransitionTimer: number | undefined;
 
 type Category = {
   id: CategoryId;
@@ -208,10 +212,139 @@ function MenuIcon({ open }: { open: boolean }) {
   );
 }
 
+function getStoredTheme() {
+  try {
+    const storedTheme = window.localStorage.getItem(THEME_STORAGE_KEY);
+    return storedTheme === "light" || storedTheme === "dark" ? storedTheme : null;
+  } catch {
+    return null;
+  }
+}
+
+function getActiveTheme(): Theme {
+  const documentTheme = document.documentElement.dataset.theme;
+
+  if (documentTheme === "light" || documentTheme === "dark") {
+    return documentTheme;
+  }
+
+  return window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+}
+
+function applyTheme(theme: Theme, animate = true) {
+  const root = document.documentElement;
+  const shouldAnimate = animate && !window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+  if (shouldAnimate) {
+    root.classList.add("theme-changing");
+    window.clearTimeout(themeTransitionTimer);
+    themeTransitionTimer = window.setTimeout(() => {
+      root.classList.remove("theme-changing");
+      themeTransitionTimer = undefined;
+    }, 360);
+  } else {
+    window.clearTimeout(themeTransitionTimer);
+    root.classList.remove("theme-changing");
+  }
+
+  root.dataset.theme = theme;
+  root.style.colorScheme = theme;
+}
+
+function ThemeToggle() {
+  const [theme, setTheme] = useState<Theme | null>(null);
+  const hasManualTheme = useRef(false);
+
+  useEffect(() => {
+    const systemTheme = window.matchMedia("(prefers-color-scheme: dark)");
+
+    const resolveTheme = () => {
+      const storedTheme = getStoredTheme();
+      hasManualTheme.current = Boolean(storedTheme);
+      return storedTheme ?? (systemTheme.matches ? "dark" : "light");
+    };
+
+    const handleSystemThemeChange = (event: MediaQueryListEvent) => {
+      if (hasManualTheme.current || getStoredTheme()) {
+        return;
+      }
+
+      const nextTheme = event.matches ? "dark" : "light";
+      applyTheme(nextTheme);
+      setTheme(nextTheme);
+    };
+
+    const handleStoredThemeChange = (event: StorageEvent) => {
+      if (event.key !== THEME_STORAGE_KEY && event.key !== null) {
+        return;
+      }
+
+      try {
+        if (event.storageArea && event.storageArea !== window.localStorage) {
+          return;
+        }
+      } catch {
+        return;
+      }
+
+      const nextTheme = resolveTheme();
+      applyTheme(nextTheme);
+      setTheme(nextTheme);
+    };
+
+    systemTheme.addEventListener("change", handleSystemThemeChange);
+    window.addEventListener("storage", handleStoredThemeChange);
+
+    const initialTheme = resolveTheme();
+
+    if (getActiveTheme() !== initialTheme) {
+      applyTheme(initialTheme, false);
+    }
+
+    setTheme(initialTheme);
+
+    return () => {
+      systemTheme.removeEventListener("change", handleSystemThemeChange);
+      window.removeEventListener("storage", handleStoredThemeChange);
+    };
+  }, []);
+
+  const toggleTheme = () => {
+    const nextTheme = getActiveTheme() === "dark" ? "light" : "dark";
+    hasManualTheme.current = true;
+    applyTheme(nextTheme);
+
+    try {
+      window.localStorage.setItem(THEME_STORAGE_KEY, nextTheme);
+    } catch {}
+
+    setTheme(nextTheme);
+  };
+
+  return (
+    <button
+      aria-label={theme
+        ? `${theme === "dark" ? "Dark" : "Light"} theme active. Switch to ${theme === "dark" ? "light" : "dark"} theme`
+        : undefined}
+      className="theme-toggle"
+      onClick={toggleTheme}
+      type="button"
+    >
+      <span className="theme-toggle__icons" aria-hidden="true">
+        <span className="theme-toggle__icon theme-toggle__icon--sun" />
+        <span className="theme-toggle__icon theme-toggle__icon--moon" />
+      </span>
+      <span className="theme-toggle__label theme-toggle__label--light">Light</span>
+      <span className="theme-toggle__label theme-toggle__label--dark">Dark</span>
+    </button>
+  );
+}
+
 function HeroWorld({ activeId }: { activeId: WorldCategoryId | null }) {
   return (
     <div className="hero-world" aria-hidden="true">
       <div className="hero-world__base" />
+      <div className="hero-world__lightwash" />
       {heroCategories.map((category) => (
         <div
           className={`hero-world__layer hero-world__layer--${category.id}`}
@@ -631,6 +764,8 @@ export default function Home() {
             ))}
           </nav>
 
+          <ThemeToggle />
+
           <a className="nav-play" href="#play">
             <span>Play now</span>
             <ArrowIcon />
@@ -649,9 +784,11 @@ export default function Home() {
         </div>
 
         <nav
+          aria-hidden={!menuOpen}
           aria-label="Mobile navigation"
           className={`mobile-nav ${menuOpen ? "mobile-nav--open" : ""}`}
           id="mobile-site-menu"
+          inert={!menuOpen}
         >
           {navItems.map((item) => (
             <a href={item.href} key={item.label} onClick={() => setMenuOpen(false)}>
