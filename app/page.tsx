@@ -1,6 +1,14 @@
 "use client";
 
-import { useState, type KeyboardEvent } from "react";
+import Image from "next/image";
+import {
+  useEffect,
+  useRef,
+  useState,
+  type CSSProperties,
+  type KeyboardEvent,
+  type PointerEvent as ReactPointerEvent,
+} from "react";
 
 type CategoryId = "mix" | "football" | "music" | "movies";
 type WorldCategoryId = Exclude<CategoryId, "mix">;
@@ -15,6 +23,16 @@ type Category = {
   confidenceNote: string;
   pool: string[];
   signal: string;
+};
+
+type HeroCategory = {
+  id: WorldCategoryId;
+  label: string;
+  index: string;
+  art: string;
+  clues: string[];
+  prediction: string;
+  confidence: string;
 };
 
 type Phase = {
@@ -73,6 +91,36 @@ const categories: Category[] = [
     confidenceNote: "Decision committed",
     pool: ["Films", "Actors", "Characters"],
     signal: "Frame / grain / final cut",
+  },
+];
+
+const heroCategories: HeroCategory[] = [
+  {
+    id: "football",
+    label: "Football",
+    index: "01",
+    art: "/hero/football-card.webp",
+    clues: ["European", "Won continental silverware", "Founded before 1900"],
+    prediction: "???",
+    confidence: "60% SURE",
+  },
+  {
+    id: "music",
+    label: "Music",
+    index: "02",
+    art: "/hero/music-card.webp",
+    clues: ["Debuted after 2010", "Award winner", "African artist"],
+    prediction: "???",
+    confidence: "80% SURE",
+  },
+  {
+    id: "movies",
+    label: "Movies",
+    index: "03",
+    art: "/hero/movies-card.webp",
+    clues: ["Released after 2015", "Award-winning", "Based on a true story"],
+    prediction: "???",
+    confidence: "70% SURE",
   },
 ];
 
@@ -160,67 +208,339 @@ function MenuIcon({ open }: { open: boolean }) {
   );
 }
 
-function CategorySelector({
-  activeCategory,
-  onSelect,
-}: {
-  activeCategory: CategoryId;
-  onSelect: (id: CategoryId) => void;
-}) {
+function HeroWorld({ activeId }: { activeId: WorldCategoryId | null }) {
   return (
-    <div className="category-selector" aria-label="Choose a knowledge world">
-      {categories.map((category) => (
-        <button
-          aria-pressed={activeCategory === category.id}
-          className="category-selector__button"
+    <div className="hero-world" aria-hidden="true">
+      <div className="hero-world__base" />
+      {heroCategories.map((category) => (
+        <div
+          className={`hero-world__layer hero-world__layer--${category.id}`}
+          data-state={activeId === category.id ? "active" : activeId === null ? "mix" : "hidden"}
           key={category.id}
-          onClick={() => onSelect(category.id)}
-          type="button"
         >
-          <span className="category-selector__index">{category.index}</span>
-          <span>{category.label}</span>
-        </button>
+          <span />
+          <span />
+          <span />
+          <span />
+        </div>
       ))}
+      <div className="hero-world__vignette" />
+      <div className="hero-world__grain" />
     </div>
   );
 }
 
-function HeroScene({ active }: { active: Category }) {
+function CardBackMotif({ id }: { id: WorldCategoryId }) {
   return (
-    <div className="hero-scene" key={active.id} aria-hidden="true">
-      <div className="scene-void" />
-      <div className="scene-halo scene-halo--one" />
-      <div className="scene-halo scene-halo--two" />
-      <div className="scene-grid" />
-      <div className="scene-beam scene-beam--left" />
-      <div className="scene-beam scene-beam--right" />
-      <div className="scene-film-frame" />
-      <div className="scene-field-lines" />
-      <div className="scene-soundwave">
-        <span />
-        <span />
-        <span />
-        <span />
-        <span />
-        <span />
-        <span />
-      </div>
-      <div className="cipher-prism">
-        <span className="prism-facet prism-facet--one" />
-        <span className="prism-facet prism-facet--two" />
-        <span className="prism-facet prism-facet--three" />
-        <span className="prism-facet prism-facet--four" />
-        <span className="prism-seal" />
-        <span className="prism-glint" />
-      </div>
-      <div className="scene-orbit scene-orbit--one" />
-      <div className="scene-orbit scene-orbit--two" />
-      <div className="scene-shard scene-shard--one" />
-      <div className="scene-shard scene-shard--two" />
-      <div className="scene-shard scene-shard--three" />
-      <div className="scene-floor" />
-      <div className="scene-noise" />
+    <div className={`card-motif card-motif--${id}`} aria-hidden="true">
+      <span />
+      <span />
+      <span />
+      <span />
+      <span />
     </div>
+  );
+}
+
+function HeroGameplay({ activeId }: { activeId: WorldCategoryId | null }) {
+  return (
+    <div className="hero-gameplay">
+      {heroCategories.map((category) => {
+        const isActive = activeId === category.id;
+
+        return (
+          <div
+            aria-hidden={!isActive}
+            className="hero-gameplay__panel"
+            data-state={isActive ? "active" : "hidden"}
+            id={`hero-gameplay-${category.id}`}
+            key={category.id}
+          >
+            <div className="hero-clues">
+              <span className="hero-clues__label">Clue signal / {category.index}</span>
+              <ul>
+                {category.clues.map((clue) => (
+                  <li key={clue}><i />{clue}</li>
+                ))}
+              </ul>
+            </div>
+            <div className="hero-prediction">
+              <span>Prediction</span>
+              <strong>{category.prediction}</strong>
+              <em>· {category.confidence}</em>
+            </div>
+          </div>
+        );
+      })}
+    </div>
+  );
+}
+
+function fluidOffset(value: number) {
+  if (value === 0) {
+    return "0px";
+  }
+
+  const absolute = Math.abs(value);
+  const minimum = Math.round(absolute * 0.42);
+  const fluid = (absolute / 14.4).toFixed(2);
+  const responsiveValue = `clamp(${minimum}px, ${fluid}vw, ${absolute}px)`;
+
+  return value < 0 ? `calc(0px - ${responsiveValue})` : responsiveValue;
+}
+
+function HeroExperience() {
+  const [selectedId, setSelectedId] = useState<WorldCategoryId | null>(null);
+  const [previewId, setPreviewId] = useState<WorldCategoryId | null>(null);
+  const hoverTimerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
+  const hoverCandidateRef = useRef<WorldCategoryId | null>(null);
+  const cardRefs = useRef<Array<HTMLButtonElement | null>>([]);
+  const activeId = previewId ?? selectedId;
+  const activeCard = heroCategories.find((category) => category.id === activeId) ?? null;
+  const activeIndex = heroCategories.findIndex((category) => category.id === activeId);
+
+  useEffect(() => {
+    return () => {
+      if (hoverTimerRef.current) {
+        clearTimeout(hoverTimerRef.current);
+      }
+    };
+  }, []);
+
+  const clearHoverTimer = () => {
+    if (hoverTimerRef.current) {
+      clearTimeout(hoverTimerRef.current);
+      hoverTimerRef.current = null;
+    }
+  };
+
+  const previewCardWithIntent = (
+    id: WorldCategoryId,
+    event: ReactPointerEvent<HTMLButtonElement>,
+  ) => {
+    if (event.pointerType !== "mouse" || hoverCandidateRef.current === id) {
+      return;
+    }
+
+    hoverCandidateRef.current = id;
+    clearHoverTimer();
+    hoverTimerRef.current = setTimeout(() => {
+      setPreviewId(id);
+      hoverTimerRef.current = null;
+    }, 150);
+  };
+
+  const clearPreview = () => {
+    clearHoverTimer();
+    hoverCandidateRef.current = null;
+    setPreviewId(null);
+  };
+
+  const selectCard = (id: WorldCategoryId) => {
+    clearPreview();
+    setSelectedId((current) => current === id ? null : id);
+  };
+
+  const handleCardKeyDown = (
+    event: KeyboardEvent<HTMLButtonElement>,
+    index: number,
+  ) => {
+    let nextIndex = index;
+
+    if (event.key === "Enter" || event.key === " ") {
+      event.preventDefault();
+      selectCard(heroCategories[index].id);
+      return;
+    }
+
+    if (event.key === "ArrowRight" || event.key === "ArrowDown") {
+      nextIndex = (index + 1) % heroCategories.length;
+    }
+
+    if (event.key === "ArrowLeft" || event.key === "ArrowUp") {
+      nextIndex = (index - 1 + heroCategories.length) % heroCategories.length;
+    }
+
+    if (event.key === "Home") {
+      nextIndex = 0;
+    }
+
+    if (event.key === "End") {
+      nextIndex = heroCategories.length - 1;
+    }
+
+    if (event.key === "Escape") {
+      event.preventDefault();
+      clearPreview();
+      setSelectedId(null);
+      return;
+    }
+
+    if (nextIndex === index) {
+      return;
+    }
+
+    event.preventDefault();
+    const nextCard = heroCategories[nextIndex];
+    setPreviewId(nextCard.id);
+    cardRefs.current[nextIndex]?.focus();
+  };
+
+  const getCardStyle = (index: number) => {
+    const center = index - (heroCategories.length - 1) / 2;
+    let x = center * 140;
+    let y = Math.abs(center) * 20;
+    let rotate = center * 10;
+    let scale = 1 - Math.abs(center) * 0.035;
+    let zIndex = 10 - Math.abs(center);
+
+    if (activeIndex >= 0) {
+      const distance = index - activeIndex;
+
+      if (distance === 0) {
+        x = 0;
+        y = -8;
+        rotate = 0;
+        scale = 1.075;
+        zIndex = 20;
+      } else {
+        const absoluteDistance = Math.abs(distance);
+        x = Math.sign(distance) * (138 + (absoluteDistance - 1) * 67);
+        y = 30 + absoluteDistance * 8;
+        rotate = Math.sign(distance) * (8 + absoluteDistance * 2.5);
+        scale = 0.88 - (absoluteDistance - 1) * 0.035;
+        zIndex = 11 - absoluteDistance;
+      }
+    }
+
+    return {
+      "--deck-x": fluidOffset(x),
+      "--deck-y": `${y}px`,
+      "--deck-rotate": `${rotate}deg`,
+      "--deck-card-scale": scale,
+      "--deck-z": zIndex,
+    } as CSSProperties;
+  };
+
+  return (
+    <section className={`hero hero--${activeId ?? "mix"}`} id="play" aria-labelledby="hero-title">
+      <div className="hero-shell">
+        <HeroWorld activeId={activeId} />
+
+        <div className="hero-stage">
+          <div className="hero-deck-meta" aria-hidden="true">
+            <span>Infer-IQ / Category deck</span>
+            <span>{activeCard?.index ?? "00"} / 03</span>
+          </div>
+
+          <div
+            aria-label="Choose a category card"
+            className="hero-deck"
+            onBlur={(event) => {
+              if (!event.currentTarget.contains(event.relatedTarget)) {
+                clearPreview();
+              }
+            }}
+            onPointerLeave={(event) => {
+              if (event.pointerType === "mouse") {
+                clearPreview();
+              }
+            }}
+            role="group"
+          >
+            {heroCategories.map((category, index) => {
+              const isActive = activeId === category.id;
+              const isSelected = selectedId === category.id;
+
+              return (
+                <div
+                  className="hero-card-slot"
+                  data-state={isActive ? "active" : activeId ? "receded" : "stacked"}
+                  key={category.id}
+                  style={getCardStyle(index)}
+                >
+                  <button
+                    aria-describedby={isActive ? `hero-gameplay-${category.id}` : undefined}
+                    aria-label={`${category.label} card${isSelected ? ", selected" : ", select to reveal"}`}
+                    aria-pressed={isSelected}
+                    className={`hero-card hero-card--${category.id}`}
+                    onClick={() => selectCard(category.id)}
+                    onFocus={(event) => {
+                      if (event.currentTarget.matches(":focus-visible")) {
+                        setPreviewId(category.id);
+                      }
+                    }}
+                    onKeyDown={(event) => handleCardKeyDown(event, index)}
+                    onPointerMove={(event) => previewCardWithIntent(category.id, event)}
+                    ref={(element) => { cardRefs.current[index] = element; }}
+                    type="button"
+                  >
+                    <span className="hero-card__flipper">
+                      <span className="hero-card__face hero-card__back">
+                        <span className="hero-card__edge" />
+                        <span className="hero-card__topline">
+                          <span>Infer-IQ</span>
+                          <span>{category.index}</span>
+                        </span>
+                        <CardBackMotif id={category.id} />
+                        <span className="hero-card__category">{category.label}</span>
+                      </span>
+
+                      <span className="hero-card__face hero-card__front">
+                        <Image
+                          alt=""
+                          fill
+                          priority={category.id === "football"}
+                          sizes="(max-width: 740px) 148px, (max-width: 1100px) 22vw, 252px"
+                          src={category.art}
+                        />
+                        <span className="hero-card__front-shade" />
+                        <span className="hero-card__frontline">
+                          <span>Infer-IQ / {category.index}</span>
+                          <strong>{category.label}</strong>
+                        </span>
+                      </span>
+                    </span>
+                  </button>
+                </div>
+              );
+            })}
+
+            <HeroGameplay activeId={activeId} />
+          </div>
+
+          <div className="hero-message">
+            <h1
+              aria-label={activeCard
+                ? `${activeCard.label}. Read the clues. Control what you reveal. Lock your prediction before everyone else.`
+                : "How sure are you?"}
+              id="hero-title"
+            >
+              <span aria-hidden="true" className="hero-message__default" data-state={activeId ? "hidden" : "active"}>
+                HOW SURE ARE YOU?
+              </span>
+              <span aria-hidden="true" className="hero-message__active" data-state={activeId ? "active" : "hidden"}>
+                <small>{activeCard?.label ?? "Category"}</small>
+                <span>Read the clues. Control what you reveal. Lock your prediction before everyone else.</span>
+              </span>
+            </h1>
+          </div>
+
+          <div className="hero-actions">
+            <a className="hero-cta hero-cta--primary" href="#how-it-works">
+              <span>Play now</span><ArrowIcon />
+            </a>
+            <a className="hero-cta hero-cta--secondary" href="#match-preview">
+              <span>View demo</span><ArrowIcon />
+            </a>
+          </div>
+        </div>
+
+        <span className="sr-only" aria-live="polite">
+          {selectedId ? `${heroCategories.find((category) => category.id === selectedId)?.label} card selected.` : ""}
+        </span>
+      </div>
+    </section>
   );
 }
 
@@ -260,16 +580,10 @@ function PhaseVisual({ phaseIndex, phase }: { phaseIndex: number; phase: Phase }
 }
 
 export default function Home() {
-  const [activeCategory, setActiveCategory] = useState<CategoryId>("mix");
   const [activeWorld, setActiveWorld] = useState<WorldCategoryId>("football");
   const [activePhase, setActivePhase] = useState(0);
   const [menuOpen, setMenuOpen] = useState(false);
-  const active = categories.find((category) => category.id === activeCategory) ?? categories[0];
   const world = worldCategories.find((category) => category.id === activeWorld) ?? worldCategories[0];
-
-  const selectCategory = (id: CategoryId) => {
-    setActiveCategory(id);
-  };
 
   const handlePhaseKeyDown = (
     event: KeyboardEvent<HTMLButtonElement>,
@@ -349,50 +663,7 @@ export default function Home() {
       </header>
 
       <main>
-        <section className={`hero hero--${active.id}`} id="play" aria-labelledby="hero-title">
-          <div className="hero-shell">
-            <HeroScene active={active} />
-            <div className="hero-content">
-              <p className="eyebrow"><span /> Infer-IQ / Competitive deduction</p>
-              <h1 id="hero-title">HOW SURE<br />ARE YOU?</h1>
-              <p className="hero-copy">
-                Read the clues. Control what you reveal. Lock your prediction before everyone else.
-              </p>
-              <a className="button button--primary" href="#how-it-works">
-                Play now <ArrowIcon />
-              </a>
-            </div>
-
-            <div className="hero-interface">
-              <div className="hero-interface__signal">
-                <span className="signal-dot" />
-                <span>{active.signal}</span>
-              </div>
-              <div className="hero-interface__count">{active.index} / 03</div>
-            </div>
-
-            <div className="hero-clue-field" key={`${active.id}-clues`} aria-label={`${active.label} example clues`}>
-              {active.clues.map((clue, index) => (
-                <span className={`clue-chip clue-chip--${index + 1}`} key={clue}>
-                  <i />
-                  {clue}
-                </span>
-              ))}
-            </div>
-
-            <div className="hero-confidence" key={`${active.id}-confidence`}>
-              <span className="hero-confidence__label">Private belief</span>
-              <strong>{active.confidence}</strong>
-              <span className="hero-confidence__line"><i />{active.confidenceNote}</span>
-            </div>
-
-            <div className="hero-selector-wrap">
-              <span className="selector-label">Focus the signal</span>
-              <CategorySelector activeCategory={activeCategory} onSelect={selectCategory} />
-            </div>
-            <span className="sr-only" aria-live="polite">{active.label} world selected. {active.descriptor}</span>
-          </div>
-        </section>
+        <HeroExperience />
 
         <section className="metrics" aria-label="Infer-IQ product facts">
           <div className="section-frame metrics__inner">
@@ -583,7 +854,7 @@ export default function Home() {
           </article>
         </section>
 
-        <section className="match-preview section-frame" aria-labelledby="preview-title">
+        <section className="match-preview section-frame" id="match-preview" aria-labelledby="preview-title">
           <div className="match-preview__heading">
             <p className="eyebrow"><span /> A room in progress</p>
             <h2 id="preview-title">Read the room<br />before it reads you.</h2>
