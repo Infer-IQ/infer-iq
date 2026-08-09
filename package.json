@@ -12,7 +12,7 @@
   "dependencies": {
     "@fontsource-variable/bodoni-moda": "^5.2.6",
     "@fontsource-variable/manrope": "^5.2.6",
-    "next": "15.5.4",
+    "next": "15.5.18",
     "react": "19.1.0",
     "react-dom": "19.1.0"
   },
@@ -22,7 +22,7 @@
     "@types/react": "^19.1.8",
     "@types/react-dom": "^19.1.6",
     "eslint": "^9.33.0",
-    "eslint-config-next": "15.5.4",
+    "eslint-config-next": "15.5.18",
     "typescript": "^5.8.3"
   }
 }
