@@ -839,6 +839,8 @@ a[href] {
 }
 
 .hero-card-slot {
+  --deck-state-y: 0px;
+  --deck-state-scale: 1;
   position: absolute;
   z-index: var(--deck-z);
   top: 50%;
@@ -846,22 +848,24 @@ a[href] {
   transform:
     translate(-50%, -50%)
     translateX(var(--deck-x))
-    translateY(var(--deck-y))
+    translateY(calc(var(--deck-y) + var(--deck-state-y)))
     rotate(var(--deck-rotate))
-    scale(var(--deck-card-scale));
+    scale(var(--deck-card-scale))
+    scale(var(--deck-state-scale));
   opacity: 1;
-  transition:
-    filter 360ms cubic-bezier(0.22, 1, 0.36, 1),
-    transform 420ms cubic-bezier(0.22, 1, 0.36, 1);
+  transition: filter 520ms ease, transform 690ms cubic-bezier(0.18, 0.76, 0.2, 1);
   will-change: transform;
 }
 
 .hero-card-slot[data-state="receded"] {
-  filter: saturate(0.92) brightness(0.94);
+  filter: none;
   opacity: 1;
 }
 
 .hero-card-slot[data-state="active"] {
+  --deck-state-y: -9px;
+  --deck-state-scale: 1.045;
+  z-index: 20;
   filter: saturate(1.03) brightness(1.04);
   opacity: 1;
 }
@@ -876,7 +880,7 @@ a[href] {
   color: var(--card-ink);
   text-align: left;
   transform: translate3d(0, 0, 0);
-  transition: transform 320ms cubic-bezier(0.22, 1, 0.36, 1);
+  transition: transform 220ms ease;
 }
 
 .hero-card:hover {
@@ -898,7 +902,7 @@ a[href] {
   width: 100%;
   height: 100%;
   transform-style: preserve-3d;
-  transition: transform 420ms cubic-bezier(0.22, 1, 0.36, 1);
+  transition: transform 720ms cubic-bezier(0.18, 0.72, 0.2, 1);
   will-change: transform;
 }
 

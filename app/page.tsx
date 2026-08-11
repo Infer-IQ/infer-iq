@@ -430,7 +430,6 @@ function HeroExperience() {
   const cardRefs = useRef<Array<HTMLButtonElement | null>>([]);
   const activeId = previewId ?? selectedId;
   const activeCard = heroCategories.find((category) => category.id === activeId) ?? null;
-  const activeIndex = heroCategories.findIndex((category) => category.id === activeId);
 
   useEffect(() => {
     return () => {
@@ -521,32 +520,11 @@ function HeroExperience() {
 
   const getCardStyle = (index: number) => {
     const center = index - (heroCategories.length - 1) / 2;
-    let x = center * 168;
-    let y = Math.abs(center) * 24;
-    let rotate = center * 9;
-    let scale = center === 0 ? 1.04 : 0.965;
-    let zIndex = center === 0 ? 12 : 10;
-
-    if (activeIndex >= 0) {
-      if (index === activeIndex) {
-        x = 0;
-        y = -6;
-        rotate = 0;
-        scale = 1.11;
-        zIndex = 20;
-      } else {
-        const recededIndices = heroCategories
-          .map((_, categoryIndex) => categoryIndex)
-          .filter((categoryIndex) => categoryIndex !== activeIndex);
-        const side = recededIndices[0] === index ? -1 : 1;
-
-        x = side * 190;
-        y = 34;
-        rotate = side * 10;
-        scale = 0.91;
-        zIndex = 10;
-      }
-    }
+    const x = center * 168;
+    const y = Math.abs(center) * 24;
+    const rotate = center * 9;
+    const scale = center === 0 ? 1.04 : 0.965;
+    const zIndex = center === 0 ? 12 : 10;
 
     return {
       "--deck-x": fluidOffset(x),
