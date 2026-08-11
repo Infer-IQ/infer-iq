@@ -233,7 +233,12 @@ function getActiveTheme(): Theme {
 
 function applyTheme(theme: Theme, animate = true) {
   const root = document.documentElement;
-  const shouldAnimate = animate && !window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const requiresStableThemeSwitch = window.matchMedia(
+    "(max-width: 740px), (hover: none), (pointer: coarse)",
+  ).matches;
+  const shouldAnimate = animate
+    && !requiresStableThemeSwitch
+    && !window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
   if (shouldAnimate) {
     root.classList.add("theme-changing");

@@ -2924,6 +2924,28 @@ a[href] {
   transition: color 240ms ease;
 }
 
+@media (max-width: 740px), (hover: none), (pointer: coarse) {
+  .theme-changing,
+  .theme-changing body,
+  .theme-changing .nav-shell,
+  .theme-changing .hero-shell,
+  .theme-changing .hero-world__base,
+  .theme-changing .hero-world__lightwash,
+  .theme-changing .hero-world__vignette,
+  .theme-changing .hero-card__face,
+  .theme-changing .hero-clues li,
+  .theme-changing .hero-prediction,
+  .theme-changing .phase-experience,
+  .theme-changing .phase-visual,
+  .theme-changing .worlds,
+  .theme-changing .worlds-layout,
+  .theme-changing .profile-card,
+  .theme-changing .room-demo,
+  .theme-changing .final-cta {
+    transition: none;
+  }
+}
+
 /* Tablet */
 @media (max-width: 960px) {
   .hero-stage {
