@@ -1,7 +1,13 @@
 import type { Metadata } from "next";
-import "@fontsource-variable/bodoni-moda";
+import { Manrope } from "next/font/google";
 import "@fontsource-variable/manrope";
 import "./globals.css";
+
+const manrope = Manrope({
+  display: "swap",
+  subsets: ["latin"],
+  variable: "--font-manrope",
+});
 
 const themeBootScript = `
   (function () {
@@ -33,7 +39,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" suppressHydrationWarning>
+    <html className={manrope.variable} lang="en" suppressHydrationWarning>
       <head>
         <script dangerouslySetInnerHTML={{ __html: themeBootScript }} />
       </head>

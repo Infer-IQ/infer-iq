@@ -100,15 +100,6 @@ const categories: Category[] = [
 
 const heroCategories: HeroCategory[] = [
   {
-    id: "football",
-    label: "Football",
-    index: "01",
-    art: "/hero/football-card.webp",
-    clues: ["European", "Won continental silverware", "Founded before 1900"],
-    prediction: "???",
-    confidence: "60% SURE",
-  },
-  {
     id: "music",
     label: "Music",
     index: "02",
@@ -116,6 +107,15 @@ const heroCategories: HeroCategory[] = [
     clues: ["Debuted after 2010", "Award winner", "African artist"],
     prediction: "???",
     confidence: "80% SURE",
+  },
+  {
+    id: "football",
+    label: "Football",
+    index: "01",
+    art: "/hero/football-card.webp",
+    clues: ["European", "Won continental silverware", "Founded before 1900"],
+    prediction: "???",
+    confidence: "60% SURE",
   },
   {
     id: "movies",
@@ -521,28 +521,30 @@ function HeroExperience() {
 
   const getCardStyle = (index: number) => {
     const center = index - (heroCategories.length - 1) / 2;
-    let x = center * 140;
-    let y = Math.abs(center) * 20;
-    let rotate = center * 10;
-    let scale = 1 - Math.abs(center) * 0.035;
-    let zIndex = 10 - Math.abs(center);
+    let x = center * 168;
+    let y = Math.abs(center) * 24;
+    let rotate = center * 9;
+    let scale = center === 0 ? 1.04 : 0.965;
+    let zIndex = center === 0 ? 12 : 10;
 
     if (activeIndex >= 0) {
-      const distance = index - activeIndex;
-
-      if (distance === 0) {
+      if (index === activeIndex) {
         x = 0;
-        y = -8;
+        y = -6;
         rotate = 0;
-        scale = 1.075;
+        scale = 1.11;
         zIndex = 20;
       } else {
-        const absoluteDistance = Math.abs(distance);
-        x = Math.sign(distance) * (138 + (absoluteDistance - 1) * 67);
-        y = 30 + absoluteDistance * 8;
-        rotate = Math.sign(distance) * (8 + absoluteDistance * 2.5);
-        scale = 0.88 - (absoluteDistance - 1) * 0.035;
-        zIndex = 11 - absoluteDistance;
+        const recededIndices = heroCategories
+          .map((_, categoryIndex) => categoryIndex)
+          .filter((categoryIndex) => categoryIndex !== activeIndex);
+        const side = recededIndices[0] === index ? -1 : 1;
+
+        x = side * 190;
+        y = 34;
+        rotate = side * 10;
+        scale = 0.91;
+        zIndex = 10;
       }
     }
 
@@ -623,8 +625,8 @@ function HeroExperience() {
                         <Image
                           alt=""
                           fill
-                          priority={category.id === "football"}
-                          sizes="(max-width: 740px) 148px, (max-width: 1100px) 22vw, 252px"
+                          priority
+                          sizes="(max-width: 740px) 148px, (max-width: 1100px) 22.5vw, 288px"
                           src={category.art}
                         />
                         <span className="hero-card__front-shade" />
@@ -717,6 +719,7 @@ export default function Home() {
   const [activePhase, setActivePhase] = useState(0);
   const [menuOpen, setMenuOpen] = useState(false);
   const world = worldCategories.find((category) => category.id === activeWorld) ?? worldCategories[0];
+  const worldCard = heroCategories.find((category) => category.id === activeWorld) ?? heroCategories[1];
 
   const handlePhaseKeyDown = (
     event: KeyboardEvent<HTMLButtonElement>,
@@ -916,8 +919,23 @@ export default function Home() {
                   <span className="world-inspector__pulse"><i /> Live possibilities</span>
                 </div>
                 <div className="world-inspector__body">
-                  <div className="world-inspector__sigil" aria-hidden="true">
-                    <span /><span /><span />
+                  <div className="world-inspector__portal" aria-hidden="true">
+                    <div
+                      className={`world-inspector__card world-inspector__card--${worldCard.id}`}
+                      key={worldCard.id}
+                    >
+                      <Image
+                        alt=""
+                        fill
+                        sizes="(max-width: 740px) 112px, 180px"
+                        src={worldCard.art}
+                      />
+                      <span className="world-inspector__card-shade" />
+                      <span className="world-inspector__card-meta">
+                        <span>Infer-IQ / {worldCard.index}</span>
+                        <strong>{worldCard.label}</strong>
+                      </span>
+                    </div>
                   </div>
                   <div>
                     <p className="world-inspector__label">{world.label}</p>
