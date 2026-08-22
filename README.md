@@ -1,8 +1,8 @@
-# Infer-IQ landing page
+# Infer-IQ
 
-An original, responsive marketing landing page for Infer-IQ. It is intentionally
-game-first and uses no wallet, payments, blockchain, or third-party production
-media.
+Infer-IQ includes the original responsive marketing page plus the Milestone 1
+game-room and match-state foundation. The prototype is intentionally game-first
+and uses no wallet, payments, blockchain, or third-party production media.
 
 ## Run locally
 
@@ -13,11 +13,20 @@ npm run dev
 
 Then open `http://localhost:3000`.
 
+Prototype routes:
+
+- `/play` — create a three-player Football room
+- `/play/room/[roomId]` — lobby, private player view, and state-machine debug UI
+
+The room and match repositories are process-local prototype storage. Domain
+logic lives under `src/game` and does not depend on that storage implementation.
+
 ## Checks
 
 ```bash
 npm run lint
 npm run typecheck
+npm test
 npm run build
 ```
 

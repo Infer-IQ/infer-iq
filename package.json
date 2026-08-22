@@ -2,12 +2,14 @@
   "name": "infer-iq-landing-page",
   "version": "0.1.0",
   "private": true,
+  "type": "module",
   "scripts": {
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
     "lint": "eslint . --max-warnings=0",
-    "typecheck": "tsc --noEmit"
+    "typecheck": "tsc --noEmit",
+    "test": "node --test --experimental-strip-types src/game/tests/room.test.ts src/game/tests/match.test.ts src/game/tests/privacy.test.ts"
   },
   "dependencies": {
     "@fontsource-variable/bodoni-moda": "^5.2.6",
