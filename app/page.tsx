@@ -1,6 +1,7 @@
 "use client";
 
 import Image from "next/image";
+import Link from "next/link";
 import {
   useEffect,
   useRef,
@@ -645,9 +646,9 @@ function HeroExperience() {
           </div>
 
           <div className="hero-actions">
-            <a className="hero-cta hero-cta--primary" href="#how-it-works">
+            <Link className="hero-cta hero-cta--primary" href="/play">
               <span>Play now</span><ArrowIcon />
-            </a>
+            </Link>
             <a className="hero-cta hero-cta--secondary" href="#match-preview">
               <span>View demo</span><ArrowIcon />
             </a>
@@ -752,10 +753,10 @@ export default function Home() {
 
           <ThemeToggle />
 
-          <a className="nav-play" href="#play">
+          <Link className="nav-play" href="/play">
             <span>Play now</span>
             <ArrowIcon />
-          </a>
+          </Link>
 
           <button
             aria-controls="mobile-site-menu"
@@ -1030,7 +1031,7 @@ export default function Home() {
           <div className="final-cta__content section-frame">
             <p className="eyebrow"><span /> The next signal is yours</p>
             <h2 id="final-title">Think you&apos;ve<br /><em>figured it out?</em></h2>
-            <a className="button button--light" href="#play">Play now <ArrowIcon /></a>
+            <Link className="button button--light" href="/play">Play now <ArrowIcon /></Link>
           </div>
         </section>
       </main>
