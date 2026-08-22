@@ -3,6 +3,8 @@
 import { useRouter } from "next/navigation";
 import { useState } from "react";
 
+import { usePrepareRoomNavigation } from "@/src/navigation/app-shell";
+
 import { createPrototypeRoom } from "./game-api";
 import styles from "./game-room.module.css";
 
@@ -10,6 +12,7 @@ const PROTOTYPE_HOST_NAME = "Joseph";
 
 export function PlayEntry() {
   const router = useRouter();
+  const prepareRoomNavigation = usePrepareRoomNavigation();
   const [isCreating, setIsCreating] = useState(false);
   const [error, setError] = useState<string | null>(null);
 
@@ -19,6 +22,7 @@ export function PlayEntry() {
 
     try {
       const snapshot = await createPrototypeRoom(PROTOTYPE_HOST_NAME);
+      prepareRoomNavigation(snapshot.room.id);
       router.push(`/play/room/${snapshot.room.id}`);
     } catch (caughtError) {
       setError(caughtError instanceof Error ? caughtError.message : "Room creation failed.");

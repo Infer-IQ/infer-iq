@@ -1,6 +1,9 @@
 import type { Metadata } from "next";
 import { Manrope } from "next/font/google";
 import "@fontsource-variable/manrope";
+
+import { AppShell } from "@/src/navigation/app-shell";
+
 import "./globals.css";
 
 const manrope = Manrope({
@@ -39,11 +42,16 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html className={manrope.variable} lang="en" suppressHydrationWarning>
+    <html
+      className={manrope.variable}
+      data-scroll-behavior="smooth"
+      lang="en"
+      suppressHydrationWarning
+    >
       <head>
         <script dangerouslySetInnerHTML={{ __html: themeBootScript }} />
       </head>
-      <body>{children}</body>
+      <body><AppShell>{children}</AppShell></body>
     </html>
   );
 }

@@ -13,10 +13,6 @@ import {
 
 type CategoryId = "mix" | "football" | "music" | "movies";
 type WorldCategoryId = Exclude<CategoryId, "mix">;
-type Theme = "light" | "dark";
-
-const THEME_STORAGE_KEY = "infer-iq-theme";
-let themeTransitionTimer: number | undefined;
 
 type Category = {
   id: CategoryId;
@@ -167,13 +163,6 @@ const phases: Phase[] = [
   },
 ];
 
-const navItems = [
-  { label: "Play", href: "#play" },
-  { label: "How It Works", href: "#how-it-works" },
-  { label: "Leaderboard", href: "#profile" },
-  { label: "Sign In", href: "#sign-in" },
-];
-
 const worldCategories = categories.filter(
   (category): category is Category & { id: WorldCategoryId } => category.id !== "mix",
 );
@@ -198,151 +187,6 @@ function Mark() {
       <path d="M15 8.4v13.2M9.3 11.7l11.4 6.6M20.7 11.7 9.3 18.3" stroke="currentColor" strokeWidth="1" />
       <circle cx="15" cy="15" r="2.3" fill="currentColor" />
     </svg>
-  );
-}
-
-function MenuIcon({ open }: { open: boolean }) {
-  return (
-    <svg aria-hidden="true" fill="none" viewBox="0 0 24 24">
-      {open ? (
-        <path d="m6 6 12 12M18 6 6 18" stroke="currentColor" strokeWidth="1.7" />
-      ) : (
-        <path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" strokeWidth="1.7" />
-      )}
-    </svg>
-  );
-}
-
-function getStoredTheme() {
-  try {
-    const storedTheme = window.localStorage.getItem(THEME_STORAGE_KEY);
-    return storedTheme === "light" || storedTheme === "dark" ? storedTheme : null;
-  } catch {
-    return null;
-  }
-}
-
-function getActiveTheme(): Theme {
-  const documentTheme = document.documentElement.dataset.theme;
-
-  if (documentTheme === "light" || documentTheme === "dark") {
-    return documentTheme;
-  }
-
-  return window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
-}
-
-function applyTheme(theme: Theme, animate = true) {
-  const root = document.documentElement;
-  const requiresStableThemeSwitch = window.matchMedia(
-    "(max-width: 740px), (hover: none), (pointer: coarse)",
-  ).matches;
-  const shouldAnimate = animate
-    && !requiresStableThemeSwitch
-    && !window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-
-  if (shouldAnimate) {
-    root.classList.add("theme-changing");
-    window.clearTimeout(themeTransitionTimer);
-    themeTransitionTimer = window.setTimeout(() => {
-      root.classList.remove("theme-changing");
-      themeTransitionTimer = undefined;
-    }, 360);
-  } else {
-    window.clearTimeout(themeTransitionTimer);
-    root.classList.remove("theme-changing");
-  }
-
-  root.dataset.theme = theme;
-  root.style.colorScheme = theme;
-}
-
-function ThemeToggle() {
-  const [theme, setTheme] = useState<Theme | null>(null);
-  const hasManualTheme = useRef(false);
-
-  useEffect(() => {
-    const systemTheme = window.matchMedia("(prefers-color-scheme: dark)");
-
-    const resolveTheme = () => {
-      const storedTheme = getStoredTheme();
-      hasManualTheme.current = Boolean(storedTheme);
-      return storedTheme ?? (systemTheme.matches ? "dark" : "light");
-    };
-
-    const handleSystemThemeChange = (event: MediaQueryListEvent) => {
-      if (hasManualTheme.current || getStoredTheme()) {
-        return;
-      }
-
-      const nextTheme = event.matches ? "dark" : "light";
-      applyTheme(nextTheme);
-      setTheme(nextTheme);
-    };
-
-    const handleStoredThemeChange = (event: StorageEvent) => {
-      if (event.key !== THEME_STORAGE_KEY && event.key !== null) {
-        return;
-      }
-
-      try {
-        if (event.storageArea && event.storageArea !== window.localStorage) {
-          return;
-        }
-      } catch {
-        return;
-      }
-
-      const nextTheme = resolveTheme();
-      applyTheme(nextTheme);
-      setTheme(nextTheme);
-    };
-
-    systemTheme.addEventListener("change", handleSystemThemeChange);
-    window.addEventListener("storage", handleStoredThemeChange);
-
-    const initialTheme = resolveTheme();
-
-    if (getActiveTheme() !== initialTheme) {
-      applyTheme(initialTheme, false);
-    }
-
-    setTheme(initialTheme);
-
-    return () => {
-      systemTheme.removeEventListener("change", handleSystemThemeChange);
-      window.removeEventListener("storage", handleStoredThemeChange);
-    };
-  }, []);
-
-  const toggleTheme = () => {
-    const nextTheme = getActiveTheme() === "dark" ? "light" : "dark";
-    hasManualTheme.current = true;
-    applyTheme(nextTheme);
-
-    try {
-      window.localStorage.setItem(THEME_STORAGE_KEY, nextTheme);
-    } catch {}
-
-    setTheme(nextTheme);
-  };
-
-  return (
-    <button
-      aria-label={theme
-        ? `${theme === "dark" ? "Dark" : "Light"} theme active. Switch to ${theme === "dark" ? "light" : "dark"} theme`
-        : undefined}
-      className="theme-toggle"
-      onClick={toggleTheme}
-      type="button"
-    >
-      <span className="theme-toggle__icons" aria-hidden="true">
-        <span className="theme-toggle__icon theme-toggle__icon--sun" />
-        <span className="theme-toggle__icon theme-toggle__icon--moon" />
-      </span>
-      <span className="theme-toggle__label theme-toggle__label--light">Light</span>
-      <span className="theme-toggle__label theme-toggle__label--dark">Dark</span>
-    </button>
   );
 }
 
@@ -701,7 +545,6 @@ function PhaseVisual({ phaseIndex, phase }: { phaseIndex: number; phase: Phase }
 export default function Home() {
   const [activeWorld, setActiveWorld] = useState<WorldCategoryId>("football");
   const [activePhase, setActivePhase] = useState(0);
-  const [menuOpen, setMenuOpen] = useState(false);
   const world = worldCategories.find((category) => category.id === activeWorld) ?? worldCategories[0];
   const worldCard = heroCategories.find((category) => category.id === activeWorld) ?? heroCategories[1];
 
@@ -738,54 +581,6 @@ export default function Home() {
 
   return (
     <div className="site-shell">
-      <header className="site-header">
-        <div className="nav-shell">
-          <a className="brand" href="#play" aria-label="Infer-IQ home">
-            <span className="brand__mark"><Mark /></span>
-            <span>Infer-IQ</span>
-          </a>
-
-          <nav className="desktop-nav" aria-label="Primary navigation">
-            {navItems.map((item) => (
-              <a href={item.href} key={item.label}>{item.label}</a>
-            ))}
-          </nav>
-
-          <ThemeToggle />
-
-          <Link className="nav-play" href="/play">
-            <span>Play now</span>
-            <ArrowIcon />
-          </Link>
-
-          <button
-            aria-controls="mobile-site-menu"
-            aria-expanded={menuOpen}
-            aria-label={menuOpen ? "Close navigation menu" : "Open navigation menu"}
-            className="menu-toggle"
-            onClick={() => setMenuOpen((open) => !open)}
-            type="button"
-          >
-            <MenuIcon open={menuOpen} />
-          </button>
-        </div>
-
-        <nav
-          aria-hidden={!menuOpen}
-          aria-label="Mobile navigation"
-          className={`mobile-nav ${menuOpen ? "mobile-nav--open" : ""}`}
-          id="mobile-site-menu"
-          inert={!menuOpen}
-        >
-          {navItems.map((item) => (
-            <a href={item.href} key={item.label} onClick={() => setMenuOpen(false)}>
-              {item.label}
-              <ArrowIcon />
-            </a>
-          ))}
-        </nav>
-      </header>
-
       <main>
         <HeroExperience />
 

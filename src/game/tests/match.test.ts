@@ -4,8 +4,10 @@ import test from "node:test";
 import { GameDomainError } from "../domain/errors.ts";
 import {
   advanceMatchPhase,
+  isActiveGameplayPhase,
   MATCH_PHASE_SEQUENCE,
 } from "../domain/state-machine.ts";
+import type { GamePhase } from "../domain/types.ts";
 import { readyPlayer } from "../engine/ready-player.ts";
 import { startMatch } from "../engine/start-match.ts";
 import { FOOTBALL_CLUB_CARDS } from "../fixtures/football-clubs.ts";
@@ -87,6 +89,21 @@ test("advances phases in the required order", () => {
   assert.deepEqual(visitedPhases, MATCH_PHASE_SEQUENCE);
   assert.equal(match.status, "completed");
   assert.equal(match.completedAt, "2026-08-22T10:10:00.000Z");
+});
+
+test("identifies only live match phases as active gameplay", () => {
+  const activePhases: readonly GamePhase[] = [
+    "round_1",
+    "round_2",
+    "round_3",
+    "round_4",
+    "round_5",
+    "reveal",
+  ];
+  const navigationPhases: readonly GamePhase[] = ["lobby", "results"];
+
+  assert.ok(activePhases.every(isActiveGameplayPhase));
+  assert.ok(navigationPhases.every((phase) => !isActiveGameplayPhase(phase)));
 });
 
 test("cannot advance beyond results", () => {

@@ -1,6 +1,5 @@
 import type { Metadata } from "next";
 
-import { GameHeader } from "@/src/game/ui/game-header";
 import { RoomClient } from "@/src/game/ui/room-client";
 import styles from "@/src/game/ui/game-room.module.css";
 
@@ -18,7 +17,6 @@ export default async function RoomPage({ params }: RoomPageProps) {
 
   return (
     <main className={styles.pageShell}>
-      <GameHeader roomId={roomId} />
       <RoomClient roomId={roomId} />
     </main>
   );

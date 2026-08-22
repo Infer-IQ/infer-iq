@@ -1,4 +1,7 @@
+import Link from "next/link";
+
 import type { DevelopmentDebugState } from "../api/contracts.ts";
+import { isActiveGameplayPhase } from "../domain/state-machine.ts";
 import type { Player, PlayerMatchView } from "../domain/types.ts";
 import {
   DevelopmentDebugPanel,
@@ -45,9 +48,18 @@ export function MatchView({
 
   const opponents = match.players.filter((player) => !player.isViewer);
   const phaseLabel = PHASE_LABELS[match.currentPhase];
+  const isActiveGameplay = isActiveGameplayPhase(match.currentPhase);
 
   return (
     <div className={styles.matchStack}>
+      <div className={styles.gameplayNavigation}>
+        {isActiveGameplay ? (
+          <Link className={styles.leaveGameLink} href="/play">
+            Leave Game
+          </Link>
+        ) : null}
+      </div>
+
       {isDevelopment ? (
         <ViewerSwitcher
           players={roomPlayers}

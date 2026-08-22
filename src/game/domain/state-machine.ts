@@ -14,6 +14,15 @@ export const GAME_PHASE_SEQUENCE = [
 
 export const MATCH_PHASE_SEQUENCE = GAME_PHASE_SEQUENCE.slice(1) as readonly MatchPhase[];
 
+const ACTIVE_GAMEPLAY_PHASES = new Set<GamePhase>([
+  "round_1",
+  "round_2",
+  "round_3",
+  "round_4",
+  "round_5",
+  "reveal",
+]);
+
 const PHASE_ROUND: Readonly<Record<MatchPhase, MatchRound>> = {
   round_1: 1,
   round_2: 2,
@@ -23,6 +32,10 @@ const PHASE_ROUND: Readonly<Record<MatchPhase, MatchRound>> = {
   reveal: 5,
   results: 5,
 };
+
+export function isActiveGameplayPhase(phase: GamePhase) {
+  return ACTIVE_GAMEPLAY_PHASES.has(phase);
+}
 
 export function getNextPhase(phase: GamePhase): GamePhase | null {
   const currentIndex = GAME_PHASE_SEQUENCE.indexOf(phase);

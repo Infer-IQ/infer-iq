@@ -3,6 +3,8 @@
 import Link from "next/link";
 import { useEffect, useState } from "react";
 
+import { useRoomNavigationPhase } from "@/src/navigation/app-shell";
+
 import type { GameRoomSnapshot } from "../api/contracts.ts";
 import { loadRoom, postRoomAction } from "./game-api";
 import styles from "./game-room.module.css";
@@ -20,6 +22,10 @@ export function RoomClient({ roomId }: RoomClientProps) {
   const [snapshot, setSnapshot] = useState<GameRoomSnapshot | null>(null);
   const [busyAction, setBusyAction] = useState<string | null>("load-room");
   const [error, setError] = useState<string | null>(null);
+  const navigationPhase = snapshot?.match?.currentPhase ?? "lobby";
+  const navigationResolved = snapshot !== null || busyAction !== "load-room";
+
+  useRoomNavigationPhase(roomId, navigationPhase, navigationResolved);
 
   useEffect(() => {
     let isActive = true;

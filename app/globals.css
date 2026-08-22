@@ -291,6 +291,17 @@ a[href] {
   outline-offset: 4px;
 }
 
+.app-shell {
+  --app-navigation-page-offset: 102px;
+  min-height: 100vh;
+}
+
+.app-shell[data-navigation-state="hidden"],
+.app-shell[data-navigation-state="resolving"],
+.app-shell[data-navigation-layout="match"] {
+  --app-navigation-page-offset: 18px;
+}
+
 .site-shell {
   position: relative;
   isolation: isolate;
@@ -364,12 +375,22 @@ a[href] {
 
 /* Navigation */
 .site-header {
-  position: fixed;
+  position: sticky;
   z-index: 50;
   top: 20px;
-  right: 0;
-  left: 0;
+  width: 100%;
+  height: 0;
+  opacity: 1;
   pointer-events: none;
+  transition: opacity 120ms ease, visibility 0s linear;
+  visibility: visible;
+}
+
+.site-header[data-visibility="hidden"] {
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 90ms ease, visibility 0s linear 90ms;
+  visibility: hidden;
 }
 
 .nav-shell {
@@ -425,6 +446,28 @@ a[href] {
   font-weight: 600;
   letter-spacing: -0.01em;
   transition: color 180ms ease;
+}
+
+.desktop-nav a {
+  position: relative;
+}
+
+.desktop-nav a[aria-current="page"] {
+  color: var(--text-primary);
+  font-weight: 750;
+}
+
+.desktop-nav a[aria-current="page"]::after {
+  position: absolute;
+  right: 0;
+  bottom: -8px;
+  left: 0;
+  width: 16px;
+  height: 2px;
+  margin: auto;
+  border-radius: 999px;
+  background: var(--cyan);
+  content: "";
 }
 
 .desktop-nav a:hover {
@@ -3127,6 +3170,13 @@ a[href] {
 
   .mobile-nav a:last-child {
     border-bottom: 0;
+  }
+
+  .mobile-nav a[aria-current="page"] {
+    background: var(--control-bg-hover);
+    box-shadow: inset 2px 0 0 var(--cyan);
+    color: var(--text-primary);
+    font-weight: 750;
   }
 
   .hero {

@@ -1,72 +1,18 @@
 .pageShell {
   min-height: 100svh;
-  padding: 18px clamp(16px, 4vw, 54px) 48px;
+  padding: var(--app-navigation-page-offset, 102px) clamp(16px, 4vw, 54px) 48px;
   color: var(--text-primary);
   background:
     radial-gradient(circle at 78% 18%, rgba(var(--football-accent-rgb), 0.13), transparent 28rem),
     var(--page-background);
 }
 
-.topbar {
-  display: flex;
-  width: min(100%, 1180px);
-  min-height: 64px;
-  margin: 0 auto;
-  align-items: center;
-  justify-content: space-between;
-  gap: 16px;
-  border-bottom: 1px solid var(--line);
-}
-
-.brand {
-  display: inline-flex;
-  align-items: center;
-  gap: 10px;
-  color: inherit;
-  font-size: 15px;
-  font-weight: 700;
-  letter-spacing: -0.02em;
-  text-decoration: none;
-}
-
-.brandMark {
-  display: grid;
-  width: 34px;
-  aspect-ratio: 1;
-  place-items: center;
-  border: 1px solid var(--line-strong);
-  border-radius: 50%;
-  color: var(--football-accent);
-  font-size: 9px;
-  letter-spacing: 0.08em;
-}
-
-.prototypeTag,
 .eyebrow {
   color: var(--text-tertiary);
   font-size: 9px;
   font-weight: 700;
   letter-spacing: 0.14em;
   text-transform: uppercase;
-}
-
-.headerMeta {
-  display: flex;
-  min-width: 0;
-  align-items: center;
-  gap: 20px;
-}
-
-.roomId {
-  max-width: 260px;
-  overflow: hidden;
-  color: var(--text-tertiary);
-  font-size: 9px;
-  font-weight: 700;
-  letter-spacing: 0.1em;
-  text-overflow: ellipsis;
-  text-transform: uppercase;
-  white-space: nowrap;
 }
 
 .entryPanel {
@@ -477,6 +423,41 @@
   width: 100%;
 }
 
+.gameplayNavigation {
+  position: sticky;
+  z-index: 30;
+  top: 16px;
+  display: flex;
+  width: min(100%, 1180px);
+  min-height: 42px;
+  margin: 0 auto;
+  justify-content: flex-end;
+  pointer-events: none;
+}
+
+.leaveGameLink {
+  display: inline-flex;
+  min-height: 42px;
+  align-items: center;
+  justify-content: center;
+  padding: 0 16px;
+  border: 1px solid var(--nav-border);
+  border-radius: 999px;
+  background: var(--nav-bg);
+  box-shadow: var(--nav-shadow);
+  color: var(--text-primary);
+  font-size: 9px;
+  font-weight: 750;
+  letter-spacing: 0.1em;
+  pointer-events: auto;
+  text-transform: uppercase;
+  backdrop-filter: blur(14px);
+}
+
+.leaveGameLink:hover {
+  border-color: var(--line-strong);
+}
+
 .viewerSwitcher {
   margin-top: 24px;
   padding: 18px 22px;
@@ -821,7 +802,7 @@
   word-break: break-word;
 }
 
-.brand:focus-visible,
+.leaveGameLink:focus-visible,
 .primaryButton:focus-visible,
 .secondaryButton:focus-visible,
 .smallButton:focus-visible,
@@ -880,13 +861,8 @@
     padding-inline: 14px;
   }
 
-  .prototypeTag {
-    max-width: 105px;
-    text-align: right;
-  }
-
-  .headerMeta .roomId {
-    display: none;
+  .gameplayNavigation {
+    top: 10px;
   }
 
   .entryPanel {
