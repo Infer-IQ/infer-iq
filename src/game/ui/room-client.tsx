@@ -49,6 +49,39 @@ export function RoomClient({ roomId }: RoomClientProps) {
     };
   }, [roomId]);
 
+  const pollingViewerId = snapshot?.viewerPlayerId;
+  const pollingClueRound = snapshot?.match?.currentClueRound?.round;
+  const pollingClueStatus = snapshot?.match?.currentClueRound?.status;
+
+  useEffect(() => {
+    if (
+      !pollingViewerId
+      || !pollingClueRound
+      || pollingClueStatus === "complete"
+      || busyAction !== null
+    ) {
+      return;
+    }
+
+    let isActive = true;
+    const interval = window.setInterval(() => {
+      loadRoom(roomId, pollingViewerId)
+        .then((loadedSnapshot) => {
+          if (isActive) {
+            setSnapshot(loadedSnapshot);
+          }
+        })
+        .catch(() => {
+          // The next user action or poll will retry; avoid replacing useful UI.
+        });
+    }, 2_000);
+
+    return () => {
+      isActive = false;
+      window.clearInterval(interval);
+    };
+  }, [busyAction, pollingClueRound, pollingClueStatus, pollingViewerId, roomId]);
+
   const performAction = async (
     actionName: string,
     action: () => Promise<GameRoomSnapshot>,
@@ -126,6 +159,21 @@ export function RoomClient({ roomId }: RoomClientProps) {
     }));
   };
 
+  const confirmClue = (clueId: string) => {
+    void performAction("confirm-clue", () => postRoomAction(`${roomPath}/clues/confirm`, {
+      actorPlayerId: viewerPlayerId,
+      viewerPlayerId,
+      clueId,
+    }));
+  };
+
+  const resolveTimeout = () => {
+    void performAction("resolve-timeout", () => postRoomAction(`${roomPath}/clues/resolve`, {
+      actorPlayerId: snapshot.room.hostPlayerId,
+      viewerPlayerId,
+    }));
+  };
+
   const resetMatch = () => {
     void performAction("reset-match", () => postRoomAction(`${roomPath}/reset`, {
       actorPlayerId: snapshot.room.hostPlayerId,
@@ -147,8 +195,10 @@ export function RoomClient({ roomId }: RoomClientProps) {
           isDevelopment={IS_DEVELOPMENT}
           busyAction={busyAction}
           onChangeViewer={changeViewer}
+          onConfirmClue={confirmClue}
           onNextPhase={nextPhase}
           onResetMatch={resetMatch}
+          onResolveTimeout={resolveTimeout}
         />
       ) : (
         <LobbyView

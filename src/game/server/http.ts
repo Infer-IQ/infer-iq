@@ -76,6 +76,10 @@ const ERROR_STATUS: Readonly<Record<string, number>> = {
   ROOM_NOT_IN_LOBBY: 409,
   ROOM_NOT_READY: 409,
   MATCH_ALREADY_AT_RESULTS: 409,
+  CLUE_ALREADY_LOCKED: 409,
+  CLUE_ROUND_NOT_ACTIVE: 409,
+  CLUE_ROUND_NOT_REVEALED: 409,
+  CLUE_SELECTION_CLOSED: 409,
 };
 
 export function gameErrorResponse(error: unknown): NextResponse<GameApiError> {

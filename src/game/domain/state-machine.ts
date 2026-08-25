@@ -67,6 +67,8 @@ export function resetMatchState(match: Match, restartedAt: string): Match {
     status: "active",
     currentRound: 1,
     currentPhase: "round_1",
+    clueRounds: [],
+    revealedClues: [],
     startedAt: restartedAt,
     completedAt: null,
   };

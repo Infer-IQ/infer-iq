@@ -7,6 +7,7 @@ import {
   DevelopmentDebugPanel,
   ViewerSwitcher,
 } from "./development-controls";
+import { ClueRoundView, PublicClueHistory } from "./clue-round-view";
 import styles from "./game-room.module.css";
 
 const PHASE_LABELS: Readonly<Record<PlayerMatchView["currentPhase"], string>> = {
@@ -26,8 +27,10 @@ interface MatchViewProps {
   isDevelopment: boolean;
   busyAction: string | null;
   onChangeViewer: (playerId: string) => void;
+  onConfirmClue: (clueId: string) => void;
   onNextPhase: () => void;
   onResetMatch: () => void;
+  onResolveTimeout: () => void;
 }
 
 export function MatchView({
@@ -37,8 +40,10 @@ export function MatchView({
   isDevelopment,
   busyAction,
   onChangeViewer,
+  onConfirmClue,
   onNextPhase,
   onResetMatch,
+  onResolveTimeout,
 }: MatchViewProps) {
   const viewer = match.players.find((player) => player.isViewer);
 
@@ -91,25 +96,38 @@ export function MatchView({
             </div>
           </section>
 
-          <section className={styles.opponentsPanel} aria-labelledby="opponents-title">
-            <div className={styles.sectionTopline}>
-              <h2 id="opponents-title">Opponents</h2>
-              <span>Concealed</span>
-            </div>
-            <div className={styles.opponentList}>
-              {opponents.map((opponent) => (
-                <article className={styles.opponentCard} key={opponent.id}>
-                  <span>Seat 0{opponent.seat}</span>
-                  <strong>{opponent.displayName}</strong>
-                  <div aria-label={`${opponent.displayName}'s card is hidden`}>
-                    <i aria-hidden="true" />
-                    Hidden Card
-                  </div>
-                </article>
-              ))}
-            </div>
-          </section>
+          <div className={styles.matchActivityColumn}>
+            {match.currentClueRound ? (
+              <ClueRoundView
+                clueRound={match.currentClueRound}
+                busyAction={busyAction}
+                viewerPlayerId={match.viewerPlayerId}
+                onConfirmClue={onConfirmClue}
+              />
+            ) : null}
+
+            <section className={styles.opponentsPanel} aria-labelledby="opponents-title">
+              <div className={styles.sectionTopline}>
+                <h2 id="opponents-title">Opponents</h2>
+                <span>Concealed</span>
+              </div>
+              <div className={styles.opponentList}>
+                {opponents.map((opponent) => (
+                  <article className={styles.opponentCard} key={opponent.id}>
+                    <span>Seat 0{opponent.seat}</span>
+                    <strong>{opponent.displayName}</strong>
+                    <div aria-label={`${opponent.displayName}'s card is hidden`}>
+                      <i aria-hidden="true" />
+                      Hidden Card
+                    </div>
+                  </article>
+                ))}
+              </div>
+            </section>
+          </div>
         </div>
+
+        <PublicClueHistory clues={match.revealedClues} players={roomPlayers} />
 
         <section className={styles.poolPanel} aria-labelledby="pool-title">
           <div className={styles.sectionTopline}>
@@ -137,6 +155,7 @@ export function MatchView({
           busyAction={busyAction}
           onNextPhase={onNextPhase}
           onResetMatch={onResetMatch}
+          onResolveTimeout={onResolveTimeout}
         />
       ) : null}
     </div>

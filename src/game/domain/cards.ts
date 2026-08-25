@@ -1,5 +1,23 @@
 import { assertGameRule } from "./errors.ts";
-import type { CardPoolId, GameCard, GameCategory } from "./types.ts";
+import type {
+  CardPoolId,
+  FootballClubCard,
+  GameCard,
+  GameCategory,
+} from "./types.ts";
+
+export function cloneFootballClubCard(card: FootballClubCard): FootballClubCard {
+  return {
+    ...card,
+    facts: {
+      ...card.facts,
+      traditionalColors: [...card.facts.traditionalColors],
+      geography: { ...card.facts.geography },
+      honors: { ...card.facts.honors },
+      identity: { ...card.facts.identity },
+    },
+  };
+}
 
 export function validateCardPool(
   cards: readonly GameCard[],
@@ -26,17 +44,17 @@ export function validateCardPool(
 }
 
 export function createCardPoolSnapshot(
-  cards: readonly GameCard[],
+  cards: readonly FootballClubCard[],
   category: GameCategory,
   pool: CardPoolId,
-): readonly GameCard[] {
+): readonly FootballClubCard[] {
   validateCardPool(cards, category, pool);
-  return cards.map((card) => ({ ...card }));
+  return cards.map(cloneFootballClubCard);
 }
 
-export function getCardById(
-  cards: readonly GameCard[],
+export function getCardById<Card extends GameCard>(
+  cards: readonly Card[],
   cardId: string,
-): GameCard | undefined {
+): Card | undefined {
   return cards.find((card) => card.id === cardId);
 }

@@ -5,7 +5,9 @@ import type { GameCard, MatchPlayer, Player } from "../domain/types.ts";
 
 export type RandomIndexSource = (upperExclusive: number) => number;
 
-const secureRandomIndex: RandomIndexSource = (upperExclusive) => randomInt(upperExclusive);
+export const secureRandomIndex: RandomIndexSource = (upperExclusive) => (
+  randomInt(upperExclusive)
+);
 
 export function assignCards(
   players: readonly Player[],

@@ -9,7 +9,7 @@
     "start": "next start",
     "lint": "eslint . --max-warnings=0",
     "typecheck": "tsc --noEmit",
-    "test": "node --test --experimental-strip-types src/game/tests/room.test.ts src/game/tests/match.test.ts src/game/tests/privacy.test.ts"
+    "test": "node --test --experimental-strip-types src/game/tests/room.test.ts src/game/tests/match.test.ts src/game/tests/candidate-pool.test.ts src/game/tests/clues.test.ts src/game/tests/clue-round.test.ts src/game/tests/privacy.test.ts src/game/tests/public-clue-history.test.ts"
   },
   "dependencies": {
     "@fontsource-variable/bodoni-moda": "^5.2.6",

@@ -6,16 +6,26 @@ import type {
   GameRoomSnapshot,
 } from "../api/contracts.ts";
 import { getCardById } from "../domain/cards.ts";
+import { createClueAudit, isSystemClueRound } from "../domain/clues.ts";
 import { GameDomainError, assertGameRule } from "../domain/errors.ts";
 import { getPlayerView } from "../domain/match.ts";
 import { markRoomCompleted, markRoomInMatch } from "../domain/room.ts";
 import { advanceMatchPhase, resetMatchState } from "../domain/state-machine.ts";
-import type { Match, Room } from "../domain/types.ts";
+import type { ClueDefinition, Match, Room } from "../domain/types.ts";
+import type { RandomIndexSource } from "../engine/assign-cards.ts";
+import {
+  completeClueRoundForAdvance,
+  confirmClueSelection,
+  initializeSystemClueRound,
+  resolveClueSelectionTimeout,
+  synchronizeClueRoundTime,
+} from "../engine/clue-round.ts";
 import { createRoom as buildRoom } from "../engine/create-room.ts";
 import { joinRoom } from "../engine/join-room.ts";
 import { readyPlayer } from "../engine/ready-player.ts";
 import { startMatch as buildMatch } from "../engine/start-match.ts";
 import { FOOTBALL_CLUB_CARDS } from "../fixtures/football-clubs.ts";
+import { FOOTBALL_CLUE_DEFINITIONS } from "../fixtures/football-clues.ts";
 import type { MatchRepository, RoomRepository } from "../repositories/types.ts";
 
 interface GameServiceDependencies {
@@ -23,6 +33,8 @@ interface GameServiceDependencies {
   matches: MatchRepository;
   now?: () => string;
   createId?: (prefix: "room" | "player" | "match") => string;
+  randomIndex?: RandomIndexSource;
+  clueDefinitions?: readonly ClueDefinition[];
 }
 
 interface SnapshotOptions {
@@ -39,12 +51,16 @@ export class GameService {
   private readonly matches: MatchRepository;
   private readonly now: () => string;
   private readonly createId: (prefix: "room" | "player" | "match") => string;
+  private readonly randomIndex: RandomIndexSource | undefined;
+  private readonly clueDefinitions: readonly ClueDefinition[];
 
   constructor(dependencies: GameServiceDependencies) {
     this.rooms = dependencies.rooms;
     this.matches = dependencies.matches;
     this.now = dependencies.now ?? (() => new Date().toISOString());
     this.createId = dependencies.createId ?? defaultCreateId;
+    this.randomIndex = dependencies.randomIndex;
+    this.clueDefinitions = dependencies.clueDefinitions ?? FOOTBALL_CLUE_DEFINITIONS;
   }
 
   async createPrototypeRoom(
@@ -101,6 +117,8 @@ export class GameService {
     const result = buildMatch(room, FOOTBALL_CLUB_CARDS, {
       matchId: this.createId("match"),
       startedAt: this.now(),
+      randomIndex: this.randomIndex,
+      clueDefinitions: this.clueDefinitions,
     });
 
     await this.rooms.save(result.startingRoom);
@@ -117,8 +135,20 @@ export class GameService {
   ): Promise<GameRoomSnapshot> {
     const room = await this.requireRoom(roomId);
     this.assertHost(room, actorPlayerId);
+    const now = this.now();
     const match = await this.requireMatchForRoom(roomId);
-    const advancedMatch = advanceMatchPhase(match, this.now());
+    const synchronizedMatch = synchronizeClueRoundTime(match, now, this.randomIndex);
+    const completedClueRound = completeClueRoundForAdvance(synchronizedMatch);
+    let advancedMatch = advanceMatchPhase(completedClueRound, now);
+
+    if (isSystemClueRound(advancedMatch.currentRound)) {
+      advancedMatch = initializeSystemClueRound(
+        advancedMatch,
+        advancedMatch.currentRound,
+        now,
+        this.clueDefinitions,
+      );
+    }
 
     await this.matches.save(advancedMatch);
 
@@ -138,7 +168,14 @@ export class GameService {
     this.assertHost(room, actorPlayerId);
     const match = await this.requireMatchForRoom(roomId);
 
-    await this.matches.save(resetMatchState(match, this.now()));
+    const restartedAt = this.now();
+    const resetMatch = resetMatchState(match, restartedAt);
+    await this.matches.save(initializeSystemClueRound(
+      resetMatch,
+      1,
+      restartedAt,
+      this.clueDefinitions,
+    ));
     await this.rooms.save(markRoomInMatch(room));
 
     return this.getRoomSnapshot(roomId, options);
@@ -156,7 +193,14 @@ export class GameService {
       "The selected viewer is not in this room.",
     );
 
-    const authoritativeMatch = await this.matches.findByRoomId(roomId);
+    const storedMatch = await this.matches.findByRoomId(roomId);
+    const authoritativeMatch = storedMatch
+      ? synchronizeClueRoundTime(storedMatch, this.now(), this.randomIndex)
+      : null;
+
+    if (storedMatch && authoritativeMatch && authoritativeMatch !== storedMatch) {
+      await this.matches.save(authoritativeMatch);
+    }
     const match = authoritativeMatch
       ? getPlayerView(authoritativeMatch, viewerPlayerId)
       : null;
@@ -172,6 +216,56 @@ export class GameService {
     }
 
     return response;
+  }
+
+  async confirmPlayerClue(
+    roomId: string,
+    actorPlayerId: string,
+    clueId: string,
+    options: SnapshotOptions = {},
+  ): Promise<GameRoomSnapshot> {
+    const room = await this.requireRoom(roomId);
+    assertGameRule(
+      room.players.some((player) => player.id === actorPlayerId),
+      "PLAYER_NOT_FOUND",
+      "Only a player in this room may confirm a clue.",
+    );
+    const now = this.now();
+    const match = await this.requireMatchForRoom(roomId);
+    const synchronizedMatch = synchronizeClueRoundTime(match, now, this.randomIndex);
+
+    if (synchronizedMatch !== match) {
+      await this.matches.save(synchronizedMatch);
+    }
+
+    const confirmedMatch = confirmClueSelection(
+      synchronizedMatch,
+      actorPlayerId,
+      clueId,
+      now,
+    );
+    await this.matches.save(confirmedMatch);
+
+    return this.getRoomSnapshot(roomId, options);
+  }
+
+  async resolveCurrentClueRound(
+    roomId: string,
+    actorPlayerId: string,
+    options: SnapshotOptions = {},
+  ): Promise<GameRoomSnapshot> {
+    const room = await this.requireRoom(roomId);
+    this.assertHost(room, actorPlayerId);
+    const match = await this.requireMatchForRoom(roomId);
+    const resolvedMatch = resolveClueSelectionTimeout(
+      match,
+      this.now(),
+      this.randomIndex,
+      true,
+    );
+    await this.matches.save(resolvedMatch);
+
+    return this.getRoomSnapshot(roomId, options);
   }
 
   private async requireRoom(roomId: string): Promise<Room> {
@@ -217,6 +311,12 @@ export class GameService {
       room,
       match,
       assignments,
+      clueAudit: match
+        ? createClueAudit(this.clueDefinitions, match.cardPoolSnapshot)
+        : [],
+      clueWarnings: match
+        ? match.clueRounds.flatMap((clueRound) => clueRound.developmentWarnings)
+        : [],
     };
   }
 }

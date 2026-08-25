@@ -11,6 +11,7 @@ interface GameConfiguration {
   category: GameCategory;
   pool: CardPoolId;
   rounds: MatchRound;
+  clueSelectionSeconds: number;
   roundDurationsSeconds: Readonly<{
     round_1: number;
     round_2: number;
@@ -26,6 +27,7 @@ export const GAME_CONFIG = {
   category: "football",
   pool: "clubs",
   rounds: 5,
+  clueSelectionSeconds: 15,
   roundDurationsSeconds: {
     round_1: 60,
     round_2: 60,

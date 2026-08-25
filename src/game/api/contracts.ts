@@ -1,4 +1,5 @@
 import type { Match, PlayerMatchView, Room } from "../domain/types.ts";
+import type { ClueAuditEntry } from "../domain/clues.ts";
 
 export interface DevelopmentAssignment {
   playerId: string;
@@ -11,6 +12,8 @@ export interface DevelopmentDebugState {
   room: Room;
   match: Match | null;
   assignments: readonly DevelopmentAssignment[];
+  clueAudit: readonly ClueAuditEntry[];
+  clueWarnings: readonly string[];
 }
 
 export interface GameRoomSnapshot {

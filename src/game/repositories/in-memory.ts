@@ -1,4 +1,5 @@
 import { GameDomainError } from "../domain/errors.ts";
+import { cloneFootballClubCard } from "../domain/cards.ts";
 import type { Match, Room } from "../domain/types.ts";
 import type { MatchRepository, RoomRepository } from "./types.ts";
 
@@ -13,7 +14,19 @@ function cloneMatch(match: Match): Match {
   return {
     ...match,
     players: match.players.map((player) => ({ ...player })),
-    cardPoolSnapshot: match.cardPoolSnapshot.map((card) => ({ ...card })),
+    cardPoolSnapshot: match.cardPoolSnapshot.map(cloneFootballClubCard),
+    clueRounds: match.clueRounds.map((clueRound) => ({
+      ...clueRound,
+      players: clueRound.players.map((selection) => ({
+        ...selection,
+        options: selection.options.map((option) => ({
+          ...option,
+          matchedCardIds: [...option.matchedCardIds],
+        })),
+      })),
+      developmentWarnings: [...clueRound.developmentWarnings],
+    })),
+    revealedClues: match.revealedClues.map((clue) => ({ ...clue })),
   };
 }
 

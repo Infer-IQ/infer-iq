@@ -521,6 +521,291 @@
   margin-top: clamp(42px, 7vw, 78px);
 }
 
+.matchActivityColumn {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  gap: 34px;
+}
+
+.clueChoicePanel,
+.clueLockedPanel,
+.reasoningPanel {
+  min-width: 0;
+  padding: clamp(20px, 3.5vw, 34px);
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  background: var(--panel-bg-strong);
+}
+
+.clueChoiceHeader,
+.reasoningPanel,
+.clueLockedPanel {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+.clueChoiceHeader h2,
+.clueLockedPanel h2,
+.reasoningPanel h2 {
+  margin: 7px 0 0;
+  font-family: "Bodoni Moda Variable", Georgia, serif;
+  font-size: clamp(27px, 3.2vw, 40px);
+  font-weight: 500;
+  line-height: 1;
+  letter-spacing: -0.04em;
+}
+
+.clueChoiceHeader > div > p:last-child,
+.clueLockedPanel > div > p:last-child,
+.reasoningPanel > div > p:last-child {
+  max-width: 560px;
+  margin: 13px 0 0;
+  color: var(--text-secondary);
+  font-size: 11px;
+  line-height: 1.6;
+}
+
+.clueTimer {
+  display: flex;
+  min-width: 88px;
+  flex: 0 0 auto;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 4px;
+}
+
+.clueTimer span {
+  color: var(--text-tertiary);
+  font-size: 8px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.clueTimer strong {
+  color: var(--football-accent);
+  font-family: "Bodoni Moda Variable", Georgia, serif;
+  font-size: 34px;
+  font-weight: 500;
+  line-height: 1;
+}
+
+.clueOptionGrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+  margin-top: 26px;
+}
+
+.clueOption {
+  display: grid;
+  grid-template-columns: 28px minmax(0, 1fr);
+  min-height: 88px;
+  align-items: start;
+  gap: 12px;
+  padding: 18px;
+  border: 1px solid var(--control-border);
+  border-radius: 14px;
+  color: var(--text-primary);
+  background: var(--control-bg);
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+
+.clueOption:hover {
+  border-color: rgba(var(--football-accent-rgb), 0.48);
+  background: var(--control-bg-hover);
+}
+
+.clueOption:disabled {
+  cursor: not-allowed;
+  opacity: 0.5;
+}
+
+.clueOption > span {
+  display: inline-flex;
+  width: 26px;
+  height: 26px;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid var(--line);
+  border-radius: 50%;
+  color: var(--football-accent);
+  font-size: 9px;
+  font-weight: 800;
+}
+
+.clueOption strong {
+  overflow-wrap: anywhere;
+  font-size: 13px;
+  font-weight: 650;
+  line-height: 1.4;
+}
+
+.clueConfirmation {
+  margin-top: 26px;
+  padding: clamp(20px, 3vw, 30px);
+  border: 1px solid rgba(var(--football-accent-rgb), 0.42);
+  border-radius: 14px;
+  background: rgba(var(--football-accent-rgb), 0.06);
+}
+
+.clueConfirmation h3 {
+  margin: 8px 0 0;
+  font-size: 13px;
+}
+
+.clueConfirmation blockquote,
+.clueLockedPanel blockquote {
+  margin: 14px 0 0;
+  color: var(--text-primary);
+  font-family: "Bodoni Moda Variable", Georgia, serif;
+  font-size: clamp(18px, 2.4vw, 24px);
+  font-weight: 500;
+  line-height: 1.25;
+}
+
+.clueConfirmation blockquote + p {
+  margin: 10px 0 0;
+  color: var(--text-secondary);
+  font-size: 10px;
+}
+
+.confirmationActions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 24px;
+}
+
+.confirmationActions .primaryButton,
+.confirmationActions .secondaryButton {
+  min-width: 130px;
+  min-height: 46px;
+  margin: 0;
+}
+
+.lockMark {
+  display: inline-flex;
+  width: 40px;
+  height: 40px;
+  flex: 0 0 auto;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid rgba(var(--football-accent-rgb), 0.42);
+  border-radius: 50%;
+  color: var(--football-accent);
+  background: rgba(var(--football-accent-rgb), 0.08);
+  font-size: 16px;
+}
+
+.clueLockedPanel > div:nth-child(2) {
+  min-width: 0;
+  flex: 1 1 auto;
+}
+
+.publicClueBoard {
+  margin-top: clamp(42px, 7vw, 76px);
+}
+
+.playerClueTabs {
+  display: flex;
+  max-width: 100%;
+  gap: 4px;
+  margin-top: 24px;
+  overflow-x: auto;
+  border-bottom: 1px solid var(--line);
+  scrollbar-width: thin;
+}
+
+.playerClueTab,
+.playerClueTabActive {
+  position: relative;
+  min-width: max-content;
+  min-height: 44px;
+  flex: 1 0 auto;
+  padding: 10px 16px;
+  border: 0;
+  color: var(--text-tertiary);
+  background: transparent;
+  font: inherit;
+  font-size: 10px;
+  font-weight: 700;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.playerClueTab:hover {
+  color: var(--text-primary);
+  background: var(--control-bg);
+}
+
+.playerClueTabActive {
+  color: var(--text-primary);
+  background: rgba(var(--football-accent-rgb), 0.07);
+}
+
+.playerClueTabActive::after {
+  position: absolute;
+  right: 10px;
+  bottom: 0;
+  left: 10px;
+  height: 2px;
+  border-radius: 2px 2px 0 0;
+  background: var(--football-accent);
+  content: "";
+}
+
+.playerCluePanel {
+  padding: clamp(18px, 3vw, 26px);
+  border: 1px solid var(--line-soft);
+  border-top: 0;
+  border-radius: 0 0 14px 14px;
+  background: var(--control-bg);
+}
+
+.playerCluePanel > h3 {
+  margin: 0;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.playerClueTimeline {
+  margin-top: 12px;
+}
+
+.playerClueTimeline article {
+  display: grid;
+  grid-template-columns: 72px minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 16px;
+  padding: 16px 0;
+  border-top: 1px solid var(--line-soft);
+}
+
+.playerClueTimeline span,
+.playerClueTimeline small {
+  color: var(--text-tertiary);
+  font-size: 8px;
+  font-weight: 700;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+}
+
+.playerClueTimeline blockquote {
+  margin: 0;
+  overflow-wrap: anywhere;
+  font-family: "Bodoni Moda Variable", Georgia, serif;
+  font-size: clamp(17px, 2vw, 21px);
+  line-height: 1.3;
+}
+
 .ownCardPanel > .eyebrow {
   margin-bottom: 14px;
 }
@@ -784,6 +1069,143 @@
   font-size: 10px;
 }
 
+.debugWarnings,
+.debugClueState,
+.clueAudit {
+  margin-top: 20px;
+}
+
+.debugWarnings {
+  padding: 16px;
+  border: 1px solid rgba(199, 98, 70, 0.36);
+  border-radius: 10px;
+  color: var(--text-secondary);
+  background: rgba(199, 98, 70, 0.06);
+  font-size: 10px;
+}
+
+.debugWarnings h3 {
+  margin: 0;
+  font-size: 11px;
+}
+
+.debugWarnings ul {
+  margin: 10px 0 0;
+  padding-left: 18px;
+}
+
+.debugClueState summary,
+.clueAudit summary {
+  color: var(--text-secondary);
+  font-size: 10px;
+  cursor: pointer;
+}
+
+.debugPlayerClues {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+  margin-top: 14px;
+}
+
+.debugPlayerClues > section {
+  min-width: 0;
+  padding: 14px;
+  border: 1px solid var(--line-soft);
+  border-radius: 10px;
+  background: var(--control-bg);
+}
+
+.debugPlayerClues h3,
+.debugPlayerClues p {
+  margin: 0;
+  font-size: 10px;
+}
+
+.debugPlayerClues p {
+  margin-top: 7px;
+  color: var(--text-tertiary);
+}
+
+.debugPlayerClues ol {
+  margin: 14px 0 0;
+  padding-left: 18px;
+}
+
+.debugPlayerClues li + li {
+  margin-top: 14px;
+}
+
+.debugPlayerClues strong,
+.debugPlayerClues span,
+.debugPlayerClues small {
+  display: block;
+  overflow-wrap: anywhere;
+  font-size: 9px;
+  line-height: 1.45;
+}
+
+.debugPlayerClues span,
+.debugPlayerClues small {
+  margin-top: 4px;
+  color: var(--text-tertiary);
+}
+
+.clueAuditList {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+  margin-top: 14px;
+}
+
+.clueAuditList article {
+  min-width: 0;
+  padding: 14px;
+  border: 1px solid var(--line-soft);
+  border-radius: 10px;
+  background: var(--control-bg);
+}
+
+.clueAuditList strong,
+.clueAuditFacts dd {
+  display: block;
+  overflow-wrap: anywhere;
+}
+
+.clueAuditList strong {
+  font-size: 10px;
+  line-height: 1.45;
+}
+
+.clueAuditFacts {
+  display: grid;
+  gap: 8px;
+  margin: 12px 0 0;
+}
+
+.clueAuditFacts div {
+  display: grid;
+  grid-template-columns: 92px minmax(0, 1fr);
+  gap: 10px;
+}
+
+.clueAuditFacts dt,
+.clueAuditFacts dd {
+  margin: 0;
+  font-size: 8px;
+  line-height: 1.45;
+}
+
+.clueAuditFacts dt {
+  color: var(--text-tertiary);
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.clueAuditFacts dd {
+  color: var(--text-secondary);
+}
+
 .rawState summary {
   cursor: pointer;
 }
@@ -808,6 +1230,12 @@
 .smallButton:focus-visible,
 .viewerButton:focus-visible,
 .viewerActive:focus-visible,
+.clueOption:focus-visible,
+.playerClueTab:focus-visible,
+.playerClueTabActive:focus-visible,
+.playerCluePanel:focus-visible,
+.debugClueState summary:focus-visible,
+.clueAudit summary:focus-visible,
 .rawState summary:focus-visible {
   outline: 2px solid var(--focus);
   outline-offset: 4px;
@@ -853,6 +1281,10 @@
 
   .debugFacts div:nth-child(4) {
     border-top: 1px solid var(--line);
+  }
+
+  .debugPlayerClues {
+    grid-template-columns: 1fr;
   }
 }
 
@@ -944,6 +1376,53 @@
   .opponentList,
   .assignmentGrid {
     grid-template-columns: 1fr;
+  }
+
+  .clueChoiceHeader,
+  .clueLockedPanel,
+  .reasoningPanel {
+    flex-direction: column;
+  }
+
+  .clueTimer {
+    width: 100%;
+    align-items: flex-start;
+  }
+
+  .clueOptionGrid,
+  .clueAuditList {
+    grid-template-columns: 1fr;
+  }
+
+  .clueOption {
+    min-height: 68px;
+    padding: 14px;
+  }
+
+  .playerClueTabs {
+    margin-inline: -4px;
+    padding-inline: 4px;
+  }
+
+  .playerClueTab,
+  .playerClueTabActive {
+    min-height: 44px;
+    padding-inline: 13px;
+  }
+
+  .playerClueTimeline article {
+    grid-template-columns: 58px minmax(0, 1fr);
+    gap: 12px;
+  }
+
+  .playerClueTimeline small {
+    grid-column: 2;
+  }
+
+  .confirmationActions,
+  .confirmationActions .primaryButton,
+  .confirmationActions .secondaryButton {
+    width: 100%;
   }
 
   .opponentCard > div {
