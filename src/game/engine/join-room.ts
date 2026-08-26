@@ -1,11 +1,12 @@
 import { assertGameRule } from "../domain/errors.ts";
 import { getAvailableSeat } from "../domain/room.ts";
-import type { Player, Room, Seat } from "../domain/types.ts";
+import type { Player, PlayerType, Room, Seat } from "../domain/types.ts";
 
 export interface JoinRoomInput {
   playerId: string;
   displayName: string;
   seat?: Seat;
+  playerType?: PlayerType;
 }
 
 export function joinRoom(room: Room, input: JoinRoomInput): Room {
@@ -47,6 +48,7 @@ export function joinRoom(room: Room, input: JoinRoomInput): Room {
     seat,
     status: "joined",
     isHost: false,
+    playerType: input.playerType ?? "human",
   };
 
   return {

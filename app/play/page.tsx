@@ -8,10 +8,16 @@ export const metadata: Metadata = {
   description: "Create a three-player Infer-IQ Football room.",
 };
 
-export default function PlayPage() {
+interface PlayPageProps {
+  searchParams: Promise<{ notice?: string }>;
+}
+
+export default async function PlayPage({ searchParams }: PlayPageProps) {
+  const { notice } = await searchParams;
+
   return (
     <main className={styles.pageShell}>
-      <PlayEntry />
+      <PlayEntry notice={notice === "practice-session-ended" ? notice : undefined} />
     </main>
   );
 }

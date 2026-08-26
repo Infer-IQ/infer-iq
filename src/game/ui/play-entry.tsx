@@ -7,17 +7,45 @@ import { usePrepareRoomNavigation } from "@/src/navigation/app-shell";
 
 import { createPrototypeRoom } from "./game-api";
 import styles from "./game-room.module.css";
+import {
+  createBrowserPracticeSession,
+  savePracticeSession,
+} from "./practice-session-storage";
 
 const PROTOTYPE_HOST_NAME = "Joseph";
+const IS_DEVELOPMENT = process.env.NODE_ENV === "development";
 
-export function PlayEntry() {
+interface PlayEntryProps {
+  notice?: "practice-session-ended";
+}
+
+export function PlayEntry({ notice }: PlayEntryProps) {
   const router = useRouter();
   const prepareRoomNavigation = usePrepareRoomNavigation();
-  const [isCreating, setIsCreating] = useState(false);
+  const [creatingMode, setCreatingMode] = useState<"practice" | "debug" | null>(null);
   const [error, setError] = useState<string | null>(null);
 
-  const createRoom = async () => {
-    setIsCreating(true);
+  const createPracticeRoom = () => {
+    setCreatingMode("practice");
+    setError(null);
+
+    try {
+      const session = createBrowserPracticeSession(PROTOTYPE_HOST_NAME);
+      savePracticeSession(session);
+      prepareRoomNavigation(session.room.id);
+      router.push(`/play/room/${session.room.id}`);
+    } catch (caughtError) {
+      setError(
+        caughtError instanceof Error
+          ? caughtError.message
+          : "Practice Match creation failed.",
+      );
+      setCreatingMode(null);
+    }
+  };
+
+  const createDebugRoom = async () => {
+    setCreatingMode("debug");
     setError(null);
 
     try {
@@ -26,18 +54,23 @@ export function PlayEntry() {
       router.push(`/play/room/${snapshot.room.id}`);
     } catch (caughtError) {
       setError(caughtError instanceof Error ? caughtError.message : "Room creation failed.");
-      setIsCreating(false);
+      setCreatingMode(null);
     }
   };
 
   return (
     <section className={styles.entryPanel} aria-labelledby="play-title">
-      <p className={styles.eyebrow}>Game room foundation</p>
+      <p className={styles.eyebrow}>Play / Practice</p>
       <h1 id="play-title">Read the room.</h1>
       <p className={styles.intro}>
-        Create a three-player Football room and enter a bounded field of
-        possible clubs.
+        Play a three-player practice match against two simulated opponents.
       </p>
+
+      {notice === "practice-session-ended" ? (
+        <p className={styles.sessionNotice} role="status">
+          Practice session ended. Start a new match.
+        </p>
+      ) : null}
 
       <dl className={styles.gameFacts}>
         <div>
@@ -57,14 +90,25 @@ export function PlayEntry() {
       <div className={styles.entryAction}>
         <button
           className={styles.primaryButton}
-          disabled={isCreating}
-          onClick={createRoom}
+          disabled={creatingMode !== null}
+          onClick={createPracticeRoom}
           type="button"
         >
-          {isCreating ? "Creating Room…" : "Create Room"}
+          {creatingMode === "practice" ? "Preparing Match…" : "Practice Match"}
         </button>
-        <span>Prototype host / {PROTOTYPE_HOST_NAME}</span>
+        <span>{PROTOTYPE_HOST_NAME} vs Atlas + Nova</span>
       </div>
+
+      {IS_DEVELOPMENT ? (
+        <button
+          className={styles.secondaryButton}
+          disabled={creatingMode !== null}
+          onClick={() => void createDebugRoom()}
+          type="button"
+        >
+          {creatingMode === "debug" ? "Creating…" : "Create development room"}
+        </button>
+      ) : null}
 
       <p className={styles.errorMessage} role="alert" aria-live="polite">
         {error}

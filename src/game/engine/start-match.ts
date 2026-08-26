@@ -47,6 +47,7 @@ export function startMatch(
   const match: Match = {
     id: input.matchId,
     roomId: room.id,
+    mode: room.mode,
     status: "active",
     currentRound: 1,
     currentPhase: "round_1",

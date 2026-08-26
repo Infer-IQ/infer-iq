@@ -11,8 +11,10 @@ test("creates a valid three-player prototype room", () => {
   assert.equal(room.maxPlayers, 3);
   assert.equal(room.category, "football");
   assert.equal(room.cardPool, "clubs");
+  assert.equal(room.mode, "standard");
   assert.equal(room.players.length, 3);
   assert.deepEqual(room.players.map((player) => player.seat), [1, 2, 3]);
+  assert.ok(room.players.every((player) => player.playerType === "human"));
 });
 
 test("a room cannot exceed its maximum player count", () => {

@@ -9,11 +9,11 @@ import {
 } from "../ui/public-clue-history.ts";
 
 const PLAYERS: readonly Player[] = [
-  { id: "player_one", displayName: "Joseph", seat: 1, status: "playing", isHost: true },
-  { id: "player_two", displayName: "Player Two", seat: 2, status: "playing", isHost: false },
-  { id: "player_three", displayName: "Player Three", seat: 3, status: "playing", isHost: false },
-  { id: "player_four", displayName: "Player Four", seat: 4, status: "playing", isHost: false },
-  { id: "player_five", displayName: "Player Five", seat: 5, status: "playing", isHost: false },
+  { id: "player_one", displayName: "Joseph", seat: 1, status: "playing", isHost: true, playerType: "human" },
+  { id: "player_two", displayName: "Player Two", seat: 2, status: "playing", isHost: false, playerType: "human" },
+  { id: "player_three", displayName: "Player Three", seat: 3, status: "playing", isHost: false, playerType: "human" },
+  { id: "player_four", displayName: "Player Four", seat: 4, status: "playing", isHost: false, playerType: "human" },
+  { id: "player_five", displayName: "Player Five", seat: 5, status: "playing", isHost: false, playerType: "human" },
 ];
 
 function clue(playerId: string, round: 1 | 2 | 4, text: string): RevealedClue {

@@ -99,6 +99,7 @@ export function getPlayerView(
   return {
     id: match.id,
     roomId: match.roomId,
+    mode: match.mode,
     status: match.status,
     currentRound: match.currentRound,
     currentPhase: match.currentPhase,

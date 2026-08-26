@@ -2,6 +2,8 @@ export type GameCategory = "football";
 export type CardPoolId = "clubs";
 export type RoomSize = 3 | 4 | 5;
 export type Seat = 1 | 2 | 3 | 4 | 5;
+export type RoomMode = "standard" | "practice";
+export type PlayerType = "human" | "bot";
 
 export type PlayerStatus = "joined" | "ready" | "playing" | "finished";
 export type RoomStatus = "lobby" | "starting" | "in_match" | "completed";
@@ -191,10 +193,12 @@ export interface Player {
   seat: Seat;
   status: PlayerStatus;
   isHost: boolean;
+  playerType: PlayerType;
 }
 
 export interface Room {
   id: string;
+  mode: RoomMode;
   category: GameCategory;
   cardPool: CardPoolId;
   maxPlayers: RoomSize;
@@ -211,6 +215,7 @@ export interface MatchPlayer extends Player {
 export interface Match {
   id: string;
   roomId: string;
+  mode: RoomMode;
   status: MatchStatus;
   currentRound: MatchRound;
   currentPhase: MatchPhase;

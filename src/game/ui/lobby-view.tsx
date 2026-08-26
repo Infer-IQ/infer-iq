@@ -21,15 +21,18 @@ export function LobbyView({
 }: LobbyViewProps) {
   const seats = Array.from({ length: room.maxPlayers }, (_, index) => index + 1);
   const canStart = isRoomReadyToStart(room);
+  const isPractice = room.mode === "practice";
 
   return (
     <section className={styles.roomPanel} aria-labelledby="room-title">
       <div className={styles.roomHeading}>
         <div>
-          <p className={styles.eyebrow}>Room / Lobby</p>
+          <p className={styles.eyebrow}>{isPractice ? "Practice / Lobby" : "Room / Lobby"}</p>
           <h1 id="room-title">Football <span>— Clubs</span></h1>
         </div>
-        <span className={styles.statusBadge}>Waiting for players</span>
+        <span className={styles.statusBadge}>
+          {isPractice ? "Practice room ready" : "Waiting for players"}
+        </span>
       </div>
 
       <div className={styles.lobbyLayout}>
@@ -50,13 +53,18 @@ export function LobbyView({
                   {player ? (
                     <>
                       <div className={styles.playerIdentity}>
-                        <strong>{player.displayName}</strong>
+                        <div className={styles.playerNameLine}>
+                          <strong>{player.displayName}</strong>
+                          {player.playerType === "bot" ? (
+                            <span className={styles.botBadge}>Bot</span>
+                          ) : null}
+                        </div>
                         <span>{player.isHost ? "Host" : `Seat ${seat}`}</span>
                       </div>
                       <span className={isReady ? styles.readyState : styles.waitingState}>
                         {isReady ? "Ready" : "Not ready"}
                       </span>
-                      {isDevelopment ? (
+                      {isDevelopment && !isPractice ? (
                         <button
                           className={styles.smallButton}
                           disabled={busyAction !== null}
@@ -78,7 +86,7 @@ export function LobbyView({
             })}
           </ol>
 
-          {isDevelopment && room.players.length < room.maxPlayers ? (
+          {isDevelopment && !isPractice && room.players.length < room.maxPlayers ? (
             <button
               className={styles.secondaryButton}
               disabled={busyAction !== null}
@@ -92,10 +100,11 @@ export function LobbyView({
 
         <aside className={styles.startPanel}>
           <p className={styles.eyebrow}>Host controls</p>
-          <h2>Start when the room is certain.</h2>
+          <h2>{isPractice ? "Your practice table is ready." : "Start when the room is certain."}</h2>
           <p>
-            Three occupied seats. Three ready players. Unique cards are assigned
-            only after the host starts the match.
+            {isPractice
+              ? "Atlas and Nova are simulated opponents. Unique cards are assigned only after you start the match."
+              : "Three occupied seats. Three ready players. Unique cards are assigned only after the host starts the match."}
           </p>
           <button
             className={styles.primaryButton}

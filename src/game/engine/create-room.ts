@@ -1,12 +1,13 @@
 import { GAME_CONFIG } from "../config.ts";
 import { assertGameRule } from "../domain/errors.ts";
-import type { Room } from "../domain/types.ts";
+import type { Room, RoomMode } from "../domain/types.ts";
 
 export interface CreateRoomInput {
   roomId: string;
   hostPlayerId: string;
   hostDisplayName: string;
   createdAt: string;
+  mode?: RoomMode;
 }
 
 export function createRoom(input: CreateRoomInput): Room {
@@ -15,6 +16,7 @@ export function createRoom(input: CreateRoomInput): Room {
 
   return {
     id: input.roomId,
+    mode: input.mode ?? "standard",
     category: GAME_CONFIG.category,
     cardPool: GAME_CONFIG.pool,
     maxPlayers: GAME_CONFIG.currentPrototypeRoomSize,
@@ -27,6 +29,7 @@ export function createRoom(input: CreateRoomInput): Room {
         seat: 1,
         status: "joined",
         isHost: true,
+        playerType: "human",
       },
     ],
     createdAt: input.createdAt,

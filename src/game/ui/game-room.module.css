@@ -43,6 +43,17 @@
   line-height: 1.7;
 }
 
+.sessionNotice {
+  margin: 24px 0 0;
+  padding: 14px 16px;
+  border: 1px solid rgba(var(--football-accent-rgb), 0.3);
+  border-radius: 12px;
+  color: var(--text-secondary);
+  background: rgba(var(--football-accent-rgb), 0.06);
+  font-size: 11px;
+  line-height: 1.5;
+}
+
 .gameFacts {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -284,6 +295,36 @@
   min-width: 0;
   flex-direction: column;
   gap: 5px;
+}
+
+.playerNameLine,
+.opponentIdentity {
+  display: flex;
+  min-width: 0;
+  align-items: center;
+  gap: 8px;
+}
+
+.playerNameLine strong,
+.opponentIdentity strong {
+  min-width: 0;
+}
+
+.botBadge {
+  display: inline-flex;
+  min-height: 18px;
+  flex: 0 0 auto;
+  align-items: center;
+  padding: 0 7px;
+  border: 1px solid rgba(var(--football-accent-rgb), 0.34);
+  border-radius: 999px;
+  color: var(--football-accent) !important;
+  background: rgba(var(--football-accent-rgb), 0.07);
+  font-size: 7px !important;
+  font-weight: 800 !important;
+  letter-spacing: 0.11em !important;
+  line-height: 1;
+  text-transform: uppercase;
 }
 
 .playerIdentity strong,
@@ -530,12 +571,47 @@
 
 .clueChoicePanel,
 .clueLockedPanel,
-.reasoningPanel {
+.reasoningPanel,
+.practicePhasePanel {
   min-width: 0;
   padding: clamp(20px, 3.5vw, 34px);
   border: 1px solid var(--line);
   border-radius: 18px;
   background: var(--panel-bg-strong);
+}
+
+.practicePhasePanel h2 {
+  margin: 8px 0 0;
+  font-family: "Bodoni Moda Variable", Georgia, serif;
+  font-size: clamp(30px, 3.5vw, 44px);
+  font-weight: 500;
+  line-height: 1;
+  letter-spacing: -0.04em;
+}
+
+.practicePhasePanel > p:not(.eyebrow) {
+  max-width: 540px;
+  margin: 16px 0 0;
+  color: var(--text-secondary);
+  font-size: 11px;
+  line-height: 1.65;
+}
+
+.practicePhasePanel > .primaryButton {
+  margin-top: 26px;
+}
+
+.practiceResultActions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 26px;
+}
+
+.practiceResultActions .primaryButton,
+.practiceResultActions .secondaryButton {
+  min-width: 150px;
+  margin-top: 0;
 }
 
 .clueChoiceHeader,
@@ -894,9 +970,11 @@
   text-transform: uppercase;
 }
 
-.opponentCard > strong {
-  display: block;
+.opponentIdentity {
   margin-top: 10px;
+}
+
+.opponentIdentity strong {
   overflow: hidden;
   font-size: clamp(15px, 2vw, 18px);
   text-overflow: ellipsis;
@@ -1234,6 +1312,7 @@
 .playerClueTab:focus-visible,
 .playerClueTabActive:focus-visible,
 .playerCluePanel:focus-visible,
+.practicePhasePanel .primaryButton:focus-visible,
 .debugClueState summary:focus-visible,
 .clueAudit summary:focus-visible,
 .rawState summary:focus-visible {
@@ -1421,7 +1500,10 @@
 
   .confirmationActions,
   .confirmationActions .primaryButton,
-  .confirmationActions .secondaryButton {
+  .confirmationActions .secondaryButton,
+  .practiceResultActions,
+  .practiceResultActions .primaryButton,
+  .practiceResultActions .secondaryButton {
     width: 100%;
   }
 

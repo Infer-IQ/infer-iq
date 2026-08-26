@@ -12,6 +12,11 @@ interface GameConfiguration {
   pool: CardPoolId;
   rounds: MatchRound;
   clueSelectionSeconds: number;
+  practiceSessionHours: number;
+  practiceBotDecisionDelayMs: Readonly<{
+    seat_2: number;
+    seat_3: number;
+  }>;
   roundDurationsSeconds: Readonly<{
     round_1: number;
     round_2: number;
@@ -28,6 +33,11 @@ export const GAME_CONFIG = {
   pool: "clubs",
   rounds: 5,
   clueSelectionSeconds: 15,
+  practiceSessionHours: 6,
+  practiceBotDecisionDelayMs: {
+    seat_2: 2_500,
+    seat_3: 4_500,
+  },
   roundDurationsSeconds: {
     round_1: 60,
     round_2: 60,

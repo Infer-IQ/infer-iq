@@ -15,11 +15,14 @@ Then open `http://localhost:3000`.
 
 Prototype routes:
 
-- `/play` — create a three-player Football room
-- `/play/room/[roomId]` — lobby, private player view, and state-machine debug UI
+- `/play` — start a production-safe three-player Football Practice Match
+- `/play/room/[roomId]` — lobby, private player view, and match flow
 
-The room and match repositories are process-local prototype storage. Domain
-logic lives under `src/game` and does not depend on that storage implementation.
+Standard development rooms still use process-local repositories and are not a
+production multiplayer backend. Practice Match sessions run the same domain
+engine in tab-local session storage so a single player can play reliably across
+serverless requests and refreshes without introducing a database. Closing the
+tab or leaving the match ends that local session.
 
 ## Checks
 
