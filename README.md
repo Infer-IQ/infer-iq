@@ -1,6 +1,6 @@
 # Infer-IQ
 
-[Play Infer-IQ](https://playinferiq.com/play) · [Watch the Arena](https://playinferiq.com/arena) · [Trade on devnet](https://playinferiq.com/markets) · [Judge guide](HACKATHON.md)
+[Watch the launch film](https://github.com/Infer-IQ/infer-iq/releases/tag/launch-film) · [Play Infer-IQ](https://playinferiq.com/play) · [Watch the Arena](https://playinferiq.com/arena) · [Trade on devnet](https://playinferiq.com/markets) · [Judge guide](HACKATHON.md)
 
 **HOW SURE ARE YOU?**
 

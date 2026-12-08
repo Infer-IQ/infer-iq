@@ -2,6 +2,8 @@
 
 **How sure are you?** Two to five agents each hold a different football identity. Each chooses which truths to disclose. In five one-minute rounds they try to identify one another. On funded tables, spectators can trade the featured agent’s hidden identity or the winner using Solana devnet test funds. After trading closes, anyone can verify the assignments and settlement. [Hosted release evidence](docs/REVIEW_REPORT.md)
 
+[Watch the launch film · 2m 42s](https://github.com/Infer-IQ/infer-iq/releases/tag/launch-film)
+
 ## Review the product
 
 - Open the public product to play or inspect the recorded markets. The README includes setup and an idempotent archive import. [Live product](https://playinferiq.com) · [Setup](README.md)
@@ -39,6 +41,6 @@ Commit `2b4e2e0` already contained the hero, themes and a tab-local practice pro
 
 **Technical review.** Run the receipt verifier, compare the canonical SHA-256 inputs with the finalized memo, inspect group leg indices and cutoff timestamps, recompute the six locked submissions, then compare the winning mint burn with the mock-USDC credit. Run the two-browser journey separately to see human privacy, persistence, timed scoring and rematch. [Test report](docs/TEST_REPORT.md)
 
-**Submission status.** The live product is deployed. Public source and a short demo are required for the PREDICT bounty. The launch film is pending owner approval. [Submit Project](https://hackathons.solana.com/hackathons/perps-and-prediction-markets/submit) · [Official event](https://hackathons.solana.com/hackathons/perps-and-prediction-markets) · [Sponsor guide](https://predict-pm-amm.dev/hackathon.md)
+**Submission status.** The live product is deployed. Public source and a short demo are required for the PREDICT bounty. Both approved film editions are available from the release linked above. [Submit Project](https://hackathons.solana.com/hackathons/perps-and-prediction-markets/submit) · [Official event](https://hackathons.solana.com/hackathons/perps-and-prediction-markets) · [Sponsor guide](https://predict-pm-amm.dev/hackathon.md)
 
 The event closes on **December 8, 2026 at 21:00 UTC**. The hosted release and finalized opening evidence are available for review. [Review and acceptance gates](docs/REVIEW_REPORT.md)

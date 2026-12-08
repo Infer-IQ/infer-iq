@@ -15,4 +15,12 @@ The owner authorized public redistribution of the three generated hero images an
 
 Before publication, the GitHub repository contained two branches, zero tags, no issues, pull requests, comments, releases or release attachments, and no Actions runs, caches or artifacts. Discussions, Pages and the wiki were disabled. The existing Vercel deployment records and their GitHub status metadata were included in the exposure review.
 
-For the registered team's submission, use the public repository and deployed application. Add the launch film after owner approval. The judge guide identifies the pre-hackathon baseline and the independently recorded engineering transactions. The main event closes December 8 at 21:00 UTC. [Judge guide](../HACKATHON.md) · [Live app](https://playinferiq.com) · [Official submission form](https://hackathons.solana.com/hackathons/perps-and-prediction-markets/submit)
+For the registered team's submission, use the public repository and deployed application. [Watch or download the approved launch film](https://github.com/Infer-IQ/infer-iq/releases/tag/launch-film). The judge guide identifies the pre-hackathon baseline and the independently recorded engineering transactions. The main event closes December 8 at 21:00 UTC. [Judge guide](../HACKATHON.md) · [Live app](https://playinferiq.com) · [Official submission form](https://hackathons.solana.com/hackathons/perps-and-prediction-markets/submit)
+
+## Launch film music credits
+
+**Cold Funk** by Kevin MacLeod ([Incompetech](https://incompetech.com/music/royalty-free/index.html?Search=Search&isrc=USUAN1100499)).
+
+**The Weight of Air – Katabasis II**. ‘Katabasis_II’ by Scott Buckley – released under CC-BY 4.0. www.scottbuckley.com.au. [Original recording](https://www.scottbuckley.com.au/library/katabasis-ii/)
+
+Both recordings are licensed under [Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/). Both edits excerpt, filter, level-adjust and synchronize the music with narration and original sound design.
