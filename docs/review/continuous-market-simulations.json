@@ -1,0 +1,634 @@
+{
+  "at": "2026-12-07T21:52:52.536Z",
+  "method": "Unsigned finalized-state devnet simulations. No messages signed or broadcast.",
+  "match": "f7c07f28-d499-4925-b4d3-7ae8e0fc6b08",
+  "builder": "Hk9Q71GVHUkcXiPMGbBueGxUF8ycfcfFYwecbpRH8kAx",
+  "recovery": [
+    {
+      "market": "ACZrkcVykMBwXEAfNTwLjrYZFMA4bLg2vDCrL2s1HL5G",
+      "slot": 530602561,
+      "builderPreexistingWinningRaw": 0,
+      "collateralReturnedRaw": 9999999,
+      "remainingVaultRaw": 1,
+      "outstandingWinningRaw": 0,
+      "lpRentBefore": 702975,
+      "lpRentAfter": 702975,
+      "outcomeAtaRentBefore": [
+        0,
+        0
+      ],
+      "outcomeAtaRentAfter": [
+        0,
+        0
+      ],
+      "netBuilderLamports": -5000,
+      "fee": 5000
+    },
+    {
+      "market": "Dpqb9cYa2YQHZmkweLsrnEH4g6yMNj5GVjdEoxADuPrx",
+      "slot": 530602571,
+      "builderPreexistingWinningRaw": 0,
+      "collateralReturnedRaw": 10000000,
+      "remainingVaultRaw": 0,
+      "outstandingWinningRaw": 0,
+      "lpRentBefore": 702975,
+      "lpRentAfter": 702975,
+      "outcomeAtaRentBefore": [
+        0,
+        0
+      ],
+      "outcomeAtaRentAfter": [
+        0,
+        0
+      ],
+      "netBuilderLamports": -5000,
+      "fee": 5000
+    },
+    {
+      "market": "2W86D46TKSXDk8eS6Ac3UMMbKTovttaeJmYvnbNuVun1",
+      "slot": 530602580,
+      "builderPreexistingWinningRaw": 0,
+      "collateralReturnedRaw": 9999999,
+      "remainingVaultRaw": 1,
+      "outstandingWinningRaw": 0,
+      "lpRentBefore": 702975,
+      "lpRentAfter": 702975,
+      "outcomeAtaRentBefore": [
+        0,
+        0
+      ],
+      "outcomeAtaRentAfter": [
+        0,
+        0
+      ],
+      "netBuilderLamports": -5000,
+      "fee": 5000
+    },
+    {
+      "market": "3Zy1ZV3Mjsxkzm6AaYSgvmQKuQ1yPpmSqes3LmejHdA8",
+      "slot": 530602589,
+      "builderPreexistingWinningRaw": 0,
+      "collateralReturnedRaw": 10000000,
+      "remainingVaultRaw": 0,
+      "outstandingWinningRaw": 0,
+      "lpRentBefore": 702975,
+      "lpRentAfter": 702975,
+      "outcomeAtaRentBefore": [
+        0,
+        0
+      ],
+      "outcomeAtaRentAfter": [
+        0,
+        0
+      ],
+      "netBuilderLamports": -5000,
+      "fee": 5000
+    },
+    {
+      "market": "wPgjqURG4Zbc1R7CdhcNn3bZKxW4tDweALnWVafeDfB",
+      "slot": 530602597,
+      "builderPreexistingWinningRaw": 0,
+      "collateralReturnedRaw": 9999999,
+      "remainingVaultRaw": 1,
+      "outstandingWinningRaw": 0,
+      "lpRentBefore": 702975,
+      "lpRentAfter": 702975,
+      "outcomeAtaRentBefore": [
+        0,
+        0
+      ],
+      "outcomeAtaRentAfter": [
+        0,
+        0
+      ],
+      "netBuilderLamports": -5000,
+      "fee": 5000
+    },
+    {
+      "market": "6L432wMEtg8dhdLwk4hMx5hDU9hasja4ZXW7DB9YGuE4",
+      "slot": 530602607,
+      "builderPreexistingWinningRaw": 0,
+      "collateralReturnedRaw": 9999999,
+      "remainingVaultRaw": 1,
+      "outstandingWinningRaw": 0,
+      "lpRentBefore": 702975,
+      "lpRentAfter": 702975,
+      "outcomeAtaRentBefore": [
+        0,
+        0
+      ],
+      "outcomeAtaRentAfter": [
+        0,
+        0
+      ],
+      "netBuilderLamports": -5000,
+      "fee": 5000
+    },
+    {
+      "market": "GkpN5A7yFdZ7rcX5BJBW2u1kqz279sDfABBwXHPEDHCT",
+      "slot": 530602616,
+      "builderPreexistingWinningRaw": 0,
+      "collateralReturnedRaw": 9999999,
+      "remainingVaultRaw": 1,
+      "outstandingWinningRaw": 0,
+      "lpRentBefore": 702975,
+      "lpRentAfter": 702975,
+      "outcomeAtaRentBefore": [
+        0,
+        0
+      ],
+      "outcomeAtaRentAfter": [
+        0,
+        0
+      ],
+      "netBuilderLamports": -5000,
+      "fee": 5000
+    },
+    {
+      "market": "8Ks8oNyA7HM1ojUpbJ7vDrs45ek1fod7qgFf6A3dMdkq",
+      "slot": 530602625,
+      "builderPreexistingWinningRaw": 0,
+      "collateralReturnedRaw": 9999999,
+      "remainingVaultRaw": 1,
+      "outstandingWinningRaw": 0,
+      "lpRentBefore": 702975,
+      "lpRentAfter": 702975,
+      "outcomeAtaRentBefore": [
+        0,
+        0
+      ],
+      "outcomeAtaRentAfter": [
+        0,
+        0
+      ],
+      "netBuilderLamports": -5000,
+      "fee": 5000
+    },
+    {
+      "market": "F5aAirx3wHUUR2bnwaNcjtbV1oHLej4mMskAcqHKFEVb",
+      "slot": 530602633,
+      "builderPreexistingWinningRaw": 0,
+      "collateralReturnedRaw": 9999999,
+      "remainingVaultRaw": 1,
+      "outstandingWinningRaw": 0,
+      "lpRentBefore": 702975,
+      "lpRentAfter": 702975,
+      "outcomeAtaRentBefore": [
+        0,
+        0
+      ],
+      "outcomeAtaRentAfter": [
+        0,
+        0
+      ],
+      "netBuilderLamports": -5000,
+      "fee": 5000
+    },
+    {
+      "market": "DQRwsG8ge1gEfNEhuzHXnDpTmXuWGonEg6hXAC32VD6o",
+      "slot": 530602641,
+      "builderPreexistingWinningRaw": 0,
+      "collateralReturnedRaw": 9999999,
+      "remainingVaultRaw": 1,
+      "outstandingWinningRaw": 0,
+      "lpRentBefore": 702975,
+      "lpRentAfter": 702975,
+      "outcomeAtaRentBefore": [
+        0,
+        0
+      ],
+      "outcomeAtaRentAfter": [
+        0,
+        0
+      ],
+      "netBuilderLamports": -5000,
+      "fee": 5000
+    },
+    {
+      "market": "AwWBZkuusrFTYavdQobxqMyQ5wsJqB19NgKTB6ibJw1c",
+      "slot": 530602651,
+      "builderPreexistingWinningRaw": 0,
+      "collateralReturnedRaw": 9999999,
+      "remainingVaultRaw": 1,
+      "outstandingWinningRaw": 0,
+      "lpRentBefore": 702975,
+      "lpRentAfter": 702975,
+      "outcomeAtaRentBefore": [
+        0,
+        0
+      ],
+      "outcomeAtaRentAfter": [
+        0,
+        0
+      ],
+      "netBuilderLamports": -5000,
+      "fee": 5000
+    },
+    {
+      "market": "6Yw3JGgTXdR9ELzVDPyPL3u67J5SALpPcjtqiGroLktj",
+      "slot": 530602659,
+      "builderPreexistingWinningRaw": 0,
+      "collateralReturnedRaw": 9999999,
+      "remainingVaultRaw": 1,
+      "outstandingWinningRaw": 0,
+      "lpRentBefore": 702975,
+      "lpRentAfter": 702975,
+      "outcomeAtaRentBefore": [
+        0,
+        0
+      ],
+      "outcomeAtaRentAfter": [
+        0,
+        0
+      ],
+      "netBuilderLamports": -5000,
+      "fee": 5000
+    }
+  ],
+  "depths": [
+    {
+      "outcomes": 2,
+      "seed": 10,
+      "remaining": 1,
+      "slot": 530603541,
+      "yes": {
+        "oneMockUsdcLossPct": 4.879,
+        "maxMockUsdcAt5Pct": 1.044,
+        "searchBoundReached": false
+      },
+      "no": {
+        "oneMockUsdcLossPct": 4.879,
+        "maxMockUsdcAt5Pct": 1.044,
+        "searchBoundReached": false
+      }
+    },
+    {
+      "outcomes": 2,
+      "seed": 10,
+      "remaining": 0.1,
+      "slot": 530603541,
+      "yes": {
+        "oneMockUsdcLossPct": 10.099,
+        "maxMockUsdcAt5Pct": 0.33,
+        "searchBoundReached": false
+      },
+      "no": {
+        "oneMockUsdcLossPct": 10.099,
+        "maxMockUsdcAt5Pct": 0.33,
+        "searchBoundReached": false
+      }
+    },
+    {
+      "outcomes": 2,
+      "seed": 5,
+      "remaining": 1,
+      "slot": 530603549,
+      "yes": {
+        "oneMockUsdcLossPct": 7.444,
+        "maxMockUsdcAt5Pct": 0.522,
+        "searchBoundReached": false
+      },
+      "no": {
+        "oneMockUsdcLossPct": 7.444,
+        "maxMockUsdcAt5Pct": 0.522,
+        "searchBoundReached": false
+      }
+    },
+    {
+      "outcomes": 2,
+      "seed": 5,
+      "remaining": 0.1,
+      "slot": 530603549,
+      "yes": {
+        "oneMockUsdcLossPct": 15.992,
+        "maxMockUsdcAt5Pct": 0.165,
+        "searchBoundReached": false
+      },
+      "no": {
+        "oneMockUsdcLossPct": 15.992,
+        "maxMockUsdcAt5Pct": 0.165,
+        "searchBoundReached": false
+      }
+    },
+    {
+      "outcomes": 2,
+      "seed": 2,
+      "remaining": 1,
+      "slot": 530603556,
+      "yes": {
+        "oneMockUsdcLossPct": 13.73,
+        "maxMockUsdcAt5Pct": 0.208,
+        "searchBoundReached": false
+      },
+      "no": {
+        "oneMockUsdcLossPct": 13.73,
+        "maxMockUsdcAt5Pct": 0.208,
+        "searchBoundReached": false
+      }
+    },
+    {
+      "outcomes": 2,
+      "seed": 2,
+      "remaining": 0.1,
+      "slot": 530603556,
+      "yes": {
+        "oneMockUsdcLossPct": 27.051,
+        "maxMockUsdcAt5Pct": 0.066,
+        "searchBoundReached": false
+      },
+      "no": {
+        "oneMockUsdcLossPct": 27.051,
+        "maxMockUsdcAt5Pct": 0.066,
+        "searchBoundReached": false
+      }
+    },
+    {
+      "outcomes": 5,
+      "seed": 10,
+      "remaining": 1,
+      "slot": 530603563,
+      "yes": {
+        "oneMockUsdcLossPct": 23.453,
+        "maxMockUsdcAt5Pct": 0.098,
+        "searchBoundReached": false
+      },
+      "no": {
+        "oneMockUsdcLossPct": 3.864,
+        "maxMockUsdcAt5Pct": 1.685,
+        "searchBoundReached": false
+      }
+    },
+    {
+      "outcomes": 5,
+      "seed": 10,
+      "remaining": 0.1,
+      "slot": 530603563,
+      "yes": {
+        "oneMockUsdcLossPct": 43.098,
+        "maxMockUsdcAt5Pct": 0.031,
+        "searchBoundReached": false
+      },
+      "no": {
+        "oneMockUsdcLossPct": 7.121,
+        "maxMockUsdcAt5Pct": 0.532,
+        "searchBoundReached": false
+      }
+    },
+    {
+      "outcomes": 5,
+      "seed": 5,
+      "remaining": 1,
+      "slot": 530603571,
+      "yes": {
+        "oneMockUsdcLossPct": 34.811,
+        "maxMockUsdcAt5Pct": 0.049,
+        "searchBoundReached": false
+      },
+      "no": {
+        "oneMockUsdcLossPct": 5.486,
+        "maxMockUsdcAt5Pct": 0.842,
+        "searchBoundReached": false
+      }
+    },
+    {
+      "outcomes": 5,
+      "seed": 5,
+      "remaining": 0.1,
+      "slot": 530603571,
+      "yes": {
+        "oneMockUsdcLossPct": 55.272,
+        "maxMockUsdcAt5Pct": 0.015,
+        "searchBoundReached": false
+      },
+      "no": {
+        "oneMockUsdcLossPct": 10.538,
+        "maxMockUsdcAt5Pct": 0.266,
+        "searchBoundReached": false
+      }
+    },
+    {
+      "outcomes": 5,
+      "seed": 2,
+      "remaining": 1,
+      "slot": 530603579,
+      "yes": {
+        "oneMockUsdcLossPct": 51.288,
+        "maxMockUsdcAt5Pct": 0.019,
+        "searchBoundReached": false
+      },
+      "no": {
+        "oneMockUsdcLossPct": 9.262,
+        "maxMockUsdcAt5Pct": 0.337,
+        "searchBoundReached": false
+      }
+    },
+    {
+      "outcomes": 5,
+      "seed": 2,
+      "remaining": 0.1,
+      "slot": 530603579,
+      "yes": {
+        "oneMockUsdcLossPct": 68.084,
+        "maxMockUsdcAt5Pct": 0.006,
+        "searchBoundReached": false
+      },
+      "no": {
+        "oneMockUsdcLossPct": 15.806,
+        "maxMockUsdcAt5Pct": 0.106,
+        "searchBoundReached": false
+      }
+    },
+    {
+      "outcomes": 10,
+      "seed": 10,
+      "remaining": 1,
+      "slot": 530603585,
+      "yes": {
+        "oneMockUsdcLossPct": 46.317,
+        "maxMockUsdcAt5Pct": 0.028,
+        "searchBoundReached": false
+      },
+      "no": {
+        "oneMockUsdcLossPct": 3.267,
+        "maxMockUsdcAt5Pct": 2.73,
+        "searchBoundReached": false
+      }
+    },
+    {
+      "outcomes": 10,
+      "seed": 10,
+      "remaining": 0.1,
+      "slot": 530603585,
+      "yes": {
+        "oneMockUsdcLossPct": 66.758,
+        "maxMockUsdcAt5Pct": 0.008,
+        "searchBoundReached": false
+      },
+      "no": {
+        "oneMockUsdcLossPct": 5.358,
+        "maxMockUsdcAt5Pct": 0.863,
+        "searchBoundReached": false
+      }
+    },
+    {
+      "outcomes": 10,
+      "seed": 5,
+      "remaining": 1,
+      "slot": 530603593,
+      "yes": {
+        "oneMockUsdcLossPct": 59.225,
+        "maxMockUsdcAt5Pct": 0.014,
+        "searchBoundReached": false
+      },
+      "no": {
+        "oneMockUsdcLossPct": 4.33,
+        "maxMockUsdcAt5Pct": 1.365,
+        "searchBoundReached": false
+      }
+    },
+    {
+      "outcomes": 10,
+      "seed": 5,
+      "remaining": 0.1,
+      "slot": 530603593,
+      "yes": {
+        "oneMockUsdcLossPct": 75.979,
+        "maxMockUsdcAt5Pct": 0.004,
+        "searchBoundReached": false
+      },
+      "no": {
+        "oneMockUsdcLossPct": 7.337,
+        "maxMockUsdcAt5Pct": 0.431,
+        "searchBoundReached": false
+      }
+    },
+    {
+      "outcomes": 10,
+      "seed": 2,
+      "remaining": 1,
+      "slot": 530603601,
+      "yes": {
+        "oneMockUsdcLossPct": 73.172,
+        "maxMockUsdcAt5Pct": 0.005,
+        "searchBoundReached": false
+      },
+      "no": {
+        "oneMockUsdcLossPct": 6.63,
+        "maxMockUsdcAt5Pct": 0.546,
+        "searchBoundReached": false
+      }
+    },
+    {
+      "outcomes": 10,
+      "seed": 2,
+      "remaining": 0.1,
+      "slot": 530603601,
+      "yes": {
+        "oneMockUsdcLossPct": 83.908,
+        "maxMockUsdcAt5Pct": 0.001,
+        "searchBoundReached": false
+      },
+      "no": {
+        "oneMockUsdcLossPct": 9.777,
+        "maxMockUsdcAt5Pct": 0.172,
+        "searchBoundReached": false
+      }
+    },
+    {
+      "outcomes": 25,
+      "seed": 10,
+      "remaining": 1,
+      "slot": 530603609,
+      "yes": {
+        "oneMockUsdcLossPct": 72.319,
+        "maxMockUsdcAt5Pct": 0.006,
+        "searchBoundReached": false
+      },
+      "no": {
+        "oneMockUsdcLossPct": 2.705,
+        "maxMockUsdcAt5Pct": 9.486,
+        "searchBoundReached": false
+      }
+    },
+    {
+      "outcomes": 25,
+      "seed": 10,
+      "remaining": 0.1,
+      "slot": 530603609,
+      "yes": {
+        "oneMockUsdcLossPct": 85.355,
+        "maxMockUsdcAt5Pct": 0.002,
+        "searchBoundReached": false
+      },
+      "no": {
+        "oneMockUsdcLossPct": 3.755,
+        "maxMockUsdcAt5Pct": 2.999,
+        "searchBoundReached": false
+      }
+    },
+    {
+      "outcomes": 25,
+      "seed": 5,
+      "remaining": 1,
+      "slot": 530603617,
+      "yes": {
+        "oneMockUsdcLossPct": 81.035,
+        "maxMockUsdcAt5Pct": 0.003,
+        "searchBoundReached": false
+      },
+      "no": {
+        "oneMockUsdcLossPct": 3.258,
+        "maxMockUsdcAt5Pct": 4.743,
+        "searchBoundReached": false
+      }
+    },
+    {
+      "outcomes": 25,
+      "seed": 5,
+      "remaining": 0.1,
+      "slot": 530603617,
+      "yes": {
+        "oneMockUsdcLossPct": 90.035,
+        "maxMockUsdcAt5Pct": 0.001,
+        "searchBoundReached": false
+      },
+      "no": {
+        "oneMockUsdcLossPct": 4.586,
+        "maxMockUsdcAt5Pct": 1.5,
+        "searchBoundReached": false
+      }
+    },
+    {
+      "outcomes": 25,
+      "seed": 2,
+      "remaining": 1,
+      "slot": 530603624,
+      "yes": {
+        "oneMockUsdcLossPct": 88.673,
+        "maxMockUsdcAt5Pct": 0.001,
+        "searchBoundReached": false
+      },
+      "no": {
+        "oneMockUsdcLossPct": 4.309,
+        "maxMockUsdcAt5Pct": 1.897,
+        "searchBoundReached": false
+      }
+    },
+    {
+      "outcomes": 25,
+      "seed": 2,
+      "remaining": 0.1,
+      "slot": 530603624,
+      "yes": {
+        "oneMockUsdcLossPct": 93.551,
+        "maxMockUsdcAt5Pct": 0,
+        "searchBoundReached": false
+      },
+      "no": {
+        "oneMockUsdcLossPct": 5.365,
+        "maxMockUsdcAt5Pct": 0.6,
+        "searchBoundReached": false
+      }
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "browser": "158.0.8127.38",
+  "match": "67ac72b0-268e-48c2-af9f-9eef647d40d9",
+  "origins": [
+    {
+      "origin": "http://localhost:3120",
+      "sameOrigin": 200,
+      "foreignOrigin": 403,
+      "crossAlias": 403
+    },
+    {
+      "origin": "http://127.0.0.1:3120",
+      "sameOrigin": 200,
+      "foreignOrigin": 403,
+      "crossAlias": 403
+    }
+  ],
+  "theme": [
+    {
+      "mode": "high",
+      "count": 20,
+      "medianMs": 142.79999999701977,
+      "p95Ms": 195.60000000149012,
+      "filter": "blur(6px) saturate(1.12)"
+    },
+    {
+      "mode": "balanced",
+      "count": 20,
+      "medianMs": 145.10000000149012,
+      "p95Ms": 203.59999999403954,
+      "filter": "blur(6px) saturate(1.12)"
+    },
+    {
+      "mode": "lightweight",
+      "count": 20,
+      "medianMs": 149.30000000447035,
+      "p95Ms": 212.29999999701977,
+      "filter": "none"
+    }
+  ],
+  "wallet": {
+    "address": "4jFpmcZQ5aZyuzxYwuTLReVF5FxB2DmysotjsC1HdN64",
+    "devnetSOL": 0,
+    "onboarding": "browser burner persisted across reload",
+    "transactions": 0
+  },
+  "dossier": {
+    "switchesMeasured": 90,
+    "heapBytesAfterGC": [
+      3845944,
+      3882948,
+      3892740
+    ],
+    "p95TwoFrameMs": [
+      35.600000001490116,
+      34.5
+    ]
+  },
+  "icon": {
+    "status": 200,
+    "type": "image/x-icon"
+  }
+}

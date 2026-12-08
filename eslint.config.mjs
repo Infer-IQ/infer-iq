@@ -8,6 +8,7 @@ const config = [
   {
     ignores: [
     ".next/**",
+    ".infer-iq/**",
     "node_modules/**",
     "design-references/**",
     "infer_iq_codex_starter/**",

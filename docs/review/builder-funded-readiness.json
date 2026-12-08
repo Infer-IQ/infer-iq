@@ -1,0 +1,192 @@
+{
+  "cluster": "Solana Devnet",
+  "faucet": "https://pm-amm-devnet.vercel.app/api/faucet",
+  "faucetRequests": 1,
+  "before": {
+    "finalizedSlot": 530628415,
+    "lamports": 10643494975,
+    "mockUsdcRaw": "698007235"
+  },
+  "after": {
+    "at": "2026-12-07T23:33:23.856Z",
+    "finalizedBalanceSlot": 530628771,
+    "owner": "Hk9Q71GVHUkcXiPMGbBueGxUF8ycfcfFYwecbpRH8kAx",
+    "mint": "3WQ8hCqTNwjrh8WzE2XyoZoUrd1miPcwWfMkmFPUMEWZ",
+    "tokenAccount": "DvVLYc9EGEypt2GWBwyuaCaiXPcBx58AvL8sVoBX6eNX",
+    "lamports": 10643494975,
+    "mockUsdcRaw": "1698007235",
+    "signature": "5exLy2euX19ZcVguJnMSXV8grwPCEthHkPo1xYDWBKfYWit7s7StEc6G2p3dW7aeSJk2c4bY4FPKHiuRQiCMBohG",
+    "finalizedTransactionSlot": 530628560,
+    "blockTimeUTC": "2026-12-07T23:32:35.000Z",
+    "preRaw": "698007235",
+    "postRaw": "1698007235",
+    "creditRaw": "1000000000",
+    "feePayer": "EftrgEw3B744jSihxjrWcX7pW7Y6WTxBJw7RhrGbU2vi"
+  },
+  "refreshedPricing": {
+    "at": "2026-12-07T23:33:29.011Z",
+    "slot": 530628793,
+    "rows": [
+      {
+        "agents": 2,
+        "groups": 2,
+        "legs": 12,
+        "creation": 340386700,
+        "resolution": 70000,
+        "total": 340456700,
+        "mockUSDC": 120,
+        "shortfall": 0
+      },
+      {
+        "agents": 3,
+        "groups": 2,
+        "legs": 18,
+        "creation": 507183850,
+        "resolution": 100000,
+        "total": 507283850,
+        "mockUSDC": 180,
+        "shortfall": 0
+      },
+      {
+        "agents": 4,
+        "groups": 2,
+        "legs": 24,
+        "creation": 673981000,
+        "resolution": 130000,
+        "total": 674111000,
+        "mockUSDC": 240,
+        "shortfall": 0
+      },
+      {
+        "agents": 5,
+        "groups": 2,
+        "legs": 30,
+        "creation": 840778150,
+        "resolution": 160000,
+        "total": 840938150,
+        "mockUSDC": 300,
+        "shortfall": 0
+      }
+    ],
+    "cycleLamports": 2362789700,
+    "seedMockUSDC": 840,
+    "legs": 84,
+    "feePerTransactionLamports": 5000,
+    "method": "Unsigned devnet simulations and protocol fees, unchanged seed and gameplay."
+  },
+  "reserves": {
+    "treasuryLamports": 10000000,
+    "recoveryLamportsPerMatch": 100000,
+    "simulationCollateralRaw": "1000000"
+  },
+  "scope": "One winner group and one featured identity group per battle. No assumed LP recoveries. The review database had no active funding or recycling obligations.",
+  "funding": {
+    "startup": {
+      "waves": 1,
+      "required": {
+        "sol": "2.373189700",
+        "mockUSDC": "841.000000"
+      },
+      "surplusAfterReserves": {
+        "sol": "8.270305275",
+        "mockUSDC": "857.007235"
+      },
+      "shortfall": {
+        "sol": "0.000000000",
+        "mockUSDC": "0.000000"
+      }
+    },
+    "startupAndFirstSuccessors": {
+      "waves": 2,
+      "required": {
+        "sol": "4.736379400",
+        "mockUSDC": "1681.000000"
+      },
+      "surplusAfterReserves": {
+        "sol": "5.907115575",
+        "mockUSDC": "17.007235"
+      },
+      "shortfall": {
+        "sol": "0.000000000",
+        "mockUSDC": "0.000000"
+      }
+    },
+    "hourly24h": {
+      "waves": 25,
+      "required": {
+        "sol": "59.089742500",
+        "mockUSDC": "21001.000000"
+      },
+      "surplusAfterReserves": {
+        "sol": "0.000000000",
+        "mockUSDC": "0.000000"
+      },
+      "shortfall": {
+        "sol": "48.446247525",
+        "mockUSDC": "19302.992765"
+      }
+    },
+    "hourly72h": {
+      "waves": 73,
+      "required": {
+        "sol": "172.522848100",
+        "mockUSDC": "61321.000000"
+      },
+      "surplusAfterReserves": {
+        "sol": "0.000000000",
+        "mockUSDC": "0.000000"
+      },
+      "shortfall": {
+        "sol": "161.879353125",
+        "mockUSDC": "59622.992765"
+      }
+    },
+    "hourly7d": {
+      "waves": 169,
+      "required": {
+        "sol": "399.389059300",
+        "mockUSDC": "141961.000000"
+      },
+      "surplusAfterReserves": {
+        "sol": "0.000000000",
+        "mockUSDC": "0.000000"
+      },
+      "shortfall": {
+        "sol": "388.745564325",
+        "mockUSDC": "140262.992765"
+      }
+    },
+    "hourly8d": {
+      "waves": 193,
+      "required": {
+        "sol": "456.105612100",
+        "mockUSDC": "162121.000000"
+      },
+      "surplusAfterReserves": {
+        "sol": "0.000000000",
+        "mockUSDC": "0.000000"
+      },
+      "shortfall": {
+        "sol": "445.462117125",
+        "mockUSDC": "160422.992765"
+      }
+    },
+    "daily8d": {
+      "waves": 9,
+      "required": {
+        "sol": "21.278707300",
+        "mockUSDC": "7561.000000"
+      },
+      "surplusAfterReserves": {
+        "sol": "0.000000000",
+        "mockUSDC": "0.000000"
+      },
+      "shortfall": {
+        "sol": "10.635212325",
+        "mockUSDC": "5862.992765"
+      }
+    }
+  },
+  "additionalFundedExhibitions": 0,
+  "workerActivated": false
+}

@@ -1,0 +1,35 @@
+{
+  "at": "2026-12-07T17:21:21.749Z",
+  "browser": "158.0.4370.61",
+  "cases": [
+    {
+      "width": 320,
+      "theme": "dark",
+      "agentProfile": true,
+      "division": 4,
+      "archivedIdentityMarket": true,
+      "reducedMotion": true
+    },
+    {
+      "width": 1440,
+      "theme": "light",
+      "agentProfile": true,
+      "division": 4,
+      "archivedIdentityMarket": true,
+      "reducedMotion": true
+    }
+  ],
+  "errors": [],
+  "finalPreview": {
+    "at": "2026-12-07T17:25:51.343Z",
+    "arenaSeats": "2–5",
+    "formats": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "heartbeatFresh": true,
+    "fundedNewMarkets": false
+  }
+}

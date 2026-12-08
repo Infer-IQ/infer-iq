@@ -1,0 +1,60 @@
+{
+  "at": "2026-12-07T22:45:29.540Z",
+  "source": "Isolated UI fixtures and intercepted wallet/RPC. No network signatures or broadcasts.",
+  "formats": [
+    {
+      "agents": 2,
+      "candidates": 10
+    },
+    {
+      "agents": 3,
+      "candidates": 15
+    },
+    {
+      "agents": 4,
+      "candidates": 20
+    },
+    {
+      "agents": 5,
+      "candidates": 25
+    }
+  ],
+  "layouts": [
+    {
+      "width": 1440,
+      "theme": "dark",
+      "noOverflow": true,
+      "countdownAboveFold": true
+    },
+    {
+      "width": 1440,
+      "theme": "light",
+      "noOverflow": true,
+      "countdownAboveFold": true
+    },
+    {
+      "width": 390,
+      "theme": "light",
+      "noOverflow": true,
+      "countdownAboveFold": true
+    },
+    {
+      "width": 320,
+      "theme": "dark",
+      "noOverflow": true,
+      "countdownAboveFold": true
+    }
+  ],
+  "checks": [
+    "Debounce, stale response cancellation, four operations, spendable balances and sell fractions",
+    "Minimum output and slippage, quote expiry and retry",
+    "Keyboard tabs/radios, explicit review before wallet request, rejection and approval through a test provider",
+    "Interrupted submission, reload and reconciliation without resending, successful confirmation and positions",
+    "Open and closed fixtures",
+    "Pre-market, pre-match, actual public reveals before round completion, R1–R5 milestones and evidence inspection",
+    "Two-hour client clock skew, late arrival, reconnect, stale response rejection, last-minute and last-seconds warning",
+    "Deadline locks an already reviewed order without another server response",
+    "Delayed verification, result reveal, partial settlement, confirmation, isolated claim approval and reconciliation"
+  ],
+  "browser": "158.0.8127.38"
+}

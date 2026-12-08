@@ -1,0 +1,159 @@
+{
+  "sourceQuote": "2026-12-07T21:37:05.942Z",
+  "balances": {
+    "sol": 0.643494975,
+    "usdcRaw": "698007235"
+  },
+  "scope": "One winner group and one featured identity group per division. 10 mock USDC per leg. Five minutes of gameplay.",
+  "reserves": "0.010000000 SOL treasury, 0.000100000 SOL per match, 1 mock USDC retained for unsigned readiness probes. No collateral credits before finalized recovery.",
+  "hourly": {
+    "startup": {
+      "waves": 1,
+      "lifecycleSOL": "2.362789700",
+      "seedMockUsdc": "840.000000",
+      "requiredSOL": "2.373189700",
+      "shortfallSOL": "1.729694725",
+      "requiredMockUsdc": "841.000000",
+      "shortfallMockUsdc": "142.992765",
+      "additionalOptionalLpFeesSOL": "0.000420000",
+      "requiredSOLWithLpFees": "2.373609700",
+      "shortfallSOLWithLpFees": "1.730114725"
+    },
+    "startupPlusSuccessors": {
+      "waves": 2,
+      "lifecycleSOL": "4.725579400",
+      "seedMockUsdc": "1680.000000",
+      "requiredSOL": "4.736379400",
+      "shortfallSOL": "4.092884425",
+      "requiredMockUsdc": "1681.000000",
+      "shortfallMockUsdc": "982.992765",
+      "additionalOptionalLpFeesSOL": "0.000840000",
+      "requiredSOLWithLpFees": "4.737219400",
+      "shortfallSOLWithLpFees": "4.093724425"
+    },
+    "rolling24h": {
+      "waves": 24,
+      "lifecycleSOL": "56.706952800",
+      "seedMockUsdc": "20160.000000",
+      "requiredSOL": "56.726552800",
+      "shortfallSOL": "56.083057825",
+      "requiredMockUsdc": "20161.000000",
+      "shortfallMockUsdc": "19462.992765",
+      "additionalOptionalLpFeesSOL": "0.010080000",
+      "requiredSOLWithLpFees": "56.736632800",
+      "shortfallSOLWithLpFees": "56.093137825"
+    },
+    "rolling72h": {
+      "waves": 72,
+      "lifecycleSOL": "170.120858400",
+      "seedMockUsdc": "60480.000000",
+      "requiredSOL": "170.159658400",
+      "shortfallSOL": "169.516163425",
+      "requiredMockUsdc": "60481.000000",
+      "shortfallMockUsdc": "59782.992765",
+      "additionalOptionalLpFeesSOL": "0.030240000",
+      "requiredSOLWithLpFees": "170.189898400",
+      "shortfallSOLWithLpFees": "169.546403425"
+    },
+    "rolling7d": {
+      "waves": 168,
+      "lifecycleSOL": "396.948669600",
+      "seedMockUsdc": "141120.000000",
+      "requiredSOL": "397.025869600",
+      "shortfallSOL": "396.382374625",
+      "requiredMockUsdc": "141121.000000",
+      "shortfallMockUsdc": "140422.992765",
+      "additionalOptionalLpFeesSOL": "0.070560000",
+      "requiredSOLWithLpFees": "397.096429600",
+      "shortfallSOLWithLpFees": "396.452934625"
+    },
+    "rolling8d": {
+      "waves": 192,
+      "lifecycleSOL": "453.655622400",
+      "seedMockUsdc": "161280.000000",
+      "requiredSOL": "453.742422400",
+      "shortfallSOL": "453.098927425",
+      "requiredMockUsdc": "161281.000000",
+      "shortfallMockUsdc": "160582.992765",
+      "additionalOptionalLpFeesSOL": "0.080640000",
+      "requiredSOLWithLpFees": "453.823062400",
+      "shortfallSOLWithLpFees": "453.179567425"
+    },
+    "prefunded24h": {
+      "waves": 25,
+      "lifecycleSOL": "59.069742500",
+      "seedMockUsdc": "21000.000000",
+      "requiredSOL": "59.089742500",
+      "shortfallSOL": "58.446247525",
+      "requiredMockUsdc": "21001.000000",
+      "shortfallMockUsdc": "20302.992765",
+      "additionalOptionalLpFeesSOL": "0.010500000",
+      "requiredSOLWithLpFees": "59.100242500",
+      "shortfallSOLWithLpFees": "58.456747525"
+    },
+    "prefunded72h": {
+      "waves": 73,
+      "lifecycleSOL": "172.483648100",
+      "seedMockUsdc": "61320.000000",
+      "requiredSOL": "172.522848100",
+      "shortfallSOL": "171.879353125",
+      "requiredMockUsdc": "61321.000000",
+      "shortfallMockUsdc": "60622.992765",
+      "additionalOptionalLpFeesSOL": "0.030660000",
+      "requiredSOLWithLpFees": "172.553508100",
+      "shortfallSOLWithLpFees": "171.910013125"
+    },
+    "prefunded7d": {
+      "waves": 169,
+      "lifecycleSOL": "399.311459300",
+      "seedMockUsdc": "141960.000000",
+      "requiredSOL": "399.389059300",
+      "shortfallSOL": "398.745564325",
+      "requiredMockUsdc": "141961.000000",
+      "shortfallMockUsdc": "141262.992765",
+      "additionalOptionalLpFeesSOL": "0.070980000",
+      "requiredSOLWithLpFees": "399.460039300",
+      "shortfallSOLWithLpFees": "398.816544325"
+    },
+    "prefunded8d": {
+      "waves": 193,
+      "lifecycleSOL": "456.018412100",
+      "seedMockUsdc": "162120.000000",
+      "requiredSOL": "456.105612100",
+      "shortfallSOL": "455.462117125",
+      "requiredMockUsdc": "162121.000000",
+      "shortfallMockUsdc": "161422.992765",
+      "additionalOptionalLpFeesSOL": "0.081060000",
+      "requiredSOLWithLpFees": "456.186672100",
+      "shortfallSOLWithLpFees": "455.543177125"
+    }
+  },
+  "daily": {
+    "prefunded8d": {
+      "waves": 9,
+      "lifecycleSOL": "21.265107300",
+      "seedMockUsdc": "7560.000000",
+      "requiredSOL": "21.278707300",
+      "shortfallSOL": "20.635212325",
+      "requiredMockUsdc": "7561.000000",
+      "shortfallMockUsdc": "6862.992765",
+      "additionalOptionalLpFeesSOL": "0.003780000",
+      "requiredSOLWithLpFees": "21.282487300",
+      "shortfallSOLWithLpFees": "20.638992325"
+    }
+  },
+  "onePerJudgingPeriod": {
+    "prefunded8d": {
+      "waves": 2,
+      "lifecycleSOL": "4.725579400",
+      "seedMockUsdc": "1680.000000",
+      "requiredSOL": "4.736379400",
+      "shortfallSOL": "4.092884425",
+      "requiredMockUsdc": "1681.000000",
+      "shortfallMockUsdc": "982.992765",
+      "additionalOptionalLpFeesSOL": "0.000840000",
+      "requiredSOLWithLpFees": "4.737219400",
+      "shortfallSOLWithLpFees": "4.093724425"
+    }
+  }
+}

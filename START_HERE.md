@@ -1,5 +1,7 @@
 # Infer-IQ — Codex Start Here
 
+This file preserves the original landing-page brief. Use the [README](README.md) and [judge guide](HACKATHON.md) for the deployed release and local installation.
+
 ## Objective
 Build the first production-quality **landing page** for **Infer-IQ**, a competitive deduction platform where players read clues, control what they reveal, infer hidden cards, express confidence, and lock predictions.
 

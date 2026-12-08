@@ -1,0 +1,53 @@
+{
+  "id": "67ac72b0-268e-48c2-af9f-9eef647d40d9",
+  "code": "F90D3F348A",
+  "deadline": 1796554214,
+  "checks": [
+    "All fifteen candidate contracts are selectable in the production market.",
+    "Live clue dossier fits nine viewports from 320 to 1440 CSS pixels.",
+    "Public receipt opened after the deadline and its digest matched."
+  ],
+  "samples": [
+    {
+      "at": 1796553984010,
+      "phase": "playing",
+      "round": 2,
+      "clues": 6,
+      "privateFields": false,
+      "receiptPublished": false
+    },
+    {
+      "at": 1796554034937,
+      "phase": "playing",
+      "round": 3,
+      "clues": 6,
+      "privateFields": false,
+      "receiptPublished": false
+    },
+    {
+      "at": 1796554095195,
+      "phase": "playing",
+      "round": 4,
+      "clues": 6,
+      "privateFields": false,
+      "receiptPublished": false
+    },
+    {
+      "at": 1796554155434,
+      "phase": "playing",
+      "round": 5,
+      "clues": 9,
+      "privateFields": false,
+      "receiptPublished": false
+    },
+    {
+      "at": 1796554215712,
+      "phase": "verifying",
+      "round": 5,
+      "clues": 9,
+      "privateFields": false,
+      "receiptPublished": false
+    }
+  ],
+  "disclosedAt": 1796554225749
+}

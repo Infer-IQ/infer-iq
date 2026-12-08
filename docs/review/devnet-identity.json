@@ -1,0 +1,977 @@
+{
+  "cluster": "devnet",
+  "engineering": true,
+  "code": "F90D3F348A",
+  "match": "67ac72b0-268e-48c2-af9f-9eef647d40d9",
+  "builder": "Hk9Q71GVHUkcXiPMGbBueGxUF8ycfcfFYwecbpRH8kAx",
+  "trader": "4YWqm74QAAxLhe1QHyJGv4PSQJmAhhsg8NLH99sVXB9e",
+  "end": 1796554214,
+  "groups": [
+    {
+      "id": "identity-bot-IQ-01",
+      "target": "bot-IQ-01",
+      "outcomes": [
+        "Q11584",
+        "Q10560",
+        "Q49704",
+        "Q266613",
+        "Q43729",
+        "Q615",
+        "Q185389",
+        "Q2339",
+        "Q45901",
+        "Q17507",
+        "Q83456",
+        "Q483417",
+        "Q11571",
+        "Q11948",
+        "Q969520"
+      ],
+      "numericId": 25194109379537,
+      "address": "AGQAzCyRnhTxBg8Z3htrM8TD8tPyemGbUVeQAPeAtFht",
+      "legs": [
+        {
+          "key": "Q11584",
+          "numericId": 13527018242794,
+          "address": "5dpHjMgKDfCfX1MyE1a3rAn75e8d8tLPvk2eqowemrZ",
+          "label": "Iker Casillas"
+        },
+        {
+          "key": "Q10560",
+          "numericId": 136902633075280,
+          "address": "BMQMg25mhLcdNdeR9UpvWBcEP7YFBXWHpCpf3jt3RM6A",
+          "label": "Freddie Ljungberg"
+        },
+        {
+          "key": "Q49704",
+          "numericId": 82770792760572,
+          "address": "DzBKWBz21UoCbXKwesXcN4vpXG7tfjMJRKxzMtQzebis",
+          "label": "Sergio Busquets"
+        },
+        {
+          "key": "Q266613",
+          "numericId": 5097096241944,
+          "address": "4GhP7yUScZztcHXKyHJZeegvjeq1FU8mB254ZP4apoqQ",
+          "label": "Wayne Rooney"
+        },
+        {
+          "key": "Q43729",
+          "numericId": 38910942078988,
+          "address": "9vvC3x9R2RHuUoGLRWnveeRhj1jpYbEUy1vc6TzBE9xU",
+          "label": "Andrés Iniesta"
+        },
+        {
+          "key": "Q615",
+          "numericId": 99196848043175,
+          "address": "2i4Ms8ipDpirykakBsYpXYYhTkosi9xQEFPBNcHk7kbm",
+          "label": "Lionel Messi"
+        },
+        {
+          "key": "Q185389",
+          "numericId": 101064485899845,
+          "address": "CsZXKTpNMUSVtH626yTnAsCskgkUae7qYVZG7eu8Wp9y",
+          "label": "Dennis Bergkamp"
+        },
+        {
+          "key": "Q2339",
+          "numericId": 58251510733931,
+          "address": "BniUZm9vofdWDV6vpANfbvuNoDbcCqJAU3QgLpZbFWrU",
+          "label": "Robin van Persie"
+        },
+        {
+          "key": "Q45901",
+          "numericId": 38646976615628,
+          "address": "Bnnaw5eXApgNmHxf93CP2mD9pAxn2o3wcQod1fzXntoz",
+          "label": "Thierry Henry"
+        },
+        {
+          "key": "Q17507",
+          "numericId": 6810731789759,
+          "address": "F5RtijtxVm6fjE71p9oQifvb95XbyK6J7bxW4N68YgST",
+          "label": "Gerard Piqué"
+        },
+        {
+          "key": "Q83456",
+          "numericId": 47365585921888,
+          "address": "a9sXAcJkvue9UShXiXQMVhCg8gLf95UrT9k9QDa9HAY",
+          "label": "John Terry"
+        },
+        {
+          "key": "Q483417",
+          "numericId": 3711500990407,
+          "address": "GWkCdGHw5rj6U2tsLvbQdcG1wE7ADxzRXtk6HPx3S3qf",
+          "label": "Rio Ferdinand"
+        },
+        {
+          "key": "Q11571",
+          "numericId": 103588891987506,
+          "address": "B5W84Cui4rGEphq9EvZHzhXB8Cp7woGamJZjEuHtQq6c",
+          "label": "Cristiano Ronaldo"
+        },
+        {
+          "key": "Q11948",
+          "numericId": 29686165439070,
+          "address": "DWovqCdKn9ma8P1YWigtZ1iMVfjgr1Jv6ndeCuEoMBCi",
+          "label": "Michael Ballack"
+        },
+        {
+          "key": "Q969520",
+          "numericId": 103364211488132,
+          "address": "3pS1vvMNbqS848x7JwKNnk2Cbbo2iEn67KCDCw1HM4g5",
+          "label": "Michael Essien"
+        }
+      ]
+    }
+  ],
+  "commitment": "a769f10a977ddddb51b4270cbaf93ef20ac187d1145b16a751ec0c484a0677a0",
+  "protocolTransactions": {
+    "commitment": "4xVNXmNdF3J8j7A637Qqs3ywEKZgTF34ohqmHfigRNJB8ytEx4Jt92Axa9g3Rbra6nrxjCCohkV3vuBhXJc9cnH4",
+    "identity-bot-IQ-01": "QBKjkpkDLZKHJ3xW4hzzgYnFiWJC3WaGSEbM58Snxkf28HU1nRt2RktEzgF4JYUFnGFgW8yH7Gv6AaZQqfdYHBi",
+    "5dpHjMgKDfCfX1MyE1a3rAn75e8d8tLPvk2eqowemrZ": "FsAgndWJNtkBQ6rFnWgEfXnHF3EZu5Lp4jrhe3mdjdYXihGyBVpr5vW4A7N1m2G5G8vFStTJDYzBBBmUSFpsHea",
+    "BMQMg25mhLcdNdeR9UpvWBcEP7YFBXWHpCpf3jt3RM6A": "xLvszHLgStvZGL4ia6m4Yo4WD5Z41q7JxgCRWath3ZimELtxDrKLTe7DtM9gQqrRqUctwxoTSc4prgz6aztbQ5A",
+    "DzBKWBz21UoCbXKwesXcN4vpXG7tfjMJRKxzMtQzebis": "5CB9XswhUbizuNScN4M4BHB67FDKpGh62dEwNrST4X4MwVKE2veRwNnRthKUBRVWUYpafYfAFJkgxmbZSf9pWSqo",
+    "4GhP7yUScZztcHXKyHJZeegvjeq1FU8mB254ZP4apoqQ": "4AGDJjknDK78nt2DK9wYNKCaudRzuNHHAutfcuTVLRXsH3kzbx4KyPeh2rMr1CkLn58NsdaxGP1cgzGGZZHMjeuv",
+    "9vvC3x9R2RHuUoGLRWnveeRhj1jpYbEUy1vc6TzBE9xU": "5McxxNpiKUYfcicJGZDfU3VJ2oDMJxmLXCrUABXvmoXyBNDEFx6XeANM919zJrNV2YNWbSQd6qu5axYZ5fMx5pw",
+    "2i4Ms8ipDpirykakBsYpXYYhTkosi9xQEFPBNcHk7kbm": "p6XiajFWUGqNCiFZexzM9AVgAuUbhEzWJ9NuXWpyDyH1r9P6qh619GwmArshhKcraQnAyh7hv4SbLnNNFywDkk2",
+    "CsZXKTpNMUSVtH626yTnAsCskgkUae7qYVZG7eu8Wp9y": "5Y8Y3FbQtdWXgRBg3P3UDcWv7j4Wnf92VHxMER1f4N8EZXNCDFFdbgRKvQfTL6k6DHuACdsDrDADnjRYFdbBCYmW",
+    "BniUZm9vofdWDV6vpANfbvuNoDbcCqJAU3QgLpZbFWrU": "28FuwkuNXyDmGH2CtNjCstp2KYUWtTYSejmWUX81ZXBKtGRbK2mPUFJBfQJ6W361LTZ1L3geoD6oojVNHTtQ3w6q",
+    "Bnnaw5eXApgNmHxf93CP2mD9pAxn2o3wcQod1fzXntoz": "4WCnH17uPSs4dGvu3q1xDQGHGisfhFTpqwmLASXrMGJKGKSRJx8hjfjNXbtTwmGQeGSj7qnBbbHF7b7u2PfqgEdy",
+    "F5RtijtxVm6fjE71p9oQifvb95XbyK6J7bxW4N68YgST": "4fbMdeJ3DuqhqyfhkBsDUpahJeBg4BVbbw7gaK939srTuv8mBBgX622iFEqEYd9aG8KfAAEpMcGwmJjyUojtBwZs",
+    "a9sXAcJkvue9UShXiXQMVhCg8gLf95UrT9k9QDa9HAY": "425fdRcBm2KEAHn3ykAdDyKzFfLjHxcK6jHjHErXcVPMATzKj5P2Ukk1ZKMwUtxM8ov9hjyYqXcNcVGgX3upmgpM",
+    "GWkCdGHw5rj6U2tsLvbQdcG1wE7ADxzRXtk6HPx3S3qf": "4Ysp9SGxYz38TJZWLFaszhmGhxCSYYpProwcsZ6yjDVAmETMLwgW9XxMnLQdugYcBcMSLd8xWejo9uiXYWwpyrNj",
+    "B5W84Cui4rGEphq9EvZHzhXB8Cp7woGamJZjEuHtQq6c": "4eBGiATxXYHxfyEHYLQ3Q96Hwy3auTDMrEQLCtgLcHou9cvHs1BsWaem8qx3b8hzZiSwferAA8Lvbuou6NegkAjx",
+    "DWovqCdKn9ma8P1YWigtZ1iMVfjgr1Jv6ndeCuEoMBCi": "2M6oesnHM4MmNNAcUxieLLMNCKAjTAcJWhtUCk4VhZy1v9ce1EbnbCPrSwaEQLzTNb7b8QsQQUKYe785QDFMgk76",
+    "3pS1vvMNbqS848x7JwKNnk2Cbbo2iEn67KCDCw1HM4g5": "5ExEX1ZSwSZTqpKbUqwbLhiFixA9TZ1hpeoDwoeqpupkoXsnpCa5i4fVXag1PnE2ENbVnCYUgDQbdezKcbnicVc4",
+    "settle/identity-bot-IQ-01": "n4oGKLCXUBtZNwt9AocFdFGYUwwQkyAEEmpxkKCqPDKDHLX67uB5ei9TyWtA3wLh4RUbaJU3GXL7byneu2AJ9RS",
+    "settle/5dpHjMgKDfCfX1MyE1a3rAn75e8d8tLPvk2eqowemrZ": "5peSLjBN51uTL95QDrkyxKtAUAiqce1gLEtZTHh34Brec5ZRP8NgcbtpnHvt7AvUJMz9nCngoMthVHtPAdW4eDpQ",
+    "settle/BMQMg25mhLcdNdeR9UpvWBcEP7YFBXWHpCpf3jt3RM6A": "4CzToYbtCBih5xJg1xP3f1WA8oEUWajYCagcqXmamwNLvGY4nUdNcAi9LiZZ4TPLXTGxBSsPJuEeXUN7NYnVPmw5",
+    "settle/DzBKWBz21UoCbXKwesXcN4vpXG7tfjMJRKxzMtQzebis": "5LJkU73S6wvyupcyqCiGm8YkriKcDSncGdt8kC6hwq662UBEKU79sYdsKm51VEoNs1LPY8RLnMPpJknnmcorKkxb",
+    "settle/4GhP7yUScZztcHXKyHJZeegvjeq1FU8mB254ZP4apoqQ": "5HBi9KAyPZMiYV38fvuHZSr9bm7UYEsSBWZoXz3Gem8WxZgHpHoH8Rt5u9eVcGVmxCZ4sPtiRRqQnbc7839zKXe7",
+    "settle/9vvC3x9R2RHuUoGLRWnveeRhj1jpYbEUy1vc6TzBE9xU": "5FzNq21jePhn3At1pTQfgJRrXnib1GLZZJ97y3D9Wano6EGDaXGwXqgih8ESGuo4jcpgywT9a51geBkmgytTAnwK",
+    "settle/2i4Ms8ipDpirykakBsYpXYYhTkosi9xQEFPBNcHk7kbm": "3LRRNwguyyF1wWXKZj7AvAhri462NqUnvsTX8JGJnWbjjPy1xST1pdZQj7i4eMAvA51Kh6GKeeMEJwE7BtznKRtL",
+    "settle/CsZXKTpNMUSVtH626yTnAsCskgkUae7qYVZG7eu8Wp9y": "A8Umsje8LwsQGgdyvXJdPBnHkjvTQEbEEeAuAALe9DjjJfEyB98zguMqjFLby78A8p3PJbDeTr7a4UuSXzdYwjq",
+    "settle/BniUZm9vofdWDV6vpANfbvuNoDbcCqJAU3QgLpZbFWrU": "4oHGJq73tczePLYUQ8FaVZCKAKjde5xeg4VDsPfPedjp4x5wFCSoBKQeveWiBwBpzjQfgjSmDWfz8Q5XniLiDyPT",
+    "settle/Bnnaw5eXApgNmHxf93CP2mD9pAxn2o3wcQod1fzXntoz": "4T7GcWp9MMnTwj2sKvgasaWEVR3ZAAupJVhodJabv8Gvp1ErgtX34FJUKDq7uCEA5bVvmDqGtMA9zpx8AvprupEg",
+    "settle/F5RtijtxVm6fjE71p9oQifvb95XbyK6J7bxW4N68YgST": "u1cQBQWs7JsXK4MA42JSqVPi49eFytNSBntdJofu6tG3gjRAcu6cqfD4x4qpdhQ5JSSdxbtQMzWXSLgUGX4S43A",
+    "settle/a9sXAcJkvue9UShXiXQMVhCg8gLf95UrT9k9QDa9HAY": "32Zr1hQ284cqu8eCtr5LS2Jo31s2BCMbSLtKmYdPPR9vdGZwuBMvWr9JrBmDUN949bpK1PbwxHv6NePMgT9ta6m2",
+    "settle/GWkCdGHw5rj6U2tsLvbQdcG1wE7ADxzRXtk6HPx3S3qf": "4j8grr2yd5hVLjkTnmugZa6wp8gtxHeEzPVJkjN8nGSfnnzbCHw8n8uC3tE9veSuU1kRE4v1X7is8BvfknA9u7Ym",
+    "settle/B5W84Cui4rGEphq9EvZHzhXB8Cp7woGamJZjEuHtQq6c": "4ohEqHS4vmvKjBbtRZ2hJWvQQgCiAWutKVmKGT6rR3BjgSSE9YPWa2gJeTQtFCFK2DVT9265QRraGeJoEzGGy1FE",
+    "settle/DWovqCdKn9ma8P1YWigtZ1iMVfjgr1Jv6ndeCuEoMBCi": "3ZREpMDCdapL1M7gYu28HXvRntnEqPABdhPVJmqYUsrZkRoyr22kvgLLzHtTFD5qaDUXFZDdug11VwXD7J1bZcyE",
+    "settle/3pS1vvMNbqS848x7JwKNnk2Cbbo2iEn67KCDCw1HM4g5": "v9DkXHmofS3vnB7q8NTBoQLCbsEdR3TWZh9YqckELVNWh3DBeMMnH7acu9WrG1MpFUkcKgnUS57ytyqcmzm9Yj9"
+  },
+  "testTransactions": {
+    "fund": "32yu2KYr63tiBEVDqGDvunLXXsxdpmE4jHe5tcypLbeyWzHBwjPGGNFk1HoH84S4eFMtvznE6fnohMybG9b8BiCA",
+    "usdcToYes": "Lqv8uxsq6zc4EoKJAxkvvwD78Bb7XG5Bzi9DjCqjVNVcW5uuMmguw1GABq65FK1Hz8oqBmjRVbneoH1NoHVZH15",
+    "usdcToNo": "391fCKyuMPuefzH2WpJzBEorCa8BXmYbcMCFSkDFgXCnPQ6N9equ5nDDMdZPrGiXcqc8Mgrr7ZFrVBKX8GeqCBGX",
+    "claim": "3MQc7GkHxkfapaNtZogHiMsKwuXxtvEbxs9LUt7KeHuQFj1dUA5XcRRtiC7E2CqAiZ9BetjrY5AUSYnBMzArZLeH"
+  },
+  "positionsAfterClaim": [],
+  "budget": {
+    "groups": 1,
+    "legs": 15,
+    "creation": 420391575,
+    "resolution": 80000,
+    "total": 420471575,
+    "mockUSDC": 150,
+    "shortfall": 0,
+    "slot": 530075906,
+    "balance": 1404423250
+  },
+  "disclosure": {
+    "opening": {
+      "chainTime": 1796553592,
+      "slot": 530075943,
+      "publicClues": 0,
+      "resultVisible": false
+    },
+    "round-1": {
+      "chainTime": 1796553958,
+      "slot": 530077465,
+      "publicClues": 3,
+      "resultVisible": false
+    },
+    "round-2": {
+      "chainTime": 1796553979,
+      "slot": 530077555,
+      "publicClues": 3,
+      "resultVisible": false
+    },
+    "round-3": {
+      "chainTime": 1796554040,
+      "slot": 530077805,
+      "publicClues": 6,
+      "resultVisible": false
+    },
+    "round-4": {
+      "chainTime": 1796554106,
+      "slot": 530078083,
+      "publicClues": 9,
+      "resultVisible": false
+    },
+    "round-5": {
+      "chainTime": 1796554157,
+      "slot": 530078297,
+      "publicClues": 9,
+      "resultVisible": false
+    },
+    "verifying": {
+      "chainTime": 1796554215,
+      "slot": 530078537,
+      "publicClues": 9,
+      "resultVisible": false
+    },
+    "disclosed": {
+      "chainTime": 1796554221,
+      "slot": 530078565,
+      "publicClues": 9,
+      "resultVisible": true
+    }
+  },
+  "gameReceipt": {
+    "engineering": true,
+    "code": "F90D3F348A",
+    "mode": "arena",
+    "size": 3,
+    "pool": "players",
+    "host": "bot-IQ-01",
+    "status": "results",
+    "seats": [
+      {
+        "id": "bot-IQ-01",
+        "name": "VANTIQ",
+        "agent": "IQ-01",
+        "ready": true,
+        "forfeited": false
+      },
+      {
+        "id": "bot-IQ-05",
+        "name": "QUANTIQ",
+        "agent": "IQ-05",
+        "ready": true,
+        "forfeited": false
+      },
+      {
+        "id": "bot-IQ-02",
+        "name": "RAZIQ",
+        "agent": "IQ-02",
+        "ready": true,
+        "forfeited": false
+      }
+    ],
+    "version": 32,
+    "now": 1796554306226,
+    "viewer": null,
+    "match": {
+      "id": "67ac72b0-268e-48c2-af9f-9eef647d40d9",
+      "start": 1796553914000,
+      "end": 1796554214000,
+      "round": 5,
+      "roundEnd": 1796554214000,
+      "cards": [
+        {
+          "id": "Q11584",
+          "name": "Iker Casillas",
+          "pool": "players",
+          "source": "https://www.wikidata.org/wiki/Special:EntityData/Q11584.json?revision=2577658861",
+          "year": 1981,
+          "month": 5,
+          "facts": {
+            "citizenship": [
+              "Spain"
+            ],
+            "position": [
+              "goalkeeper"
+            ],
+            "team": [
+              "FC Porto",
+              "Real Madrid C",
+              "Real Madrid Castilla",
+              "Real Madrid Club de Fútbol",
+              "Spain men's national football team",
+              "Spain national under-15 association football team",
+              "Spain national under-16 association football team",
+              "Spain national under-17 association football team",
+              "Spain national under-18 football team",
+              "Spain national under-20 football team",
+              "Spain national under-21 association football team"
+            ]
+          }
+        },
+        {
+          "id": "Q10560",
+          "name": "Freddie Ljungberg",
+          "pool": "players",
+          "source": "https://www.wikidata.org/wiki/Special:EntityData/Q10560.json?revision=2575710394",
+          "year": 1977,
+          "month": 4,
+          "facts": {
+            "citizenship": [
+              "Sweden"
+            ],
+            "position": [
+              "winger"
+            ],
+            "team": [
+              "Arsenal F.C.",
+              "Celtic F.C.",
+              "Chicago Fire FC",
+              "Halmstads BK",
+              "Mumbai City FC",
+              "Seattle Sounders FC",
+              "Shimizu S-Pulse",
+              "Sweden men's national football team",
+              "Sweden national under-17 football team",
+              "Sweden national under-18 football team",
+              "Sweden national under-19 football team",
+              "Sweden national under-21 football team",
+              "West Ham United F.C."
+            ]
+          }
+        },
+        {
+          "id": "Q49704",
+          "name": "Sergio Busquets",
+          "pool": "players",
+          "source": "https://www.wikidata.org/wiki/Special:EntityData/Q49704.json?revision=2575596185",
+          "year": 1988,
+          "month": 7,
+          "facts": {
+            "citizenship": [
+              "Spain"
+            ],
+            "position": [
+              "defensive midfielder"
+            ],
+            "team": [
+              "Catalonia national football team",
+              "FC Barcelona",
+              "FC Barcelona Atlètic",
+              "FC Barcelona C",
+              "Inter Miami CF",
+              "Spain men's national football team",
+              "Spain national under-21 association football team",
+              "UE Lleida",
+              "UFB Jàbac i Terrassa"
+            ]
+          }
+        },
+        {
+          "id": "Q266613",
+          "name": "Wayne Rooney",
+          "pool": "players",
+          "source": "https://www.wikidata.org/wiki/Special:EntityData/Q266613.json?revision=2575765179",
+          "year": 1985,
+          "month": 10,
+          "facts": {
+            "citizenship": [
+              "United Kingdom"
+            ],
+            "position": [
+              "central midfielder",
+              "forward"
+            ],
+            "team": [
+              "D.C. United",
+              "Derby County F.C.",
+              "England men's national association football team",
+              "England national under-15 association football team",
+              "England national under-17 association football team",
+              "England national under-19 association football team",
+              "Everton F.C.",
+              "Everton F.C. Reserves and Academy",
+              "Manchester United F.C."
+            ]
+          }
+        },
+        {
+          "id": "Q43729",
+          "name": "Andrés Iniesta",
+          "pool": "players",
+          "source": "https://www.wikidata.org/wiki/Special:EntityData/Q43729.json?revision=2574340062",
+          "year": 1984,
+          "month": 5,
+          "facts": {
+            "citizenship": [
+              "Spain"
+            ],
+            "position": [
+              "midfielder"
+            ],
+            "team": [
+              "Catalonia national football team",
+              "Emirates Club",
+              "FC Barcelona",
+              "FC Barcelona Atlètic",
+              "Spain men's national football team",
+              "Spain national under-15 association football team",
+              "Spain national under-16 association football team",
+              "Spain national under-17 association football team",
+              "Spain national under-19 football team",
+              "Spain national under-20 football team",
+              "Spain national under-21 association football team",
+              "Vissel Kobe"
+            ]
+          }
+        },
+        {
+          "id": "Q615",
+          "name": "Lionel Messi",
+          "pool": "players",
+          "source": "https://www.wikidata.org/wiki/Special:EntityData/Q615.json?revision=2578255213",
+          "year": 1987,
+          "month": 6,
+          "facts": {
+            "citizenship": [
+              "Argentina",
+              "Italy",
+              "Spain"
+            ],
+            "position": [
+              "forward",
+              "midfielder"
+            ],
+            "team": [
+              "Argentina national football team",
+              "Argentina national under-20 football team",
+              "Argentina national under-23 football team",
+              "FC Barcelona",
+              "FC Barcelona Atlètic",
+              "FC Barcelona C",
+              "Inter Miami CF",
+              "Paris Saint-Germain FC"
+            ]
+          }
+        },
+        {
+          "id": "Q185389",
+          "name": "Dennis Bergkamp",
+          "pool": "players",
+          "source": "https://www.wikidata.org/wiki/Special:EntityData/Q185389.json?revision=2576156066",
+          "year": 1969,
+          "month": 5,
+          "facts": {
+            "citizenship": [
+              "Kingdom of the Netherlands"
+            ],
+            "position": [
+              "forward"
+            ],
+            "team": [
+              "AFC Ajax",
+              "Arsenal F.C.",
+              "Inter Milan",
+              "Netherlands national association football team",
+              "Netherlands national under-21 football team"
+            ]
+          }
+        },
+        {
+          "id": "Q2339",
+          "name": "Robin van Persie",
+          "pool": "players",
+          "source": "https://www.wikidata.org/wiki/Special:EntityData/Q2339.json?revision=2575710900",
+          "year": 1983,
+          "month": 8,
+          "facts": {
+            "citizenship": [
+              "Kingdom of the Netherlands"
+            ],
+            "position": [
+              "forward"
+            ],
+            "team": [
+              "Arsenal F.C.",
+              "Fenerbahçe Istanbul",
+              "Feyenoord Rotterdam",
+              "Manchester United F.C.",
+              "Netherlands national association football team",
+              "Netherlands national under-17 football team",
+              "Netherlands national under-19 football team",
+              "Netherlands national under-21 football team"
+            ]
+          }
+        },
+        {
+          "id": "Q45901",
+          "name": "Thierry Henry",
+          "pool": "players",
+          "source": "https://www.wikidata.org/wiki/Special:EntityData/Q45901.json?revision=2578294514",
+          "year": 1977,
+          "month": 8,
+          "facts": {
+            "citizenship": [
+              "France"
+            ],
+            "position": [
+              "forward"
+            ],
+            "team": [
+              "AS Monaco FC",
+              "Arsenal F.C.",
+              "FC Barcelona",
+              "France men's national association football team",
+              "France national under-16 association football team",
+              "France national under-17 association football team",
+              "France national under-18 association football team",
+              "France national under-19 association football team",
+              "France national under-20 association football team",
+              "France national under-21 association football team",
+              "Juventus FC",
+              "Red Bull New York"
+            ]
+          }
+        },
+        {
+          "id": "Q17507",
+          "name": "Gerard Piqué",
+          "pool": "players",
+          "source": "https://www.wikidata.org/wiki/Special:EntityData/Q17507.json?revision=2575764981",
+          "year": 1987,
+          "month": 2,
+          "facts": {
+            "citizenship": [
+              "Spain"
+            ],
+            "position": [
+              "defender"
+            ],
+            "team": [
+              "Catalonia national football team",
+              "FC Barcelona",
+              "Manchester United F.C.",
+              "Real Zaragoza",
+              "Spain men's national football team",
+              "Spain national under-16 association football team",
+              "Spain national under-17 association football team",
+              "Spain national under-19 football team",
+              "Spain national under-20 football team",
+              "Spain national under-21 association football team"
+            ]
+          }
+        },
+        {
+          "id": "Q83456",
+          "name": "John Terry",
+          "pool": "players",
+          "source": "https://www.wikidata.org/wiki/Special:EntityData/Q83456.json?revision=2577987637",
+          "year": 1980,
+          "month": 12,
+          "facts": {
+            "citizenship": [
+              "United Kingdom"
+            ],
+            "position": [
+              "centre-back"
+            ],
+            "team": [
+              "Aston Villa F.C.",
+              "Chelsea F.C.",
+              "England men's national association football team",
+              "England national under-21 association football team",
+              "Nottingham Forest F.C."
+            ]
+          }
+        },
+        {
+          "id": "Q483417",
+          "name": "Rio Ferdinand",
+          "pool": "players",
+          "source": "https://www.wikidata.org/wiki/Special:EntityData/Q483417.json?revision=2575765253",
+          "year": 1978,
+          "month": 11,
+          "facts": {
+            "citizenship": [
+              "United Kingdom"
+            ],
+            "position": [
+              "centre-back",
+              "full-back"
+            ],
+            "team": [
+              "AFC Bournemouth",
+              "England men's national association football team",
+              "England national under-18 association football team",
+              "England national under-21 association football team",
+              "Leeds United F.C.",
+              "Manchester United F.C.",
+              "Queens Park Rangers F.C.",
+              "West Ham United F.C."
+            ]
+          }
+        },
+        {
+          "id": "Q11571",
+          "name": "Cristiano Ronaldo",
+          "pool": "players",
+          "source": "https://www.wikidata.org/wiki/Special:EntityData/Q11571.json?revision=2578255102",
+          "year": 1985,
+          "month": 2,
+          "facts": {
+            "citizenship": [
+              "Portugal"
+            ],
+            "position": [
+              "forward",
+              "wing half"
+            ],
+            "team": [
+              "Al-Nassr",
+              "C.D. Nacional",
+              "CF Andorinha",
+              "Juventus FC",
+              "Manchester United F.C.",
+              "Portugal Olympic football team",
+              "Portugal men's national football team",
+              "Portugal national under-15 football team",
+              "Portugal national under-17 football team",
+              "Portugal national under-20 football team",
+              "Portugal national under-21 football team",
+              "Real Madrid Club de Fútbol",
+              "Sporting C.P. Youth and Academy",
+              "Sporting CP"
+            ]
+          }
+        },
+        {
+          "id": "Q11948",
+          "name": "Michael Ballack",
+          "pool": "players",
+          "source": "https://www.wikidata.org/wiki/Special:EntityData/Q11948.json?revision=2574235836",
+          "year": 1976,
+          "month": 9,
+          "facts": {
+            "citizenship": [
+              "Germany"
+            ],
+            "position": [
+              "midfielder"
+            ],
+            "team": [
+              "1. FC Kaiserslautern",
+              "1. FC Kaiserslautern II",
+              "Bayer 04 Leverkusen",
+              "Chelsea F.C.",
+              "Chemnitzer FC",
+              "FC Bayern Munich",
+              "Germany men's national association football team",
+              "Germany national under-21 football team"
+            ]
+          }
+        },
+        {
+          "id": "Q969520",
+          "name": "Michael Essien",
+          "pool": "players",
+          "source": "https://www.wikidata.org/wiki/Special:EntityData/Q969520.json?revision=2562384121",
+          "year": 1982,
+          "month": 12,
+          "facts": {
+            "citizenship": [
+              "Ghana"
+            ],
+            "position": [
+              "midfielder"
+            ],
+            "team": [
+              "AC Milan",
+              "Chelsea F.C.",
+              "Ghana men's national football team",
+              "Ghana national under-17 football team",
+              "Ghana national under-20 football team",
+              "Olympique Lyonnais",
+              "Panathinaikos F.C.",
+              "Persib Bandung",
+              "Real Madrid Club de Fútbol",
+              "SC Bastia",
+              "Səbail FK"
+            ]
+          }
+        }
+      ],
+      "history": [
+        {
+          "id": "calendar/Born between July and December",
+          "field": "calendar",
+          "text": "Born between July and December",
+          "target": "bot-IQ-01",
+          "round": 1,
+          "at": 1796553919000
+        },
+        {
+          "id": "era/Born between 1980 and 1999",
+          "field": "era",
+          "text": "Born between 1980 and 1999",
+          "target": "bot-IQ-05",
+          "round": 1,
+          "at": 1796553919000
+        },
+        {
+          "id": "era/Born before 1980",
+          "field": "era",
+          "text": "Born before 1980",
+          "target": "bot-IQ-02",
+          "round": 1,
+          "at": 1796553919000
+        },
+        {
+          "id": "calendar/Born between October and December",
+          "field": "calendar",
+          "text": "Born between October and December",
+          "target": "bot-IQ-01",
+          "round": 2,
+          "at": 1796553979000
+        },
+        {
+          "id": "calendar/Born between January and June",
+          "field": "calendar",
+          "text": "Born between January and June",
+          "target": "bot-IQ-05",
+          "round": 2,
+          "at": 1796553979000
+        },
+        {
+          "id": "calendar/Born between April and June",
+          "field": "calendar",
+          "text": "Born between April and June",
+          "target": "bot-IQ-02",
+          "round": 2,
+          "at": 1796553979000
+        },
+        {
+          "id": "month/Born in December",
+          "field": "month",
+          "text": "Born in December",
+          "target": "bot-IQ-01",
+          "round": 4,
+          "at": 1796554099000
+        },
+        {
+          "id": "year/Born late in the 1980s",
+          "field": "year",
+          "text": "Born late in the 1980s",
+          "target": "bot-IQ-05",
+          "round": 4,
+          "at": 1796554099000
+        },
+        {
+          "id": "citizenship/Holds citizenship in Sweden",
+          "field": "citizenship",
+          "text": "Holds citizenship in Sweden",
+          "target": "bot-IQ-02",
+          "round": 4,
+          "at": 1796554099000
+        }
+      ],
+      "info": 3,
+      "phase": "results",
+      "commitment": "a769f10a977ddddb51b4270cbaf93ef20ac187d1145b16a751ec0c484a0677a0",
+      "result": {
+        "standings": [
+          {
+            "id": "bot-IQ-05",
+            "eligible": true,
+            "score": 2700,
+            "correct": 2,
+            "roundSum": 5,
+            "submitted": 1796554054100,
+            "place": 1
+          },
+          {
+            "id": "bot-IQ-01",
+            "eligible": true,
+            "score": 950,
+            "correct": 1,
+            "roundSum": 4,
+            "submitted": 1796554172500,
+            "place": 2
+          },
+          {
+            "id": "bot-IQ-02",
+            "eligible": true,
+            "score": -750,
+            "correct": 0,
+            "roundSum": 0,
+            "submitted": 1796554055700,
+            "place": 3
+          }
+        ],
+        "locked": {
+          "bot-IQ-01": [
+            {
+              "target": "bot-IQ-02",
+              "card": "Q10560",
+              "confidence": 100,
+              "round": 4,
+              "at": 1796554112500,
+              "info": 4,
+              "locked": true
+            },
+            {
+              "target": "bot-IQ-05",
+              "card": "Q615",
+              "confidence": 50,
+              "round": 5,
+              "at": 1796554172500,
+              "info": 4,
+              "locked": true
+            }
+          ],
+          "bot-IQ-05": [
+            {
+              "target": "bot-IQ-02",
+              "card": "Q10560",
+              "confidence": 100,
+              "round": 2,
+              "at": 1796553994100,
+              "info": 2,
+              "locked": true
+            },
+            {
+              "target": "bot-IQ-01",
+              "card": "Q83456",
+              "confidence": 100,
+              "round": 3,
+              "at": 1796554054100,
+              "info": 3,
+              "locked": true
+            }
+          ],
+          "bot-IQ-02": [
+            {
+              "target": "bot-IQ-01",
+              "card": "Q266613",
+              "confidence": 75,
+              "round": 2,
+              "at": 1796553995700,
+              "info": 2,
+              "locked": true
+            },
+            {
+              "target": "bot-IQ-05",
+              "card": "Q11584",
+              "confidence": 75,
+              "round": 3,
+              "at": 1796554055700,
+              "info": 3,
+              "locked": true
+            }
+          ]
+        },
+        "winner": "bot-IQ-05",
+        "assignments": {
+          "bot-IQ-01": "Q83456",
+          "bot-IQ-05": "Q17507",
+          "bot-IQ-02": "Q10560"
+        },
+        "order": [
+          "bot-IQ-02",
+          "bot-IQ-01",
+          "bot-IQ-05"
+        ],
+        "salt": "b402613ebfa583ca37c86cf9ca04590b9697621965b8919065c077cf229c2583",
+        "rules": "infer-5.1",
+        "mapping": [
+          {
+            "id": "identity-bot-IQ-01",
+            "target": "bot-IQ-01",
+            "outcomes": [
+              "Q11584",
+              "Q10560",
+              "Q49704",
+              "Q266613",
+              "Q43729",
+              "Q615",
+              "Q185389",
+              "Q2339",
+              "Q45901",
+              "Q17507",
+              "Q83456",
+              "Q483417",
+              "Q11571",
+              "Q11948",
+              "Q969520"
+            ]
+          }
+        ],
+        "poolDigest": "8e3befde000c06c03f796d5b9c753eb238e0d65682ebd9c2a9ef69c4780f12f0",
+        "receipt": "a769f10a977ddddb51b4270cbaf93ef20ac187d1145b16a751ec0c484a0677a0",
+        "reveals": [
+          {
+            "id": "calendar/Born between July and December",
+            "field": "calendar",
+            "text": "Born between July and December",
+            "target": "bot-IQ-01",
+            "round": 1,
+            "at": 1796553919000
+          },
+          {
+            "id": "era/Born between 1980 and 1999",
+            "field": "era",
+            "text": "Born between 1980 and 1999",
+            "target": "bot-IQ-05",
+            "round": 1,
+            "at": 1796553919000
+          },
+          {
+            "id": "era/Born before 1980",
+            "field": "era",
+            "text": "Born before 1980",
+            "target": "bot-IQ-02",
+            "round": 1,
+            "at": 1796553919000
+          },
+          {
+            "id": "calendar/Born between October and December",
+            "field": "calendar",
+            "text": "Born between October and December",
+            "target": "bot-IQ-01",
+            "round": 2,
+            "at": 1796553979000
+          },
+          {
+            "id": "calendar/Born between January and June",
+            "field": "calendar",
+            "text": "Born between January and June",
+            "target": "bot-IQ-05",
+            "round": 2,
+            "at": 1796553979000
+          },
+          {
+            "id": "calendar/Born between April and June",
+            "field": "calendar",
+            "text": "Born between April and June",
+            "target": "bot-IQ-02",
+            "round": 2,
+            "at": 1796553979000
+          },
+          {
+            "id": "month/Born in December",
+            "field": "month",
+            "text": "Born in December",
+            "target": "bot-IQ-01",
+            "round": 4,
+            "at": 1796554099000
+          },
+          {
+            "id": "year/Born late in the 1980s",
+            "field": "year",
+            "text": "Born late in the 1980s",
+            "target": "bot-IQ-05",
+            "round": 4,
+            "at": 1796554099000
+          },
+          {
+            "id": "citizenship/Holds citizenship in Sweden",
+            "field": "citizenship",
+            "text": "Holds citizenship in Sweden",
+            "target": "bot-IQ-02",
+            "round": 4,
+            "at": 1796554099000
+          }
+        ]
+      }
+    },
+    "marketRequested": false,
+    "marketStatus": "CLAIMABLE"
+  }
+}

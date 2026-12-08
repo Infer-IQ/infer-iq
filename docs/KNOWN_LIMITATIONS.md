@@ -1,0 +1,7 @@
+# Review boundaries
+
+All four divisions opened both funded market groups on the deployed service. Long-duration uptime remains unmeasured. LP recovery evidence consists of unsigned simulations. [Hosted verification](review/production-handoff.json) · [Operating budget](CONTINUOUS_MARKETS.md)
+
+- **Fairness.** A signed salt commitment detects post-commit changes. The application operator can inspect the original assignment and controls authorized group resolution. Attested confidential execution, independent random generation and a production key service are future work.
+- **Protocol.** Liquidity decays with time, direct protocol trading is permissionless and application participation checks are account-level. A direct external trade can bypass the application ticket. The activity index covers confirmed app-routed receipts. Cancellation of initialized markets pays NO winners. A cancelled market cannot guarantee a neutral refund to both sides.
+- **Capacity and evidence.** All four division openings and the first two-agent successor had finalized devnet evidence at handoff. The archived engineering fixtures cover settlement and redemption. The handoff snapshot predates confirmation of new-cycle settlements and the other three successors. Funded human practice, multiple simultaneous identity groups per battle and funded cancellation still lack end-to-end onchain evidence. [Opening and simulation records](review/production-live-verification.json)

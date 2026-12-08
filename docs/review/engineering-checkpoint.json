@@ -1,0 +1,383 @@
+{
+  "baseline": "2b4e2e0",
+  "branch": "codex/hackathon-overhaul",
+  "milestones": [
+    {
+      "at": "2026-12-07T13:52:07.089Z",
+      "verified": "76 tests, lint, typecheck, production build and guest session rotation. Chrome and Edge browser checks, worker restart, restored archives and original Solana receipts are preserved.",
+      "next": "Replace or isolate the native integer codec underlying the four high-severity dependency entries and verify compatibility with the pinned SDK."
+    },
+    {
+      "at": "2026-12-07T15:42:52.280Z",
+      "verified": "The Solana layout package now resolves to the local JavaScript codec. All four unsigned layouts in both byte orders passed in ESM and CommonJS. The production registry audit returned zero advisories.",
+      "next": "Verify a clean production install, reads of existing devnet records and the final production build."
+    },
+    {
+      "at": "2026-12-07T15:48:21.658Z",
+      "verified": "Clean npm production installation, finalized SPL reads, 78 passing automated tests, lint, typecheck, optimized build, Chrome market-to-portfolio smoke and a full local WAL backup/restore across 14 tables.",
+      "next": "Owner review of the local build and inherited artwork rights. Public HTTPS, a durable hosted database, worker credentials and public release need owner action."
+    },
+    {
+      "at": "2026-12-07T17:00:25.791Z",
+      "verified": "89 automated tests pass, including all four autonomous formats on both decks. Separate overlapping worker processes recovered two active tables and scheduled the next two formats. An unsigned devnet preflight measured all four budgets at slot 530522799. Production npm audit reports zero advisories.",
+      "next": "Finish production browser review, inspect the two-theme artwork comparison and deliver the local preview."
+    },
+    {
+      "at": "2026-12-07T17:26:19.166Z",
+      "verified": "90/90 automated tests, lint, standalone typecheck, production build and zero known production npm advisories. Chrome verified ten theme/viewport combinations and private shortlist locks on both decks. Edge checked two responsive layouts with reduced motion. The isolated preview contains four live autonomous divisions together and both original settled archives. The 2340 x 1692 artwork sheet was visually inspected after the QUANTIQ cutout correction.",
+      "preview": "http://127.0.0.1:3136/arena",
+      "report": "docs/ARENA_REVIEW.md",
+      "next": "Owner review of the five proposed sculptures. Hosted configuration, inherited hero rights and publication approval remain open. No signed 2-, 4- or 5-agent lifecycle has been claimed."
+    },
+    {
+      "at": "2026-12-07T18:58:02Z",
+      "verified": "100 tests, zero-warning lint, type checking, production build and zero known production dependency advisories. Both decks contributed 57,960 checked options. Phantom connected to the funded public address and displayed the confirmed 0.02 SOL and 1,000 mock USDC. The exact-ticket RPC preflight accepted an unsigned memo and rejected a buy on a resolved leg. The dedicated worker restarted on the same database; the review request and spending journals remain empty.",
+      "preview": "http://127.0.0.1:3142/portfolio",
+      "report": "docs/LIVE_REVIEW.md",
+      "next": "Verify the owner-approved unsent Phantom signature and finish browser regression checks. Explicit trading readiness is separate."
+    },
+    {
+      "at": "2026-12-07T19:03:23Z",
+      "verified": "101/101 automated tests, zero-warning lint, standalone type check and optimized production build. The production lockfile has zero known npm advisories. The updated portfolio waits for complete settlement before offering redemption. Two previously redeemed positions and the dedicated trader balances were verified against the running release. Desktop and mobile-width Chrome passed in both themes. The original archive journals matched byte for byte.",
+      "preview": "http://127.0.0.1:3142",
+      "report": "docs/review/live-review-gates.json",
+      "next": "Phantom has presented the protected unsent-memo confirmation. Await the ownerÃ¢â‚¬â„¢s signature and verify its result locally. The funded exhibition requires separate explicit readiness."
+    },
+    {
+      "at": "2026-12-07T19:46:26Z",
+      "verified": "The local Chrome portfolio verified the dedicated Phantom signature at 2026-12-07T19:44:47.861Z and displayed the same SHA-256 fingerprint after a reload. The wallet still holds 0.02 devnet SOL and 1,000 mock USDC with no positions. Its latest finalized activity at the follow-up check was the original faucet. 102/102 tests, lint, type checking and the production build passed.",
+      "report": "docs/review/live-review-gates.json",
+      "signatureFingerprint": "c55e7ac5ab10c8becf8ebf61f658e06e844f90c3b931a82e9ce7ccbffc3157af",
+      "heldFixture": "6D3E194BE2",
+      "marketJobsForHeldFixture": 0,
+      "journaledTransactionsForHeldFixture": 0,
+      "next": "Owner may explicitly initiate the preserved two-agent fixture with the local --ready command. Until then its active queue is empty and the funded worker cannot provision it."
+    },
+    {
+      "at": "2026-12-07T19:58:05Z",
+      "verified": "The owner initiated the existing VELIQ–VANTIQ fixture. The published commitment, both headers, all twelve seeded market accounts, builder LP positions and collateral vaults were independently verified at finalized slot 530574665. All fifteen provisioning signatures finalized. The local application simulated one mock-USDC buy in each book with the connected Phantom public address. The review worker resumed its original journal after interruption; all four direct pages returned HTTP 200 and the worker heartbeat was one second old.",
+      "report": "docs/review/duel-6D3E194BE2-provisioning.json",
+      "quotes": "docs/review/duel-6D3E194BE2-opening-quotes.json",
+      "next": "Personal trading until the shared chain deadline, followed by settlement and personal redemption when eligible."
+    },
+    {
+      "at": "2026-12-07T21:21:40.736Z",
+      "verified": "The verified local production build serves the original Phantom origin and durable database. All 115 tests passed, lint and type checking passed, the optimized build passed, and the production dependency audit reported zero known advisories. Chrome checked both themes, 320–1440 px widths, keyboard controls and reduced motion. Quote expiry, deadline lock under two-hour device skew, interrupted submission, commitment verification, partial settlement, redemption and the historical replay passed controlled tests.",
+      "buildId": "Az6xvzfPYt4H_POV_R0eP",
+      "releaseReport": "docs/REVIEW_REPORT.md",
+      "evidence": [
+        "docs/review/order-ticket-browser.json",
+        "docs/review/settled-ticket-preview.json",
+        "docs/review/duel-6D3E194BE2-settlement.json"
+      ],
+      "database": ".infer-iq/live-review/rooms.db",
+      "workerHeartbeatCheckedAt": "2026-12-07T21:21:29.517Z",
+      "workerHeartbeatAgeSeconds": 0.76,
+      "activeFundedJobs": 0,
+      "newTransactionsForUXVerification": 0,
+      "next": "Owner visual review. Public hosting, shared persistent database, worker funding configuration and inherited hero-art rights remain publication prerequisites."
+    },
+    {
+      "at": "2026-12-07T23:14:34.334Z",
+      "buildId": "gr09xPa6iI7dYCQtqdkA4",
+      "verified": "125 automated tests passed with zero failures and zero skips. ESLint, independent type checking and the optimized build passed. npm reported zero known production dependency advisories. Four-division Watch-to-Trade, the bookmarked settled candidate, desktop and mobile chart inspection, deadline lock, order recovery and claims passed production-browser checks. The original local preview and the existing fixture were independently checked after restoration.",
+      "browserRelease": "docs/review/watch-trade-browser.json",
+      "evidence": [
+        "docs/review/continuous-preview.json",
+        "docs/review/watch-trade-browser.json",
+        "docs/review/continuous-ticket-browser.json",
+        "docs/review/continuous-market-pricing.json",
+        "docs/review/continuous-operating-budget.json",
+        "docs/review/continuous-market-simulations.json",
+        "docs/review/continuous-lp-claims.json",
+        "docs/review/continuous-trading-windows.json",
+        "docs/review/continuous-archive-restore.json",
+        "docs/review/duel-6D3E194BE2-archive.json"
+      ],
+      "database": ".infer-iq/live-review/rooms.db",
+      "workerHeartbeatUTC": "2026-12-07T23:12:29.277Z",
+      "workerAgeSeconds": 0.801,
+      "activeFundedJobs": 0,
+      "localFundedSlots": 0,
+      "signaturesMatched": 29,
+      "treasury": {
+        "commitment": "finalized",
+        "slot": 530623550,
+        "observedAt": "2026-12-07T23:12:30.078Z",
+        "lamports": 643494975,
+        "mockUSDCRaw": "698007235"
+      },
+      "threeArchiveDatabaseRestore": {
+        "markets": 3,
+        "reports": 3,
+        "observations": 1902,
+        "trade_receipts": 10,
+        "rooms": 0,
+        "sessions": 0,
+        "operations": 0,
+        "users": 0,
+        "email_codes": 0
+      },
+      "hostedDeployment": false,
+      "hostedUptimeVerified": false,
+      "lpRecoveryExecuted": false,
+      "newSignedDevnetTransactions": 0,
+      "next": "Owner selects an affordable cadence, funds the builder, provisions shared libSQL, RPC and an always-on worker, and authorizes publication and activation."
+    },
+    {
+      "at": "2026-12-07T23:33:23.856Z",
+      "verified": "The official PREDICT faucet credited 1,000 mock USDC to the engineering builder. The finalized transaction metadata and both wallet balances were checked. Unsigned pricing verified sufficient reserves for startup and the first successor in all four divisions.",
+      "evidence": [
+        "docs/review/builder-funded-readiness.json"
+      ],
+      "faucetSignature": "5exLy2euX19ZcVguJnMSXV8grwPCEthHkPo1xYDWBKfYWit7s7StEc6G2p3dW7aeSJk2c4bY4FPKHiuRQiCMBohG",
+      "finalizedSlot": 530628771,
+      "lamports": 10643494975,
+      "mockUsdcRaw": "1698007235",
+      "activeFundedJobs": 0,
+      "additionalFundedExhibitions": 0
+    },
+    {
+      "at": "2026-12-08T00:01:56Z",
+      "verified": "The approved release is staged on the existing Vercel frontend project. The isolated production daemon image built successfully. The team accepted no paid plan and has no active worker instances.",
+      "releaseSourceSha256": "d508a826afa4562f72eb9dbe7efcf0a876ae510c578d640e3da9e40d6983dda0",
+      "webProject": "infer-iq1/infer-iq-l21k",
+      "webDeployment": "dpl_EsTyEipUgvAqusN1PYEqahtCrLmH",
+      "webBuildStatus": "READY",
+      "stagedHomepageHTTP": 200,
+      "stagedDiscoveryHTTP": 503,
+      "productionDomainPromoted": false,
+      "workerProject": "infer-iq1/infer-iq-arena-worker",
+      "workerDeployment": "dpl_3zKGUEx5gTGr4tGD11fKgAoc1L47",
+      "workerImage": "vcr.vercel.com/infer-iq1/infer-iq-arena-worker/daemon.arena@sha256:0737ae06eaf4757f54a3c980699bfb492619ba4996a0a232ab0d928c59a7fa5b",
+      "workerRegion": "iad1",
+      "desiredInstances": 0,
+      "runningInstances": 0,
+      "productionConfig": {
+        "webVariables": 3,
+        "workerVariables": 24,
+        "databaseConnected": false,
+        "signerRegistered": false,
+        "rpc": "https://api.devnet.solana.com"
+      },
+      "verification": {
+        "testsPassed": 125,
+        "testsFailed": 0,
+        "lintWarnings": 0,
+        "typecheck": "passed",
+        "localBuild": "KZPXStUx5vUzTqQxmcc8S",
+        "syntheticSignerAndDatabaseChecks": "passed",
+        "temporaryVercelSmokeTestCredentialsRevoked": 2
+      },
+      "funding": {
+        "finalizedSlot": 530629875,
+        "builderLamports": 10643494975,
+        "mockUsdcRaw": "1698007235",
+        "eightBattleRequirementIncludingReservesLamports": 4736379400,
+        "eightBattleRequirementIncludingReservesMockUsdcRaw": "1681000000"
+      },
+      "newFundedBattles": 0,
+      "newChainSubmissions": 0,
+      "next": "Vercel requires owner acceptance of the Turso Marketplace terms for the zero-dollar Starter resource. The isolated worker requires its production-only signer. Connect the database to both projects, reconcile and restore the terminal archives, and bring up the pinned worker image against the shared database before promoting and verifying the public lifecycle."
+    }
+  ],
+  "continuousMarketVerification": {
+    "funding": "docs/review/continuous-market-pricing.json",
+    "operatingBudget": "docs/review/continuous-operating-budget.json",
+    "unsignedLpRecoveryAndDepth": "docs/review/continuous-market-simulations.json",
+    "externalWinnerSupplySurvey": "docs/review/continuous-lp-claims.json",
+    "operatingInstructions": "docs/CONTINUOUS_MARKETS.md",
+    "recoveryExecuted": false,
+    "additionalFundedExhibitions": 0,
+    "buildId": "gr09xPa6iI7dYCQtqdkA4",
+    "releaseReport": "docs/REVIEW_REPORT.md",
+    "latestGates": {
+      "node": "v24.15.0",
+      "framework": "Next.js 15.5.29",
+      "tests": 125,
+      "passed": 125,
+      "failed": 0,
+      "skipped": 0,
+      "lint": "passed (zero warnings)",
+      "typecheck": "passed",
+      "productionBuild": "passed",
+      "productionDependencyAdvisories": 0
+    },
+    "preview": "docs/review/continuous-preview.json",
+    "browser": "docs/review/watch-trade-browser.json",
+    "orderRecovery": "docs/review/continuous-ticket-browser.json",
+    "portableDatabase": "docs/review/continuous-archive-restore.json",
+    "longWindows": "docs/review/continuous-trading-windows.json",
+    "hourlyGross192h": {
+      "waves": 193,
+      "lifecycleSOL": "456.018412100",
+      "seedMockUsdc": "162120.000000",
+      "requiredSOL": "456.105612100",
+      "shortfallSOL": "445.462117125",
+      "requiredMockUsdc": "162121.000000",
+      "shortfallMockUsdc": "160422.992765",
+      "additionalOptionalLpFeesSOL": "0.081060000",
+      "requiredSOLWithLpFees": "456.186672100",
+      "shortfallSOLWithLpFees": "445.543177125"
+    },
+    "dailyGross192h": {
+      "waves": 9,
+      "lifecycleSOL": "21.265107300",
+      "seedMockUsdc": "7560.000000",
+      "requiredSOL": "21.278707300",
+      "shortfallSOL": "10.635212325",
+      "requiredMockUsdc": "7561.000000",
+      "shortfallMockUsdc": "5862.992765",
+      "additionalOptionalLpFeesSOL": "0.003780000",
+      "requiredSOLWithLpFees": "21.282487300",
+      "shortfallSOLWithLpFees": "10.638992325"
+    },
+    "observedFundingStatus": "All four divisions and one successor per division fit the funded treasury. The local review has zero funded slots. Hosted rollout and new market creation await explicit authorization.",
+    "latestBuilderFunding": "docs/review/builder-funded-readiness.json"
+  },
+  "evidence": [
+    "reconciliation.json",
+    "balances.json",
+    "scheduling.json",
+    "session-check.json",
+    "release-checks.json",
+    "msedge-routes.json",
+    "theme-profile.json",
+    "final-metrics.json",
+    "security.json",
+    "dependency-remediation.json",
+    "codec-devnet-read.json",
+    "post-remediation-browser.json",
+    "local-backup.json",
+    "release-gates.json",
+    "devnet-winner.json",
+    "devnet-identity.json",
+    "live-review-budgets.json",
+    "live-review-ticket-check.json",
+    "live-review-gates.json",
+    "live-review-browser.json",
+    "duel-6D3E194BE2-provisioning.json",
+    "duel-6D3E194BE2-opening-quotes.json",
+    "duel-6D3E194BE2-settlement.json",
+    "order-ticket-browser.json",
+    "settled-ticket-preview.json",
+    "continuous-preview.json",
+    "watch-trade-browser.json",
+    "continuous-ticket-browser.json",
+    "continuous-market-pricing.json",
+    "continuous-operating-budget.json",
+    "continuous-market-simulations.json",
+    "continuous-lp-claims.json",
+    "continuous-trading-windows.json",
+    "continuous-archive-restore.json",
+    "duel-6D3E194BE2-archive.json",
+    "builder-funded-readiness.json"
+  ],
+  "fundedTransactionsAddedDuringReview": 29,
+  "localPreview": "http://127.0.0.1:3142",
+  "fundedSchedulingEnabled": false,
+  "activeOwnerReview": {
+    "fixture": "6D3E194BE2",
+    "match": "f7c07f28-d499-4925-b4d3-7ae8e0fc6b08",
+    "observedAt": "2026-12-07T21:21:40.736Z",
+    "phase": "CLAIMABLE",
+    "openedUTC": "2026-12-07T19:52:44.000Z",
+    "deadlineUTC": "2026-12-07T20:21:08.000Z",
+    "minimumTradingWindowSeconds": 1200,
+    "actualTradingWindowSeconds": 1704,
+    "winnerLegs": 2,
+    "identityLegs": 10,
+    "mockUSDCSeeded": 120,
+    "builderProvisioningDebitLamports": 340386700,
+    "approvedSettlementLamports": 70000,
+    "recoveryReserveLamports": 100000,
+    "additionalFundedExhibitionsAuthorized": 0,
+    "winningAgent": "VELIQ",
+    "featuredIdentity": "Paul Scholes",
+    "settledLegs": 12,
+    "provisioningAndCommitmentSignatures": 15,
+    "settlementSignatures": 14,
+    "verifiedFinalizedSignatures": 29,
+    "appRoutedTrades": 0,
+    "journaledLifecycleLamports": 340456700,
+    "firstSettlementUTC": "2026-12-07T20:21:13.000Z",
+    "lastSettlementUTC": "2026-12-07T20:22:33.000Z",
+    "lastJournalMatchedAt": "2026-12-07T22:47:24.667Z"
+  },
+  "productionActivation": {
+    "verifiedAt": "2026-12-08T00:18:33.145Z",
+    "origin": "https://playinferiq.com",
+    "web": "dpl_WVxybkvtRgwo9JQBwp5WDMQKngbH",
+    "worker": "dpl_8CGkW8Gkre41tpa5g5HN42gqqzY7",
+    "sharedDatabase": "Turso, iad1",
+    "archives": {
+      "markets": 3,
+      "observations": 1902,
+      "tradeReceipts": 10
+    },
+    "workerSigner": "Sensitive, production-only, isolated worker project",
+    "admissions": "enabled",
+    "firstOpening": {
+      "code": "4A755EB41D",
+      "signatures": 15,
+      "groups": [
+        {
+          "id": "winner",
+          "slot": 530640043,
+          "oneMockUsdcUnsignedBuySlot": 530640045
+        },
+        {
+          "id": "identity-bot-IQ-02",
+          "slot": 530640047,
+          "oneMockUsdcUnsignedBuySlot": 530640048
+        }
+      ]
+    },
+    "evidence": "docs/review/production-live-verification.json",
+    "frontendQuotes": "docs/review/production-trader-quotes.json",
+    "rpcClientCompatibility": "rpc-websockets resolves the existing CommonJS-compatible uuid 11.1.1; npm ci, 125 tests and zero production advisories verified.",
+    "simultaneousOpening": {
+      "at": "2026-12-08T01:01:38.098Z",
+      "finalizedSignatures": 96,
+      "fundedLegs": 84,
+      "fixtures": [
+        {
+          "division": 2,
+          "code": "4A755EB41D",
+          "groups": 2,
+          "windowSeconds": 4416
+        },
+        {
+          "division": 3,
+          "code": "BCFEDD4001",
+          "groups": 2,
+          "windowSeconds": 4389
+        },
+        {
+          "division": 4,
+          "code": "69EC103385",
+          "groups": 2,
+          "windowSeconds": 4336
+        },
+        {
+          "division": 5,
+          "code": "C84F734380",
+          "groups": 2,
+          "windowSeconds": 4306
+        }
+      ]
+    },
+    "handoff": "docs/review/production-handoff.json",
+    "checkedAt": "2026-12-08T01:26:08.106Z",
+    "treasury": {
+      "sol": 7.940778575,
+      "mockUSDC": 1738.007235,
+      "slot": 530656932
+    },
+    "newFaucetCredit": "docs/review/production-faucet-receipt.json",
+    "automaticSuccessorsOpened": [
+      2
+    ],
+    "pendingLiveVerification": "3-, 4-, and 5-agent successor openings and new-cycle settlements at snapshot time"
+  }
+}

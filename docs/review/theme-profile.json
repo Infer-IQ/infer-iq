@@ -1,0 +1,91 @@
+{
+  "browser": "158.0.8127.38",
+  "heights": [
+    [
+      "hero hero--mix",
+      710
+    ],
+    [
+      "metrics",
+      287
+    ],
+    [
+      "statement section-frame",
+      463
+    ],
+    [
+      "how-it-works section-frame",
+      954
+    ],
+    [
+      "worlds worlds--football",
+      862
+    ],
+    [
+      "confidence-story section-frame",
+      744
+    ],
+    [
+      "profile section-frame",
+      702
+    ],
+    [
+      "match-preview section-frame",
+      784
+    ],
+    [
+      "final-cta",
+      490
+    ]
+  ],
+  "runs": [
+    {
+      "label": "original",
+      "medianMs": 255.2999999988824,
+      "p95Ms": 343.40000000037253
+    },
+    {
+      "label": "gradient",
+      "medianMs": 236.90000000037253,
+      "p95Ms": 365.69999999925494
+    },
+    {
+      "label": "deferred",
+      "medianMs": 254.2999999988824,
+      "p95Ms": 377.7999999988824
+    },
+    {
+      "label": "combined",
+      "medianMs": 256.7000000011176,
+      "p95Ms": 317.69999999925494
+    },
+    {
+      "label": "touch surface",
+      "medianMs": 235.5,
+      "p95Ms": 383.5
+    },
+    {
+      "label": "compositor transitions",
+      "medianMs": 244.40000000037253,
+      "p95Ms": 321
+    },
+    {
+      "label": "mobile combined",
+      "medianMs": 184.7999999988824,
+      "p95Ms": 246.40000000037253
+    },
+    {
+      "label": "final",
+      "medianMs": 84.5,
+      "p95Ms": 122.40000000596046
+    }
+  ],
+  "trustedTap": {
+    "sent": 20,
+    "measured": 20,
+    "thresholdMs": 16,
+    "medianMs": 168,
+    "p75Ms": 184,
+    "p95Ms": 200
+  }
+}

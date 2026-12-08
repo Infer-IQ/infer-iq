@@ -1,0 +1,41 @@
+{
+  "at": "2026-12-07T21:21:40.736Z",
+  "origin": "http://127.0.0.1:3142",
+  "fixture": "6D3E194BE2",
+  "phase": "CLAIMABLE",
+  "finalized": 29,
+  "layouts": [
+    {
+      "width": 1440,
+      "height": 1000,
+      "theme": "dark",
+      "confirmedPositionsCorrect": true,
+      "nativeSelectorsNamed": true,
+      "reducedMotionVerified": true
+    },
+    {
+      "width": 320,
+      "height": 680,
+      "theme": "light",
+      "confirmedPositionsCorrect": true,
+      "nativeSelectorsNamed": true,
+      "reducedMotionVerified": true
+    }
+  ],
+  "replay": true,
+  "portfolio": {
+    "wallet": "7wsHjN7LQ2GMjDwHp6hZfJZRrPuAPAJAS22kWBxCnmHZ",
+    "devnetSOL": 0.02,
+    "mockUSDC": 1000,
+    "verification": "Read-only public wallet position"
+  },
+  "routes": {
+    "winner": 200,
+    "identity": 200,
+    "progressionReplay": 200,
+    "settledMarket": 200,
+    "portfolio": 200,
+    "arena": 200,
+    "receipt": 200
+  }
+}

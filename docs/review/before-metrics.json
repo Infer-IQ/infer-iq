@@ -1,0 +1,59 @@
+{
+  "browser": "158.0.8127.38",
+  "records": [
+    {
+      "route": "/",
+      "run": 1,
+      "lcp": 0,
+      "cls": 0.0015528405566603831,
+      "longTasks": 2,
+      "jsBytes": 122768,
+      "overflow": false
+    },
+    {
+      "route": "/",
+      "run": 2,
+      "lcp": 0,
+      "cls": 0,
+      "longTasks": 2,
+      "jsBytes": 122768,
+      "overflow": false
+    },
+    {
+      "route": "/",
+      "run": 3,
+      "lcp": 1108,
+      "cls": 0,
+      "longTasks": 1,
+      "jsBytes": 122768,
+      "overflow": false
+    },
+    {
+      "route": "/play",
+      "run": 1,
+      "lcp": 1196,
+      "cls": 0,
+      "longTasks": 1,
+      "jsBytes": 127294,
+      "overflow": false
+    },
+    {
+      "route": "/play",
+      "run": 2,
+      "lcp": 1140,
+      "cls": 0,
+      "longTasks": 1,
+      "jsBytes": 127294,
+      "overflow": false
+    },
+    {
+      "route": "/play",
+      "run": 3,
+      "lcp": 1040,
+      "cls": 0.0008075704982782541,
+      "longTasks": 1,
+      "jsBytes": 127294,
+      "overflow": false
+    }
+  ]
+}

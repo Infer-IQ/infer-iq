@@ -1,0 +1,39 @@
+{
+  "checkedAt": "2026-12-07T15:44:08.631Z",
+  "node": "v24.15.0",
+  "lockfileSha256": "413efc45a7c8889f6eb434333a90591d6cd60f0a692b5f76700a29042ae2f753",
+  "codecSha256": "c891f4a0ebd5de4f711524616d6e32ea9e465ce99b8dcf0d371eacc146644321",
+  "npmAuditBefore": {
+    "info": 0,
+    "low": 0,
+    "moderate": 0,
+    "high": 4,
+    "critical": 0,
+    "total": 4
+  },
+  "npmAuditAfter": {
+    "info": 0,
+    "low": 0,
+    "moderate": 0,
+    "high": 0,
+    "critical": 0,
+    "total": 0
+  },
+  "upstreamAdvisory": "GHSA-3gc7-fjrx-p6mg",
+  "cleanProductionInstall": {
+    "command": "npm ci --omit=dev --offline --no-audit --no-fund",
+    "isolated": true,
+    "module": "@infer-iq/unsigned-buffer",
+    "version": "0.1.0",
+    "files": [
+      "index.cjs",
+      "index.d.ts",
+      "package.json"
+    ],
+    "installScripts": false,
+    "explicitOffsetU64": "15cd5b0700000000",
+    "splAccountAmount": "123456789",
+    "splTransferAmount": "123456789"
+  },
+  "realAccounts": "codec-devnet-read.json"
+}

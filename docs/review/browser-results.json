@@ -1,0 +1,28 @@
+{
+  "at": "2026-12-06T10:47:13.497Z",
+  "browser": "158.0.8127.38",
+  "checks": [
+    "Two independent browser sessions shared the lobby and simultaneous public reveal.",
+    "Players received distinct private cards.",
+    "A reload restored the saved private prediction and the other seat retained its lock.",
+    "Viewer payload excludes salts, assignments and opposing drafts.",
+    "Hero identity and width at 320px",
+    "Hero identity and width at 360px",
+    "Hero identity and width at 375px",
+    "Hero identity and width at 390px",
+    "Hero identity and width at 412px",
+    "Hero identity and width at 430px",
+    "Hero identity and width at 768px",
+    "Hero identity and width at 1024px",
+    "Hero identity and width at 1440px",
+    "Confirmed engineering trades appear in market history.",
+    "User-selected solid material disables backdrop filtering.",
+    "Solo club practice starts in production and permits voluntary forfeit.",
+    "Round 3 lifeline returned a private answer.",
+    "Five real one-minute rounds reached the same scored result in both browsers.",
+    "Persistent navigation returned at results.",
+    "Rematch returns the same group to a ready lobby."
+  ],
+  "errors": [],
+  "metrics": []
+}

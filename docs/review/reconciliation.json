@@ -1,0 +1,34 @@
+{
+  "checkedAt": "2026-12-07T13:46:19.106Z",
+  "comparison": "Existing database, saved transaction journals, public archive and original evidence",
+  "matches": [
+    {
+      "kind": "winner",
+      "match": "e709b477-dd5d-415f-83df-078ddd680f90",
+      "state": "CLAIMABLE",
+      "group": "C67LdsaAZTC9neVMibESvRfzcLCvPXV9wvHyVPfhgax5",
+      "legs": 3,
+      "commitment": "64c00288d38f02670e158d410c982e253e5f2a0499feea318c7e68e5daa1b146",
+      "protocolSignatures": 9,
+      "tradeAndClaimReceipts": 7,
+      "observations": 93,
+      "claim": "564iypjvFwWMVmrcXSKckR6jqSnMwJqMCAYhshRrTuVJyNScPzMb57HhLxq2w38Mdum9AGtTiCxfe3RE4gK7L6eU",
+      "redeemedWinningRaw": "350858",
+      "unmatchedPendingTransactions": 0
+    },
+    {
+      "kind": "identity",
+      "match": "67ac72b0-268e-48c2-af9f-9eef647d40d9",
+      "state": "CLAIMABLE",
+      "group": "AGQAzCyRnhTxBg8Z3htrM8TD8tPyemGbUVeQAPeAtFht",
+      "legs": 15,
+      "commitment": "a769f10a977ddddb51b4270cbaf93ef20ac187d1145b16a751ec0c484a0677a0",
+      "protocolSignatures": 33,
+      "tradeAndClaimReceipts": 3,
+      "observations": 465,
+      "claim": "3MQc7GkHxkfapaNtZogHiMsKwuXxtvEbxs9LUt7KeHuQFj1dUA5XcRRtiC7E2CqAiZ9BetjrY5AUSYnBMzArZLeH",
+      "redeemedWinningRaw": "109744",
+      "unmatchedPendingTransactions": 0
+    }
+  ]
+}

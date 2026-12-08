@@ -1,0 +1,27 @@
+{
+  "at": "2026-12-07T23:13:24.976Z",
+  "chainClockUTC": "2026-12-07T23:13:25.000Z",
+  "method": "Unsigned Devnet SDK simulations of a 25-leg group header and an initialized, seeded 4% binary leg at each proposed deadline. Separate messages, no state persisted.",
+  "results": [
+    {
+      "cadenceHours": 24,
+      "overlapSeconds": 900,
+      "endUTC": "2026-12-08T23:28:25.000Z",
+      "headerLegs": 25,
+      "headerDebitLamports": 3393700,
+      "sampleSeedMockUSDC": 10,
+      "legDebitLamports": 27799525
+    },
+    {
+      "cadenceHours": 192,
+      "overlapSeconds": 900,
+      "endUTC": "2026-12-15T23:28:25.000Z",
+      "headerLegs": 25,
+      "headerDebitLamports": 3393700,
+      "sampleSeedMockUSDC": 10,
+      "legDebitLamports": 27799525
+    }
+  ],
+  "signed": 0,
+  "broadcast": 0
+}

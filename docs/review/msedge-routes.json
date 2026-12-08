@@ -1,0 +1,152 @@
+{
+  "checkedAt": "2026-12-07T13:47:17.754Z",
+  "channel": "msedge",
+  "version": "158.0.4370.61",
+  "routes": [
+    {
+      "route": "/",
+      "width": 320,
+      "theme": "dark",
+      "status": 200
+    },
+    {
+      "route": "/play",
+      "width": 320,
+      "theme": "dark",
+      "status": 200
+    },
+    {
+      "route": "/arena",
+      "width": 320,
+      "theme": "dark",
+      "status": 200
+    },
+    {
+      "route": "/arena/IQ-01",
+      "width": 320,
+      "theme": "dark",
+      "status": 200
+    },
+    {
+      "route": "/rankings",
+      "width": 320,
+      "theme": "dark",
+      "status": 200
+    },
+    {
+      "route": "/markets",
+      "width": 320,
+      "theme": "dark",
+      "status": 200
+    },
+    {
+      "route": "/markets/67ac72b0-268e-48c2-af9f-9eef647d40d9",
+      "width": 320,
+      "theme": "dark",
+      "status": 200
+    },
+    {
+      "route": "/markets/e709b477-dd5d-415f-83df-078ddd680f90",
+      "width": 320,
+      "theme": "dark",
+      "status": 200
+    },
+    {
+      "route": "/receipt/67ac72b0-268e-48c2-af9f-9eef647d40d9",
+      "width": 320,
+      "theme": "dark",
+      "status": 200
+    },
+    {
+      "route": "/profile",
+      "width": 320,
+      "theme": "dark",
+      "status": 200
+    },
+    {
+      "route": "/portfolio?address=4YWqm74QAAxLhe1QHyJGv4PSQJmAhhsg8NLH99sVXB9e",
+      "width": 320,
+      "theme": "dark",
+      "status": 200
+    },
+    {
+      "route": "/watch/0A3BEE9267",
+      "width": 320,
+      "theme": "dark",
+      "status": 200
+    },
+    {
+      "route": "/",
+      "width": 1440,
+      "theme": "light",
+      "status": 200
+    },
+    {
+      "route": "/play",
+      "width": 1440,
+      "theme": "light",
+      "status": 200
+    },
+    {
+      "route": "/arena",
+      "width": 1440,
+      "theme": "light",
+      "status": 200
+    },
+    {
+      "route": "/arena/IQ-01",
+      "width": 1440,
+      "theme": "light",
+      "status": 200
+    },
+    {
+      "route": "/rankings",
+      "width": 1440,
+      "theme": "light",
+      "status": 200
+    },
+    {
+      "route": "/markets",
+      "width": 1440,
+      "theme": "light",
+      "status": 200
+    },
+    {
+      "route": "/markets/67ac72b0-268e-48c2-af9f-9eef647d40d9",
+      "width": 1440,
+      "theme": "light",
+      "status": 200
+    },
+    {
+      "route": "/markets/e709b477-dd5d-415f-83df-078ddd680f90",
+      "width": 1440,
+      "theme": "light",
+      "status": 200
+    },
+    {
+      "route": "/receipt/67ac72b0-268e-48c2-af9f-9eef647d40d9",
+      "width": 1440,
+      "theme": "light",
+      "status": 200
+    },
+    {
+      "route": "/profile",
+      "width": 1440,
+      "theme": "light",
+      "status": 200
+    },
+    {
+      "route": "/portfolio?address=4YWqm74QAAxLhe1QHyJGv4PSQJmAhhsg8NLH99sVXB9e",
+      "width": 1440,
+      "theme": "light",
+      "status": 200
+    },
+    {
+      "route": "/watch/0A3BEE9267",
+      "width": 1440,
+      "theme": "light",
+      "status": 200
+    }
+  ],
+  "errors": []
+}

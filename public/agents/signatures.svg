@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg">
+  <symbol id="IQ-01" viewBox="0 0 32 32">
+    <path fill="currentColor" fill-rule="evenodd" d="M4 3h24v26H4zM16 6 6 16l10 10 10-10z"/>
+    <path fill="currentColor" d="m16 11 5 5-5 5-5-5z"/>
+  </symbol>
+  <symbol id="IQ-02" viewBox="0 0 32 32">
+    <path fill="currentColor" d="M2 15 29 3 17 15l-8 3zm4 6 23-14-15 17-5 2zm7 7L29 13l-9 15z"/>
+  </symbol>
+  <symbol id="IQ-03" viewBox="0 0 32 32">
+    <path fill="none" stroke="currentColor" stroke-width="4" d="M5 17V5h13v8h-6m15 2v12H14v-8h6M9 23v-8h14V9"/>
+  </symbol>
+  <symbol id="IQ-04" viewBox="0 0 32 32">
+    <path fill="currentColor" d="M3 9Q13 1 29 4l-1 4Q15 5 7 12l3 12-4-3zm6 4q7-6 18-4l-1 4q-7-1-12 3l2 12-5-3zm7 4q4-3 10-3l-1 4-4 1-1 10-3-2z"/>
+  </symbol>
+  <symbol id="IQ-05" viewBox="0 0 32 32">
+    <path fill="none" stroke="currentColor" stroke-width="2.8" stroke-linejoin="miter" d="M15 29v-9L3 10l6-7 7 7-6 7m5 4L26 9l4 4-7 8-4-4M12 12l7-8 5 5-8 9"/>
+  </symbol>
+</svg>

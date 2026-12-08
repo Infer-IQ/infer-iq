@@ -6,12 +6,35 @@ build/
 coverage/
 .vercel/
 .npm-cache/
+.infer-iq/
+test-results/
+playwright-report/
 *.tsbuildinfo
 
 # Environment files may contain secrets. Keep a documented example if added.
 .env
 .env.*
 !.env.example
+*.env
+.envrc
+.turso/
+*.sqlite
+*.sqlite3
+*.db
+*.db-wal
+*.db-shm
+*.sqlite-wal
+*.sqlite-shm
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa
+id_ed25519
+*-keypair.json
+devnet-builder.json
+playwright/.auth/
+storageState.json
 
 # Package-manager and runtime logs
 *.log

@@ -1,6 +1,6 @@
 # Design References — Usage Notes
 
-This folder is for **private design research only**.
+The third-party reference images and videos used for private design research are excluded from Git. The [Infer-IQ agent masters](infer-5/) are original project artwork. Their approval and production derivatives are recorded in the [asset manifest](../docs/ASSET_MANIFEST.md).
 
 The Infer-IQ landing page has been informed by three kinds of references:
 

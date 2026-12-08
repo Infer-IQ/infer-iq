@@ -1,0 +1,20 @@
+{
+  "at": "2026-12-08T01:25:40.416Z",
+  "cluster": "devnet",
+  "owner": "Hk9Q71GVHUkcXiPMGbBueGxUF8ycfcfFYwecbpRH8kAx",
+  "status": 200,
+  "signature": "K4Bzy7CjwoeLwFNoajmofmuk768iUrswVa3ApvBkT6bKLF9dWfz98tivEMsRskAieEHz2XeLTmdHjidbi3gAiNd",
+  "error": null,
+  "retryAfter": null,
+  "responseKeys": [
+    "ok",
+    "signature",
+    "amount",
+    "sol"
+  ],
+  "finalizedSlot": 530656820,
+  "creditMockUSDC": 1000,
+  "balanceSlot": 530656932,
+  "balanceSOL": 7.940778575,
+  "balanceMockUSDC": 1738.007235
+}

@@ -1,0 +1,33 @@
+{
+  "checkedAt": "2026-12-07T13:35:08.939Z",
+  "candidateTextFiles": 157,
+  "patternMatches": [],
+  "ignoredPrivatePaths": [
+    ".infer-iq/devnet-builder.json",
+    ".infer-iq/devnet-qa-trader.json",
+    ".infer-iq/rooms.db",
+    ".infer-iq/engineering-identity.json",
+    ".env.local"
+  ],
+  "productionAudit": {
+    "info": 0,
+    "low": 0,
+    "moderate": 0,
+    "high": 4,
+    "critical": 0,
+    "total": 4
+  },
+  "affectedPackages": [
+    "@pm-amm/sdk",
+    "@solana/buffer-layout-utils",
+    "@solana/spl-token",
+    "bigint-buffer"
+  ],
+  "publicEvidenceSha256": {
+    "devnet-winner.json": "1e4c94eb0e1d7e8904e8d9a1a442fb7bb9c737f1e2f35707f96ba468664bef29",
+    "devnet-identity.json": "d6adf098147c663b4ba39a5ec8626b930ef46a529c10c1b3e6cf888e816fccc9",
+    "market-archive.json": "b5f1190a573051152b2b60125efc6208a1da8c31c82790ef22d05dbb5c2740e0",
+    "identity-spectator.json": "24965362626493f41932e9464422a078c460c095027745cbd7ad9ad5cd4a2d6f",
+    "browser-results.json": "4816bbe1266c3b134c4e601595d111ef0eb1d7f1fd379b70fd79939f59e9f58e"
+  }
+}

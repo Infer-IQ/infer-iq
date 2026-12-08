@@ -1,0 +1,81 @@
+{
+  "at": "2026-12-07T22:44:55.503Z",
+  "source": "Isolated UI fixtures and intercepted wallet/RPC. No network signatures or broadcasts.",
+  "formats": [],
+  "layouts": [
+    {
+      "size": 2,
+      "width": 1440,
+      "theme": "dark",
+      "keyboard": true,
+      "sticky": true,
+      "overflow": false,
+      "outcomeRestored": true
+    },
+    {
+      "size": 3,
+      "width": 390,
+      "theme": "light",
+      "keyboard": true,
+      "sticky": true,
+      "overflow": false,
+      "outcomeRestored": true
+    },
+    {
+      "size": 4,
+      "width": 320,
+      "theme": "dark",
+      "keyboard": true,
+      "sticky": true,
+      "overflow": false,
+      "outcomeRestored": true
+    },
+    {
+      "size": 5,
+      "width": 1440,
+      "theme": "light",
+      "keyboard": true,
+      "sticky": true,
+      "overflow": false,
+      "outcomeRestored": true
+    }
+  ],
+  "checks": [],
+  "browser": "158.0.8127.38",
+  "charts": [
+    {
+      "width": 1440,
+      "theme": "dark",
+      "flat": true,
+      "single": true,
+      "empty": true,
+      "source": "Settled duel and isolated live fixture",
+      "inspection": "mouse hover",
+      "keyboard": true,
+      "plottedClueSelection": true,
+      "liveAppendVerified": false
+    },
+    {
+      "width": 390,
+      "theme": "light",
+      "flat": true,
+      "single": true,
+      "empty": true,
+      "source": "Settled duel and isolated live fixture",
+      "inspection": "touch drag",
+      "keyboard": true,
+      "plottedClueSelection": true,
+      "liveAppendVerified": true
+    }
+  ],
+  "transitions": [
+    "Preparing markets",
+    "Market closed",
+    "Settling on Solana",
+    "Settled"
+  ],
+  "crossMatchRejected": true,
+  "deadlineLock": true,
+  "directSettledLinkBack": true,
+  "realTransactions": 0
+}

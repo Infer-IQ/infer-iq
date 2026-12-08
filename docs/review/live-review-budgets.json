@@ -1,0 +1,68 @@
+{
+  "at": "2026-12-07T17:52:56.003Z",
+  "slot": 530543577,
+  "builder": "Hk9Q71GVHUkcXiPMGbBueGxUF8ycfcfFYwecbpRH8kAx",
+  "balance": {
+    "sol": 0.983951675,
+    "usdcRaw": "818007235"
+  },
+  "method": "Unsigned devnet simulations; one winner and one featured identity group per format",
+  "configurations": [
+    {
+      "agents": 2,
+      "outcomes": [
+        2,
+        10
+      ],
+      "groups": 2,
+      "legs": 12,
+      "creation": 340386700,
+      "resolution": 70000,
+      "total": 340456700,
+      "mockUSDC": 120,
+      "shortfall": 0
+    },
+    {
+      "agents": 3,
+      "outcomes": [
+        3,
+        15
+      ],
+      "groups": 2,
+      "legs": 18,
+      "creation": 507183850,
+      "resolution": 100000,
+      "total": 507283850,
+      "mockUSDC": 180,
+      "shortfall": 0
+    },
+    {
+      "agents": 4,
+      "outcomes": [
+        4,
+        20
+      ],
+      "groups": 2,
+      "legs": 24,
+      "creation": 673981000,
+      "resolution": 130000,
+      "total": 674111000,
+      "mockUSDC": 240,
+      "shortfall": 0
+    },
+    {
+      "agents": 5,
+      "outcomes": [
+        5,
+        25
+      ],
+      "groups": 2,
+      "legs": 30,
+      "creation": 840778150,
+      "resolution": 160000,
+      "total": 840938150,
+      "mockUSDC": 300,
+      "shortfall": 0
+    }
+  ]
+}

@@ -1,14 +1,15 @@
 import type { Metadata } from "next";
-import { Manrope } from "next/font/google";
-import "@fontsource-variable/manrope";
+import localFont from "next/font/local";
 
 import { AppShell } from "@/src/navigation/app-shell";
 
 import "./globals.css";
+import "./studio.css";
 
-const manrope = Manrope({
+const manrope = localFont({
+  src: "../node_modules/@fontsource-variable/manrope/files/manrope-latin-wght-normal.woff2",
+  weight: "200 800",
   display: "swap",
-  subsets: ["latin"],
   variable: "--font-manrope",
 });
 
@@ -19,6 +20,7 @@ const themeBootScript = `
 
     try {
       theme = window.localStorage.getItem(storageKey);
+      document.documentElement.dataset.effects = window.localStorage.getItem("infer-effects") || "auto";
     } catch {}
 
     if (theme !== "light" && theme !== "dark") {

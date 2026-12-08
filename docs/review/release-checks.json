@@ -1,0 +1,115 @@
+{
+  "at": "2026-12-07T13:39:58.300Z",
+  "browser": "158.0.8127.38",
+  "layouts": [
+    {
+      "width": 320,
+      "theme": "dark",
+      "stableHeroCards": 3,
+      "overflow": false,
+      "keyboardSkip": true
+    },
+    {
+      "width": 320,
+      "theme": "light",
+      "stableHeroCards": 3,
+      "overflow": false,
+      "keyboardSkip": true
+    },
+    {
+      "width": 390,
+      "theme": "dark",
+      "stableHeroCards": 3,
+      "overflow": false,
+      "keyboardSkip": true
+    },
+    {
+      "width": 390,
+      "theme": "light",
+      "stableHeroCards": 3,
+      "overflow": false,
+      "keyboardSkip": true
+    },
+    {
+      "width": 768,
+      "theme": "dark",
+      "stableHeroCards": 3,
+      "overflow": false,
+      "keyboardSkip": true
+    },
+    {
+      "width": 768,
+      "theme": "light",
+      "stableHeroCards": 3,
+      "overflow": false,
+      "keyboardSkip": true
+    },
+    {
+      "width": 1440,
+      "theme": "dark",
+      "stableHeroCards": 3,
+      "overflow": false,
+      "keyboardSkip": true
+    },
+    {
+      "width": 1440,
+      "theme": "light",
+      "stableHeroCards": 3,
+      "overflow": false,
+      "keyboardSkip": true
+    }
+  ],
+  "cards": [
+    {
+      "deck": "players",
+      "width": 390,
+      "theme": "dark",
+      "genericOpponentBack": true,
+      "engravedYear": true
+    },
+    {
+      "deck": "clubs",
+      "width": 1440,
+      "theme": "light",
+      "genericOpponentBack": true,
+      "engravedYear": true
+    }
+  ],
+  "errors": [],
+  "accessibility": {
+    "mobileMenu": true,
+    "reducedTransparencyBackdrop": "none",
+    "reducedMotionMedia": true
+  },
+  "archive": {
+    "match": "67ac72b0-268e-48c2-af9f-9eef647d40d9",
+    "outcomes": 15,
+    "johnTerry": "YES",
+    "ikerCasillas": "NO",
+    "roundOnePublicClues": 3,
+    "identityReceipts": 3
+  },
+  "portfolio": {
+    "address": "4YWqm74QAAxLhe1QHyJGv4PSQJmAhhsg8NLH99sVXB9e",
+    "closed": [
+      "Iker Casillas ↗ · Realized -0.090256 mock USDC",
+      "VANTIQ ↗ · Realized -0.126187 mock USDC"
+    ],
+    "confirmedReceipts": 10,
+    "readOnly": true
+  },
+  "walletConcurrency": {
+    "simulatedWalletSelection": true,
+    "otherTabLockBlocked": true,
+    "refreshAfterRelease": true,
+    "signedTransactions": 0
+  },
+  "api": {
+    "streamedCommandOver8KiB": 413
+  },
+  "favicon": {
+    "status": 200,
+    "type": "image/x-icon"
+  },
+  "landingCheckedAt": "2026-12-07T13:44:55.243Z"
+}

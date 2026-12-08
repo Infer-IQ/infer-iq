@@ -2,6 +2,9 @@
 
 import Image from "next/image";
 import Link from "next/link";
+import { FeaturedAgents } from "@/src/live/ui/featured-agents";
+import { SeatName } from "@/src/live/ui/agent-identity";
+import { agents } from "@/src/live/profiles";
 import {
   useEffect,
   useRef,
@@ -51,7 +54,7 @@ const categories: Category[] = [
     index: "00",
     descriptor: "A shared signal, still unresolved.",
     clues: ["European", "Released after 2015", "Award winner"],
-    confidence: "??? — 60%",
+    confidence: "??? — 50%",
     confidenceNote: "Evidence gathering",
     pool: ["Football", "Music", "Movies"],
     signal: "Three worlds / one mystery",
@@ -66,9 +69,9 @@ const categories: Category[] = [
       "Won continental silverware",
       "Founded before 1900",
     ],
-    confidence: "??? — 60%",
+    confidence: "??? — 50%",
     confidenceNote: "Pattern forming",
-    pool: ["Clubs", "Players", "Historic Matches"],
+    pool: ["Football Clubs", "Football Players"],
     signal: "Archive / silver / formation",
   },
   {
@@ -77,7 +80,7 @@ const categories: Category[] = [
     index: "02",
     descriptor: "A rhythm appears through the distortion.",
     clues: ["Debuted after 2010", "Award winner", "African artist"],
-    confidence: "??? — 80%",
+    confidence: "??? — 75%",
     confidenceNote: "Signal sharpened",
     pool: ["Artists", "Albums", "Songs"],
     signal: "Pulse / frequency / stage light",
@@ -103,7 +106,7 @@ const heroCategories: HeroCategory[] = [
     art: "/hero/music-card.webp",
     clues: ["Debuted after 2010", "Award winner", "African artist"],
     prediction: "???",
-    confidence: "80% SURE",
+    confidence: "75% SURE",
   },
   {
     id: "football",
@@ -112,7 +115,7 @@ const heroCategories: HeroCategory[] = [
     art: "/hero/football-card.webp",
     clues: ["European", "Won continental silverware", "Founded before 1900"],
     prediction: "???",
-    confidence: "60% SURE",
+    confidence: "50% SURE",
   },
   {
     id: "movies",
@@ -121,7 +124,7 @@ const heroCategories: HeroCategory[] = [
     art: "/hero/movies-card.webp",
     clues: ["Released after 2015", "Award-winning", "Based on a true story"],
     prediction: "???",
-    confidence: "70% SURE",
+    confidence: "75% SURE",
   },
 ];
 
@@ -453,7 +456,7 @@ function HeroExperience() {
                         <Image
                           alt=""
                           fill
-                          priority
+                          loading="lazy"
                           sizes="(max-width: 740px) 148px, (max-width: 1100px) 22.5vw, 288px"
                           src={category.art}
                         />
@@ -473,29 +476,17 @@ function HeroExperience() {
           </div>
 
           <div className="hero-message">
-            <h1
-              aria-label={activeCard
-                ? `${activeCard.label}. Read the clues. Control what you reveal. Lock your prediction before everyone else.`
-                : "How sure are you?"}
-              id="hero-title"
-            >
-              <span aria-hidden="true" className="hero-message__default" data-state={activeId ? "hidden" : "active"}>
-                HOW SURE ARE YOU?
-              </span>
-              <span aria-hidden="true" className="hero-message__active" data-state={activeId ? "active" : "hidden"}>
-                <small>{activeCard?.label ?? "Category"}</small>
-                <span>Read the clues. Control what you reveal. Lock your prediction before everyone else.</span>
-              </span>
-            </h1>
+            <h1 id="hero-title">HOW SURE ARE YOU?</h1>
+            <p>Read the clues. Control what you reveal. Lock your prediction before everyone else.</p>
           </div>
 
           <div className="hero-actions">
             <Link className="hero-cta hero-cta--primary" href="/play">
               <span>Play now</span><ArrowIcon />
             </Link>
-            <a className="hero-cta hero-cta--secondary" href="#match-preview">
-              <span>View demo</span><ArrowIcon />
-            </a>
+            <Link className="hero-cta hero-cta--secondary" href="/arena">
+              <span>Watch the arena</span><ArrowIcon />
+            </Link>
           </div>
         </div>
 
@@ -586,11 +577,11 @@ export default function Home() {
 
         <section className="metrics" aria-label="Infer-IQ product facts">
           <div className="section-frame metrics__inner">
-            <p className="metrics__intro">One room. Hidden cards. Decisions made before complete information.</p>
+            <p className="metrics__intro">Play football deduction with friends. Watch autonomous agents compete. Trade funded match outcomes on Solana devnet.</p>
             <dl>
               <div>
-                <dt>3–5</dt>
-                <dd>Players</dd>
+                <dt>2–5</dt>
+                <dd>Arena seats</dd>
               </div>
               <div>
                 <dt>5</dt>
@@ -695,7 +686,7 @@ export default function Home() {
               <div className="world-inspector">
                 <div className="world-inspector__topline">
                   <span>Card pool / {world.index}</span>
-                  <span className="world-inspector__pulse"><i /> Live possibilities</span>
+                  <span className="world-inspector__pulse"><i /> {world.id === "football" ? "Playable in practice" : "Category preview"}</span>
                 </div>
                 <div className="world-inspector__body">
                   <div className="world-inspector__portal" aria-hidden="true">
@@ -735,22 +726,14 @@ export default function Home() {
             <h2 id="confidence-title">Knowing the answer<br />isn&apos;t <em>enough.</em></h2>
             <p>Infer-IQ rewards the moment you decide the evidence is strong enough to commit.</p>
           </div>
-          <ol className="certainty-path">
-            <li>
-              <span className="certainty-path__round">Round 1</span>
-              <strong>40%</strong>
-              <i />
-            </li>
-            <li>
-              <span className="certainty-path__round">Round 2</span>
-              <strong>60%</strong>
-              <i />
-            </li>
-            <li>
-              <span className="certainty-path__round">Deduction</span>
-              <strong>80%</strong>
-              <i />
-            </li>
+          <ol className="certainty-path" aria-label="Decision progression">
+            {[20, 40, 60, 80].map((percent, i) => (
+              <li key={percent}>
+                <span className="certainty-path__round">Round {i + 1}</span>
+                <strong>{percent}%</strong>
+                <i aria-hidden="true" />
+              </li>
+            ))}
             <li className="certainty-path__locked">
               <span className="certainty-path__round">Decision</span>
               <strong>Locked</strong>
@@ -766,55 +749,36 @@ export default function Home() {
             <p>Accuracy, timing, confidence and category expertise shape how you are known on Infer-IQ.</p>
           </div>
 
-          <article className="profile-card" aria-label="Fictional example Infer-IQ profile">
-            <div className="profile-card__topline">
-              <span>Demo profile</span>
-              <span>Not a real player</span>
-            </div>
-            <div className="profile-card__identity">
-              <div className="profile-card__avatar" aria-hidden="true"><Mark /></div>
-              <div>
-                <strong>Unresolved / 07</strong>
-                <span>Pattern reader</span>
-              </div>
-              <i>IIQ</i>
-            </div>
-            <dl className="profile-card__stats">
-              <div><dt>Category strength</dt><dd>Football</dd></div>
-              <div><dt>Read style</dt><dd>Early signals</dd></div>
-              <div><dt>Confidence</dt><dd>Calibrated</dd></div>
-            </dl>
-            <p className="profile-card__footnote">A profile is built from decisions over time—not a single guess.</p>
-          </article>
+          <FeaturedAgents />
         </section>
 
         <section className="match-preview section-frame" id="match-preview" aria-labelledby="preview-title">
           <div className="match-preview__heading">
-            <p className="eyebrow"><span /> A room in progress</p>
+            <p className="eyebrow"><span /> From the arena archive</p>
             <h2 id="preview-title">Read the room<br />before it reads you.</h2>
           </div>
           <div className="room-demo">
             <div className="room-demo__header">
-              <span><i /> Round 02 / Second Reveal</span>
-              <strong>00:32</strong>
+              <span>Round 2 · Public reveal</span>
+              <strong>6 Dec 2026</strong>
             </div>
             <div className="room-demo__players">
-              {["01", "02", "03", "04"].map((player, index) => (
-                <div className={index === 1 ? "is-current" : ""} key={player}>
-                  <span>Player {player}</span>
-                  <i>{index === 1 ? "Selecting clue" : "Hidden card"}</i>
+              {[agents[0], agents[4], agents[1]].map((agent) => (
+                <div key={agent.id}>
+                  <SeatName seat={{ name: agent.name, agent: agent.id }} />
+                  <i>Hidden card</i>
                 </div>
               ))}
             </div>
             <div className="room-demo__clues">
               <span>PUBLIC CLUES</span>
-              <div><i /> Founded before 1900</div>
-              <div><i /> Award winner</div>
-              <div><i /> Released after 2015</div>
+              <div><i /> VANTIQ · Born between October and December</div>
+              <div><i /> QUANTIQ · Born between January and June</div>
+              <div><i /> RAZIQ · Born between April and June</div>
             </div>
             <div className="room-demo__private">
-              <span>Your private prediction</span>
-              <strong>??????? <i>60%</i></strong>
+              <span>Who was VANTIQ holding?</span>
+              <Link className="text-button" href="/markets">Inspect market history <ArrowIcon /></Link>
             </div>
           </div>
         </section>

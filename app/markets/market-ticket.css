@@ -1,0 +1,321 @@
+.studio .market-workspace {
+  grid-template-areas: "selection ticket" "chart ticket";
+  grid-template-rows: max-content 1fr;
+  row-gap: 0;
+}
+.market-workspace > .paper {
+  margin: 0;
+}
+.market-controls {
+  grid-area: selection;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 175px), 1fr));
+  gap: 14px;
+  align-items: end;
+  border-radius: 18px 18px 0 0;
+  border-bottom: 0;
+  padding-bottom: 22px;
+}
+.studio .market-controls label {
+  margin: 0;
+}
+.market-chart {
+  grid-area: chart;
+  border-radius: 0 0 18px 18px;
+  border-top: 0;
+  padding-top: 0;
+}
+.order-ticket {
+  grid-area: ticket;
+  --yes: #195c46;
+  --no: #8c3742;
+  padding: clamp(19px, 2.3vw, 30px);
+  box-shadow: inset 0 1px var(--haze);
+}
+:root[data-theme="dark"] .order-ticket {
+  --yes: #a4dfbe;
+  --no: #f0abb4;
+}
+.ticket-meta,
+.ticket-amount-head,
+.ticket-amount,
+.side-title {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+}
+.ticket-meta {
+  color: var(--muted);
+  font-size: 10px;
+  line-height: 1.45;
+  font-weight: 760;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  padding-bottom: 12px;
+  border-bottom: 1px solid var(--rim);
+}
+.studio .ticket-question {
+  margin: 16px 0;
+  font-size: clamp(29px, 2.6vw, 38px);
+  line-height: 1.12;
+  text-wrap: balance;
+}
+.ticket-tabs,
+.studio .ticket-sides,
+.ticket-shortcuts {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+}
+.ticket-tabs {
+  gap: 3px;
+  background: var(--page-bg);
+  border: 1px solid var(--rim);
+  border-radius: 12px;
+  padding: 3px;
+}
+.ticket-tabs button {
+  min-height: 40px;
+  border: 1px solid transparent;
+  border-radius: 9px;
+  background: transparent;
+  color: var(--muted);
+}
+.ticket-tabs [aria-selected="true"] {
+  color: var(--ink);
+  background: var(--sheet);
+  border-color: var(--rim);
+  font-weight: 800;
+  box-shadow: inset 0 1px var(--haze);
+}
+.studio .ticket-sides {
+  margin: 12px 0 5px;
+}
+.studio .ticket-side {
+  --side: var(--yes);
+  position: relative;
+  margin: 0;
+  cursor: pointer;
+  border: 1px solid color-mix(in srgb, var(--side) 35%, var(--sheet));
+  border-radius: 12px;
+  padding: 10px 13px;
+  overflow: hidden;
+  color: var(--side);
+  background: color-mix(in srgb, var(--side) 5%, var(--sheet));
+}
+.studio .ticket-side[data-side="NO"] {
+  --side: var(--no);
+}
+.studio .ticket-side[data-selected="true"] {
+  background: color-mix(in srgb, var(--side) 13%, var(--sheet));
+  border-color: var(--side);
+  box-shadow: inset 0 0 0 1px var(--side);
+}
+.studio .ticket-side:has(:focus-visible) {
+  outline: 2px solid var(--focus);
+  outline-offset: 2px;
+}
+.studio .ticket-side:has(:disabled) {
+  cursor: default;
+}
+.ticket-sr,
+.studio .ticket-side input {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  min-height: 0;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  clip-path: inset(50%);
+  overflow: hidden;
+  white-space: nowrap;
+}
+.side-title {
+  font: 800 19px/1.2 var(--font-sans);
+}
+.side-check {
+  width: 15px;
+  height: 15px;
+  border: 1px solid currentColor;
+  border-radius: 50%;
+  text-align: center;
+  font: 800 11px/14px var(--font-sans);
+}
+.side-price {
+  display: block;
+  margin-top: 4px;
+  font: 640 14px/1.4 var(--font-sans);
+  font-variant-numeric: tabular-nums;
+}
+.ticket-prices-note,
+.ticket-amount-head span,
+.ticket-advanced p,
+.ticket-quote p {
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.45;
+}
+.studio .ticket-meaning {
+  margin: 8px 0 16px;
+  font-size: 14px;
+  color: var(--ink);
+}
+.ticket-amount-head {
+  flex-wrap: wrap;
+  gap: 2px 8px;
+}
+.studio .ticket-amount-head label {
+  margin: 0;
+}
+.ticket-amount {
+  margin-top: 5px;
+  background: var(--page-bg-elevated);
+  border: 1px solid var(--rim);
+  border-radius: 10px;
+  padding: 0 12px;
+}
+.ticket-amount:focus-within {
+  outline: 2px solid var(--focus);
+  outline-offset: 1px;
+}
+.studio .ticket-amount input {
+  border: 0;
+  outline: none;
+  margin: 0;
+  padding: 6px 0;
+  background: transparent;
+  color: var(--ink);
+  font: 650 22px/1.4 var(--font-sans);
+  min-height: 45px;
+}
+.ticket-amount span {
+  flex: none;
+  color: var(--muted);
+  font-size: 13px;
+  font-weight: 650;
+}
+.ticket-shortcuts {
+  grid-template-columns: repeat(4, 1fr);
+  gap: 5px;
+  margin: 6px 0;
+}
+.ticket-shortcuts button {
+  min-height: 36px;
+  border-radius: 8px;
+  border: 1px solid var(--rim);
+  background: transparent;
+  font-size: 12px;
+}
+.ticket-shortcuts button:hover:enabled,
+.ticket-tabs button:hover:enabled {
+  background: var(--control-bg);
+}
+.ticket-advanced {
+  margin: 6px 0 10px;
+  font-size: 13px;
+}
+.ticket-advanced summary {
+  width: fit-content;
+  padding: 8px 0;
+  cursor: pointer;
+  color: var(--muted);
+}
+.studio .ticket-advanced label {
+  margin: 2px 0;
+}
+.ticket-quote,
+.ticket-settlement,
+.ticket-recovery {
+  border-top: 1px solid var(--rim);
+  padding-top: 12px;
+  margin-top: 12px;
+}
+.ticket-quote dl {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, auto);
+  column-gap: 8px;
+  row-gap: 6px;
+  margin: 8px 0;
+  font-size: 13px;
+}
+.ticket-quote dt {
+  color: var(--muted);
+}
+.ticket-quote dd {
+  margin: 0;
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+  font-weight: 680;
+}
+.ticket-quote small {
+  font-size: 10px;
+}
+.ticket-quote .ticket-payout {
+  border-top: 1px solid var(--rim);
+  padding-top: 7px;
+  color: var(--ink);
+}
+.ticket-primary {
+  width: 100%;
+  margin-top: 9px;
+}
+.ticket-text-action,
+.ticket-connect a {
+  display: block;
+  width: fit-content;
+  margin: 6px auto 0;
+  padding: 7px;
+  background: transparent;
+  border: 0;
+  font-size: 13px;
+  text-decoration: underline;
+}
+.studio .ticket-status,
+.studio .ticket-error {
+  font-size: 13px;
+  margin: 8px 0 0;
+}
+.studio .ticket-error {
+  color: var(--no);
+}
+.ticket-status:empty {
+  display: none;
+}
+.ticket-recovery {
+  display: grid;
+  gap: 6px;
+}
+.ticket-settlement strong {
+  display: block;
+  font-size: 15px;
+}
+.studio .ticket-settlement p {
+  margin: 3px 0 6px;
+  font-size: 13px;
+}
+.ticket-settlement a {
+  font-size: 13px;
+}
+@media (max-width: 760px) {
+  .studio .market-workspace {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-areas: "selection" "ticket" "chart";
+    grid-template-rows: auto;
+    gap: 12px;
+  }
+  .market-controls,
+  .market-chart {
+    border: 1px solid var(--line-strong);
+    border-radius: 15px;
+    padding: 16px;
+  }
+  .market-controls {
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 130px), 1fr));
+    gap: 8px 12px;
+  }
+  .ticket-shortcuts button {
+    min-height: 44px;
+  }
+}

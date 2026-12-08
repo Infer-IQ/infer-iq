@@ -1,0 +1,10 @@
+{
+  "at": "2026-12-07T18:53:54.295Z",
+  "cluster": "devnet",
+  "trader": "7wsHjN7LQ2GMjDwHp6hZfJZRrPuAPAJAS22kWBxCnmHZ",
+  "unsignedMemoSimulationSlot": 530558831,
+  "resolvedLeg": "7HBC4Aa5KGaownfsRFHkiXKrrtvYXXUCLxrxUAsqkM5a",
+  "resolvedLegBuySimulation": "rejected",
+  "signed": 0,
+  "broadcast": 0
+}

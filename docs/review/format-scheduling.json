@@ -1,0 +1,44 @@
+{
+  "checkedAt": "2026-12-07T16:55:36.087Z",
+  "controlledRecovery": {
+    "separateProcesses": true,
+    "overlappingTicks": true,
+    "completedReports": 2,
+    "roomsAfterCooldown": 4,
+    "formats": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "fundedJobs": 0
+  },
+  "persistedExhibitions": 82,
+  "realIntervalsWithin70Seconds": 77,
+  "examples": [
+    {
+      "previous": "98df4577-b33f-4d1e-b8e5-56315f9807fa",
+      "next": "dac04cb8-4680-4b96-984e-0c6cd18187d2",
+      "gapMs": 61380,
+      "seats": 3
+    },
+    {
+      "previous": "dac04cb8-4680-4b96-984e-0c6cd18187d2",
+      "next": "56e9fe4d-6302-47ba-aaf8-83b5b6fde2f5",
+      "gapMs": 61497,
+      "seats": 5
+    },
+    {
+      "previous": "56e9fe4d-6302-47ba-aaf8-83b5b6fde2f5",
+      "next": "f83f701a-e482-44b0-a87a-917d09acb975",
+      "gapMs": 61935,
+      "seats": 4
+    },
+    {
+      "previous": "f83f701a-e482-44b0-a87a-917d09acb975",
+      "next": "4c9ef3a6-ebcd-49eb-b6ca-e098b7f51008",
+      "gapMs": 61549,
+      "seats": 4
+    }
+  ]
+}

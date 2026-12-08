@@ -1,0 +1,20 @@
+{
+  "checkedAt": "2026-12-07T13:30:04.402Z",
+  "slot": 530477689,
+  "commitment": "finalized",
+  "cluster": "devnet",
+  "wallets": [
+    {
+      "role": "engineering builder",
+      "address": "Hk9Q71GVHUkcXiPMGbBueGxUF8ycfcfFYwecbpRH8kAx",
+      "lamports": 983951675,
+      "mockUsdcRaw": "818007235"
+    },
+    {
+      "role": "engineering trader",
+      "address": "4YWqm74QAAxLhe1QHyJGv4PSQJmAhhsg8NLH99sVXB9e",
+      "lamports": 7950000,
+      "mockUsdcRaw": "1783557"
+    }
+  ]
+}

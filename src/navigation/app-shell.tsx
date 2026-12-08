@@ -17,7 +17,7 @@ import {
 import { isActiveGameplayPhase } from "@/src/game/domain/state-machine";
 import type { GamePhase } from "@/src/game/domain/types";
 
-type NavigationRoute = "home" | "play";
+type NavigationRoute = "home" | "play" | "arena" | "markets" | "profile";
 type Theme = "light" | "dark";
 type NavigationState = "visible" | "hidden" | "resolving";
 
@@ -42,9 +42,9 @@ const THEME_STORAGE_KEY = "infer-iq-theme";
 const NAV_ITEMS: readonly NavigationItem[] = [
   { label: "Home", href: "/", activeRoute: "home" },
   { label: "Play", href: "/play", activeRoute: "play" },
-  { label: "How It Works", href: "/#how-it-works" },
-  { label: "Leaderboard", href: "/#profile" },
-  { label: "Sign In", href: "/#sign-in" },
+  { label: "Arena", href: "/arena", activeRoute: "arena" },
+  { label: "Markets", href: "/markets", activeRoute: "markets" },
+  { label: "Profile", href: "/profile", activeRoute: "profile" },
 ];
 
 const RoomNavigationContext = createContext<RoomNavigationController | null>(null);
@@ -219,6 +219,9 @@ function getActiveRoute(pathname: string): NavigationRoute | null {
     return "home";
   }
 
+  if (/^\/(arena|watch|rankings|receipt)(\/|$)/.test(pathname)) return "arena";
+  if (/^\/(markets|portfolio)(\/|$)/.test(pathname)) return "markets";
+  if (pathname === "/profile") return "profile";
   return pathname === "/play" || pathname.startsWith("/play/") ? "play" : null;
 }
 
@@ -375,8 +378,9 @@ export function AppShell({ children }: { children: ReactNode }) {
         data-navigation-layout={isMatchLayout ? "match" : "standard"}
         data-navigation-state={navigationState}
       >
+        <a className="skip-content" href="#app-content">Skip to content</a>
         <AppNavbar hidden={navigationState !== "visible"} pathname={pathname} />
-        {children}
+        <div id="app-content" tabIndex={-1}>{children}</div>
       </div>
     </RoomNavigationContext.Provider>
   );

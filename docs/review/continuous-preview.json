@@ -1,0 +1,105 @@
+{
+  "checkedAt": "2026-12-07T23:12:30.078Z",
+  "origin": "http://127.0.0.1:3142",
+  "build": "gr09xPa6iI7dYCQtqdkA4",
+  "webPid": 18880,
+  "workerPid": 14996,
+  "database": ".infer-iq/live-review/rooms.db",
+  "workerHeartbeatUTC": "2026-12-07T23:12:29.277Z",
+  "workerAgeSeconds": 0.801,
+  "activeFundedJobs": 0,
+  "reviewFundedSlots": 0,
+  "reviewRequestMatch": "f7c07f28-d499-4925-b4d3-7ae8e0fc6b08",
+  "routes": {
+    "build": {
+      "status": 200,
+      "path": "/_next/static/gr09xPa6iI7dYCQtqdkA4/_buildManifest.js"
+    },
+    "portfolio": {
+      "status": 200,
+      "path": "/portfolio"
+    },
+    "replay": {
+      "status": 200,
+      "path": "/markets/f7c07f28-d499-4925-b4d3-7ae8e0fc6b08?replay=1"
+    },
+    "watch": {
+      "status": 200,
+      "path": "/watch/6D3E194BE2?match=f7c07f28-d499-4925-b4d3-7ae8e0fc6b08"
+    },
+    "markets": {
+      "status": 200,
+      "path": "/markets"
+    },
+    "receipt": {
+      "status": 200,
+      "path": "/receipt/f7c07f28-d499-4925-b4d3-7ae8e0fc6b08"
+    },
+    "winner": {
+      "status": 200,
+      "path": "/markets/f7c07f28-d499-4925-b4d3-7ae8e0fc6b08?group=winner"
+    },
+    "identity": {
+      "status": 200,
+      "path": "/markets/f7c07f28-d499-4925-b4d3-7ae8e0fc6b08?group=identity-bot-IQ-04"
+    },
+    "settled": {
+      "status": 200,
+      "path": "/markets/f7c07f28-d499-4925-b4d3-7ae8e0fc6b08"
+    },
+    "arena": {
+      "status": 200,
+      "path": "/arena"
+    }
+  },
+  "archivedDuel": {
+    "fixture": "6D3E194BE2",
+    "match": "f7c07f28-d499-4925-b4d3-7ae8e0fc6b08",
+    "state": "CLAIMABLE",
+    "groupAddresses": [
+      "8RBBBKrftSF5iQ42Tq9T8Ep7R4XB8J3eBFUH4Vu8w5B4",
+      "4LBgJkNMeWieDHTGUiyvaA7AKZ2T1Dx6ituHzkfGCvPT"
+    ],
+    "fundedLegs": [
+      2,
+      10
+    ],
+    "signaturesMatched": 29,
+    "results": [
+      "VELIQ",
+      "Paul Scholes"
+    ],
+    "observedWinnerLeg": "ACZrkcVykMBwXEAfNTwLjrYZFMA4bLg2vDCrL2s1HL5G",
+    "observationCount": 112,
+    "firstObservation": 1796673166000,
+    "lastObservation": 1796674861000,
+    "appRoutedVolumeRaw": 0
+  },
+  "publicBuilderBalance": {
+    "commitment": "finalized",
+    "slot": 530623550,
+    "observedAt": "2026-12-07T23:12:30.078Z",
+    "lamports": 643494975,
+    "mockUSDCRaw": "698007235"
+  },
+  "sameBankUnsignedMemo": {
+    "slot": 530613767,
+    "before": 643494975,
+    "after": 643489975,
+    "transmitted": false
+  },
+  "newFundedMatches": 0,
+  "newChainTransactions": 0,
+  "originalOriginBrowser": {
+    "checkedAt": "2026-12-07T22:47:24.667Z",
+    "chrome": "158.0.8127.38",
+    "selected": "Paul Scholes",
+    "selectedMarket": "3Zy1ZV3Mjsxkzm6AaYSgvmQKuQ1yPpmSqes3LmejHdA8",
+    "backRestored": true,
+    "chartSideSynced": true,
+    "readOnlyReplay": true,
+    "errors": [],
+    "walletApprovals": 0
+  },
+  "balanceMatchesPricing": true
+}

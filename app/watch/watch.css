@@ -1,0 +1,72 @@
+.watch-trade-bar {
+  position: sticky;
+  top: var(--app-navigation-page-offset, 76px);
+  z-index: 4;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 10px clamp(12px, 3vw, 24px);
+  margin: 0 0 12px;
+  background: var(--sheet);
+  border: 1px solid var(--rim);
+  border-radius: 14px;
+  box-shadow: 0 4px 14px #0001;
+}
+.watch-trade-bar time,
+.watch-trade-bar strong {
+  display: block;
+  font-variant-numeric: tabular-nums;
+}
+.watch-trade-bar time {
+  font-size: 0.8rem;
+  color: var(--muted);
+}
+.watch-trade-bar[data-closed="true"] strong {
+  color: #a12e3c;
+}
+[data-theme="dark"] .watch-trade-bar[data-closed="true"] strong {
+  color: #ff9ba5;
+}
+.watch-trade-bar :is(button, a) {
+  flex: none;
+}
+.watch-markets .event-row {
+  gap: 10px;
+}
+.watch-markets details {
+  margin: 12px 0;
+}
+.watch-markets details summary {
+  cursor: pointer;
+}
+.watch-table :is(.clues li, button, a, summary) {
+  scroll-margin-top: calc(var(--app-navigation-page-offset, 76px) + 84px);
+}
+@media (prefers-reduced-motion: no-preference) {
+  .watch-table .clues li {
+    animation: watch-reveal 0.23s ease-out;
+  }
+  @keyframes watch-reveal {
+    from {
+      opacity: 0.2;
+      transform: translateY(3px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+}
+@media (max-width: 430px) {
+  .watch-trade-bar {
+    gap: 6px;
+  }
+  .watch-trade-bar .primary,
+  .watch-trade-bar .linebtn {
+    padding-inline: 10px;
+  }
+  .watch-trade-bar strong {
+    font-size: 0.85rem;
+  }
+}

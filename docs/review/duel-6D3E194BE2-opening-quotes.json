@@ -1,0 +1,46 @@
+{
+  "fixture": "6D3E194BE2",
+  "match": "f7c07f28-d499-4925-b4d3-7ae8e0fc6b08",
+  "cluster": "devnet",
+  "source": "Executable unsigned tickets returned by the local application and verified against the trader and order intent",
+  "observedUTC": "2026-12-07T19:55:59.426Z",
+  "chainClockUTC": "2026-12-07T19:55:58.000Z",
+  "openedUTC": "2026-12-07T19:52:44.000Z",
+  "deadlineUTC": "2026-12-07T20:21:08.000Z",
+  "requiredWindowSeconds": 1200,
+  "openingWindowSeconds": 1704,
+  "remainingSecondsAtRead": 1510,
+  "trader": "7wsHjN7LQ2GMjDwHp6hZfJZRrPuAPAJAS22kWBxCnmHZ",
+  "groups": [
+    {
+      "group": "winner",
+      "address": "8RBBBKrftSF5iQ42Tq9T8Ep7R4XB8J3eBFUH4Vu8w5B4",
+      "outcomes": 2,
+      "leg": "ACZrkcVykMBwXEAfNTwLjrYZFMA4bLg2vDCrL2s1HL5G",
+      "outcome": "VELIQ",
+      "direction": "usdcToYes",
+      "inputMockUSDC": "1",
+      "expectedRaw": 1897763,
+      "minimumRaw": 1878785,
+      "simulatedAtSlot": 530574368,
+      "quoteExpiresUTC": "2026-12-07T19:56:44.000Z",
+      "deadlineUTC": "2026-12-07T20:21:08.000Z"
+    },
+    {
+      "group": "identity-bot-IQ-04",
+      "address": "4LBgJkNMeWieDHTGUiyvaA7AKZ2T1Dx6ituHzkfGCvPT",
+      "outcomes": 10,
+      "leg": "2W86D46TKSXDk8eS6Ac3UMMbKTovttaeJmYvnbNuVun1",
+      "outcome": "Cristiano Ronaldo",
+      "direction": "usdcToYes",
+      "inputMockUSDC": "1",
+      "expectedRaw": 5217914,
+      "minimumRaw": 5165734,
+      "simulatedAtSlot": 530574368,
+      "quoteExpiresUTC": "2026-12-07T19:56:44.000Z",
+      "deadlineUTC": "2026-12-07T20:21:08.000Z"
+    }
+  ],
+  "signedByThisCheck": 0,
+  "broadcastByThisCheck": 0
+}

@@ -1,0 +1,13 @@
+{
+  "at": "2026-12-07T13:45:47.213Z",
+  "imports": 2,
+  "target": "new local file database",
+  "counts": {
+    "markets": 2,
+    "reports": 2,
+    "observations": 558,
+    "trade_receipts": 10,
+    "rooms": 0,
+    "sessions": 0
+  }
+}

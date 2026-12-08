@@ -1,0 +1,65 @@
+{
+  "cluster": "devnet",
+  "engineering": true,
+  "code": "CC3AF6AC4C",
+  "match": "e709b477-dd5d-415f-83df-078ddd680f90",
+  "builder": "Hk9Q71GVHUkcXiPMGbBueGxUF8ycfcfFYwecbpRH8kAx",
+  "trader": "4YWqm74QAAxLhe1QHyJGv4PSQJmAhhsg8NLH99sVXB9e",
+  "end": 1796517776,
+  "groups": [
+    {
+      "id": "winner",
+      "target": null,
+      "outcomes": [
+        "bot-IQ-01",
+        "bot-IQ-03",
+        "bot-IQ-05"
+      ],
+      "numericId": 104736536192830,
+      "address": "C67LdsaAZTC9neVMibESvRfzcLCvPXV9wvHyVPfhgax5",
+      "legs": [
+        {
+          "key": "bot-IQ-01",
+          "numericId": 98562169695765,
+          "address": "7HBC4Aa5KGaownfsRFHkiXKrrtvYXXUCLxrxUAsqkM5a",
+          "label": "VANTIQ"
+        },
+        {
+          "key": "bot-IQ-03",
+          "numericId": 27399489415367,
+          "address": "2bL7EGG6G1P6L2LuyVdpiUwktRJHpA3QtXV685kh6RJ8",
+          "label": "NEXARI"
+        },
+        {
+          "key": "bot-IQ-05",
+          "numericId": 90173677789813,
+          "address": "GJizau4WaGRRkC6HzTx9d74xoHQos5iDxNQVejmbwscn",
+          "label": "QUANTIQ"
+        }
+      ]
+    }
+  ],
+  "commitment": "64c00288d38f02670e158d410c982e253e5f2a0499feea318c7e68e5daa1b146",
+  "protocolTransactions": {
+    "commitment": "22AMgQJfzS93uEo2pt1oX7wqxRmXtZNbv4bPMfLrpNMm42hFyb6ofjm3SrMb51cFXjR1vwupfZg4QKDcowknwF7E",
+    "winner": "5HbPTQkYvA4zQUyWgbFs2Ff7u7ukoTkyXAdEZbKeFwLkRnq8vMbcDcuJPyJDX6tx1z92UVMEGoj52oM5Chvnyuef",
+    "7HBC4Aa5KGaownfsRFHkiXKrrtvYXXUCLxrxUAsqkM5a": "4DDCRUo25zxxgxgcaRiEsZ5jVbV9pNRX4inPfHVnLJ4zHdmUtBC4KZNHk1ZbPqb13rz1rbiH1nRymPQEVySGS743",
+    "2bL7EGG6G1P6L2LuyVdpiUwktRJHpA3QtXV685kh6RJ8": "4SA3os4bsUq5hK2QL2xfsBLFnnF3C6XUTSoBzNynB3ezr4CbekYyKYkPZYgBgYruaAdHwNiHaqs3toFYEDFHLLvW",
+    "GJizau4WaGRRkC6HzTx9d74xoHQos5iDxNQVejmbwscn": "j2aXzBDrxwicK68biM2qWc98K8cGVjPnuLwqZFjHXXhDCBNPLVbrvurZWmSpW4LjF6bHgBbRHWUcKegt1RaYrb2",
+    "settle/winner": "AvQHtvD3kU4BDCVKKQUMK2rkybHVsgNym1pP5x1LbbdEa1mynNxAZnUY8wffn2DdProb8VUUFuXfj7nVpKDzD47",
+    "settle/7HBC4Aa5KGaownfsRFHkiXKrrtvYXXUCLxrxUAsqkM5a": "2iMCotjW6umsCQURRy6XzfmCdFQZtYfxSd6wUv7wG3xNeWyYuQZWXdYCs8ccsrEw291DWZ4Z7D2hvc2qyY8sDZZh",
+    "settle/2bL7EGG6G1P6L2LuyVdpiUwktRJHpA3QtXV685kh6RJ8": "5iRucH9EkckpJgj47ULMDsgTdgsi8FYPaPSypJzjtQ3hEb1GHFJVMnTTKAPcLxRGMUg5zVgG8dL3VWrZw25jn6TF",
+    "settle/GJizau4WaGRRkC6HzTx9d74xoHQos5iDxNQVejmbwscn": "3V8Wmg7xJitZXMX7UmVzPgoAkjkYGRQLZFw6pWzM2sZqqw6rU4BHSUcJBfQMaJDi99Vzt4A3KSgouAt6z2ssCiG5"
+  },
+  "testTransactions": {
+    "fund": "32yu2KYr63tiBEVDqGDvunLXXsxdpmE4jHe5tcypLbeyWzHBwjPGGNFk1HoH84S4eFMtvznE6fnohMybG9b8BiCA",
+    "usdcToYes": "3rvUv6m7MBg5dq2LwHbirBbkTFT1hxz8HX6e8m5TjDsknuXXSN7BvH2m2CAzPCNhJfwPqTSQNZzc7Xf65ZrJBxmU",
+    "usdcToNo": "iou7mjLLttZY599PjSmuVwaobY62gJe3Z2n6K6YYaBEu7nMBeZ8JAV6ATRU1s3gNGvMG37f7uf9AazAAVCzMoxB",
+    "yesToUsdc": "sKPLRZqtZ8rSkwwX2jLEfkmonHQ893EjZB9gpEC5UcJBby5xJLGVMPtQz9yaKrqXNayim96b9FS4TPgcS3jvVAd",
+    "noToUsdc": "3hYKPknHZoutP4UgEGzutnrdQjmqUZJYnEoRdQJNSyFYYYEQNhip98XbCHPAmrKaqUVNz9kXTar8wPfsxW4Mk64B",
+    "yesToNo": "3cA2zoSTGVh1Ha5W4AM1ufsCsGwCywjH1tYJKd5QhymHQDuptX7Zay3oe3ARDvBH1MjnEkYUJxDVcQadQHngiTNh",
+    "noToYes": "4dFqXZHshLCmPgJvGuXH2XxfJQ3xCSKHYWhky7tbyw1yxVzRsKQjXjTxYo2XX6i8TzPL6BuuHZoiFPfraQAvzkNU",
+    "claim": "564iypjvFwWMVmrcXSKckR6jqSnMwJqMCAYhshRrTuVJyNScPzMb57HhLxq2w38Mdum9AGtTiCxfe3RE4gK7L6eU"
+  },
+  "positionsAfterClaim": []
+}

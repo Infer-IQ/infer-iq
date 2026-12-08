@@ -1,0 +1,15 @@
+{
+  "checkedAt": "2026-12-07T15:46:26.079Z",
+  "browser": "158.0.8127.38",
+  "workerHeartbeatAgeMs": 1872,
+  "marketFundingEnabled": false,
+  "settledMarkets": 2,
+  "identityLegs": 15,
+  "confirmedPortfolioReceipts": 10,
+  "closedPositionPnlMockUsdc": [
+    "-0.090256",
+    "-0.126187"
+  ],
+  "signedTransactions": 0,
+  "pageErrors": []
+}

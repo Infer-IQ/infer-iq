@@ -1,0 +1,179 @@
+{
+  "fixture": "6D3E194BE2",
+  "match": "f7c07f28-d499-4925-b4d3-7ae8e0fc6b08",
+  "cluster": "devnet",
+  "observedAt": "2026-12-07T20:36:51.729Z",
+  "chainUTC": "2026-12-07T20:36:52.000Z",
+  "deadlineUTC": "2026-12-07T20:21:08.000Z",
+  "settlementBlockTimes": {
+    "source": "Solana Devnet getBlockTime for the first and last finalized settlement receipt slots",
+    "firstSlot": 530580676,
+    "firstUTC": "2026-12-07T20:21:13.000Z",
+    "lastSlot": 530581008,
+    "lastUTC": "2026-12-07T20:22:33.000Z",
+    "firstSecondsAfterDeadline": 5,
+    "lastSecondsAfterDeadline": 85
+  },
+  "state": "CLAIMABLE",
+  "groups": [
+    {
+      "id": "winner",
+      "address": "8RBBBKrftSF5iQ42Tq9T8Ep7R4XB8J3eBFUH4Vu8w5B4",
+      "winningOutcome": "VELIQ",
+      "settledLegs": 2
+    },
+    {
+      "id": "identity-bot-IQ-04",
+      "address": "4LBgJkNMeWieDHTGUiyvaA7AKZ2T1Dx6ituHzkfGCvPT",
+      "winningOutcome": "Paul Scholes",
+      "settledLegs": 10
+    }
+  ],
+  "receipts": [
+    {
+      "operation": "commitment",
+      "signature": "46SND4qjcNoDbJF52VbMGWPSLVdkGEkskWgh3NXd4WzpGc2FskHbjRoZVTkgPmxygB8BYaqgtNPdSiVWUBiLcruE",
+      "slot": 530573177
+    },
+    {
+      "operation": "winner",
+      "signature": "57sVDMXoNHN5zkpNfD5Nm1vefYnXj9CPQq1XUPjPP5xR7vZvdPhESJLW5XB58ctXesnBKQ41kQpeF3hvmj4Gvpbf",
+      "slot": 530573200
+    },
+    {
+      "operation": "ACZrkcVykMBwXEAfNTwLjrYZFMA4bLg2vDCrL2s1HL5G",
+      "signature": "2q81oRSDuAvHgcEj7a1pecrSkB1Z69Rj2scXWP6povjoXcGTkZnM313eLt7u3hV9eAUwhMpeUeRV5R4sJSEVR1as",
+      "slot": 530573233
+    },
+    {
+      "operation": "Dpqb9cYa2YQHZmkweLsrnEH4g6yMNj5GVjdEoxADuPrx",
+      "signature": "5Z6VvtkXdbLZhc8VDcNE2h3Cr78ytNwwQLG4fsDpKfGTcQ9dZ3pfQUqd6wgyrLjNUmTm5xJVFzPbYFvZFkwnu7jz",
+      "slot": 530573256
+    },
+    {
+      "operation": "identity-bot-IQ-04",
+      "signature": "433cZfoRtmmQZ7Zz32zBpWD34qs6pJANoGVorFudjWbev8GLe5RiyeGWkMoLGToF8FPdQyh5c6supEFJcJ7ZHso",
+      "slot": 530573278
+    },
+    {
+      "operation": "2W86D46TKSXDk8eS6Ac3UMMbKTovttaeJmYvnbNuVun1",
+      "signature": "8pXbLGzfXFo1Rr6kg3y9ZgN2WBzX5s9UHD6cZahNk5YA5YZB5zhU6UBDuKzZovM3CXHBqzt3c2NCUcoQWzQJ2G2",
+      "slot": 530573303
+    },
+    {
+      "operation": "3Zy1ZV3Mjsxkzm6AaYSgvmQKuQ1yPpmSqes3LmejHdA8",
+      "signature": "4ov4SojZcZVfoX4JE4Fsp71oTynwaWG5FWB9w5feKfQweqMDnHhvZRWwJtnNr6ELvhH1v4KAmHTx1P9eK9yjtPZJ",
+      "slot": 530573332
+    },
+    {
+      "operation": "wPgjqURG4Zbc1R7CdhcNn3bZKxW4tDweALnWVafeDfB",
+      "signature": "2uJMuQMmJcf7Mv6fCKz85oS6daaDiqRfpgcFRmvbTq6pUDz6sCRx21htytCFJFreauzXqSwbZjnZbSXArDnFtxkJ",
+      "slot": 530573360
+    },
+    {
+      "operation": "6L432wMEtg8dhdLwk4hMx5hDU9hasja4ZXW7DB9YGuE4",
+      "signature": "3MqJH3ndatY7aiTPJu5gbsx3jvdDigk2s4wJ69CHSqkwE4DxAKVx8GfFEp45da3K5yWhzpoAUTEZMtARXcSW7R3K",
+      "slot": 530573384
+    },
+    {
+      "operation": "GkpN5A7yFdZ7rcX5BJBW2u1kqz279sDfABBwXHPEDHCT",
+      "signature": "4EcL8XsydfFeHnSMGMhnbZGvRzqW8DjfVm2MGqTB73FVspwre6MoZLeC9HAPDHMUK8Hf3EBHvrSfGrmK9pm2HHTR",
+      "slot": 530573406
+    },
+    {
+      "operation": "8Ks8oNyA7HM1ojUpbJ7vDrs45ek1fod7qgFf6A3dMdkq",
+      "signature": "s4qohRm2X8jdW9EsLusfKnGB9k6x7nytzbSxuuANZR5WtSjci3Xm1NH8k9Uye73ePaXv8E3EfgjHbq5BZDnwpHF",
+      "slot": 530573432
+    },
+    {
+      "operation": "F5aAirx3wHUUR2bnwaNcjtbV1oHLej4mMskAcqHKFEVb",
+      "signature": "STsTgkLNf9keew7DqK3wQx7ywGzmgrKy2x7vsc3aZLhXfRD9dbqFNUn4aKrvbQfmGmd5C5f1UbxhKki2dogZrBo",
+      "slot": 530573457
+    },
+    {
+      "operation": "DQRwsG8ge1gEfNEhuzHXnDpTmXuWGonEg6hXAC32VD6o",
+      "signature": "4WyaCpsM8Wbi2EmsyerQxLU2ubyLNm2Xukp9kSSLAxr63fQSFML6t7sA2yVEcjz1qpS3MKirxghQfK5SBtp7VBL",
+      "slot": 530573481
+    },
+    {
+      "operation": "AwWBZkuusrFTYavdQobxqMyQ5wsJqB19NgKTB6ibJw1c",
+      "signature": "4sm8eQ7CiE4dH7q72f7dhfTwnN2oyiYY4AfHBWCSHEPvcQhzAaJtnDr1ZJRktkPyPicvuFnX4xAXAZYXBEexgRkA",
+      "slot": 530573505
+    },
+    {
+      "operation": "6Yw3JGgTXdR9ELzVDPyPL3u67J5SALpPcjtqiGroLktj",
+      "signature": "ZtRtQv2BjyttV15oe3uvbyCUBEygVpYvV2FWHB8y7x2T9cLNjchFYJdwuy2XkWbhDbiaCkCNeTyDKbqo2vERSGj",
+      "slot": 530573531
+    },
+    {
+      "operation": "settle/winner",
+      "signature": "5JuVVx5gaJqaqRp4tLczfhBStuqgrMpvcEQFWG2TjQFxWYbgaBFLjMLi7ZQzMMGdw6zHbNbs6G8L25qTPyG8Y8BW",
+      "slot": 530580676
+    },
+    {
+      "operation": "settle/ACZrkcVykMBwXEAfNTwLjrYZFMA4bLg2vDCrL2s1HL5G",
+      "signature": "67Jb4KWwv44dwQBkrEb9bdCZ76pp5zdRoYka2EQKRc4QEYMNJZWQtZsnztf524eAb55KHofuuBtwfaVC8eqQL665",
+      "slot": 530580698
+    },
+    {
+      "operation": "settle/Dpqb9cYa2YQHZmkweLsrnEH4g6yMNj5GVjdEoxADuPrx",
+      "signature": "55zhYCTveWnzawripEHi8wcvR9VxiQcZro7EY82hpP1qyU5Ue5D9JGL45gGEVs3JMDrRuP6TsQYQRy4qowCz8ccj",
+      "slot": 530580724
+    },
+    {
+      "operation": "settle/identity-bot-IQ-04",
+      "signature": "3n1zfLQFb3CVfpmb7S9j4nHifjKbqTj5meyLGvfUo4WLFTqEk9DQEWBfY5w2qsh7Vm99p6agzuSLaY9seRwiFA8q",
+      "slot": 530580748
+    },
+    {
+      "operation": "settle/2W86D46TKSXDk8eS6Ac3UMMbKTovttaeJmYvnbNuVun1",
+      "signature": "365YanLKBFoiN1sRyA9N3FDM5GjvEWeX2Eu5d1KSvVa6JuzspKGPhfFJMR4GmYBLp7DxQCmrmECU6jpEMKJT5dew",
+      "slot": 530580775
+    },
+    {
+      "operation": "settle/3Zy1ZV3Mjsxkzm6AaYSgvmQKuQ1yPpmSqes3LmejHdA8",
+      "signature": "41Fa721A9Dg3aCMkfSnGBT9tw8WFjugEQmMgLkbXTHeGW4C9oiLfCJN4xGLW36YciZuP5A44Rt9F6EpEWXNMiC8P",
+      "slot": 530580800
+    },
+    {
+      "operation": "settle/wPgjqURG4Zbc1R7CdhcNn3bZKxW4tDweALnWVafeDfB",
+      "signature": "yuiRwdePR3UP2bCBoV9nKusncv4zPdDkz27rgyFMwG5c68FKvHzkti4gfagbuQE2aSenava9KhWt3ofNvTv1sp9",
+      "slot": 530580826
+    },
+    {
+      "operation": "settle/6L432wMEtg8dhdLwk4hMx5hDU9hasja4ZXW7DB9YGuE4",
+      "signature": "3yEGZt294UecmYWJv8ngVxFpeDjH5XSdKxu7vMVmsEyuPFs3Re6WD5ycqSG4RAeUW5MPQ8k3531PSzcvi66DzjGt",
+      "slot": 530580856
+    },
+    {
+      "operation": "settle/GkpN5A7yFdZ7rcX5BJBW2u1kqz279sDfABBwXHPEDHCT",
+      "signature": "DJJmqy6ZbYtZMtbi2ojQdRjXF8U4QsEm8zUBZR1ZF8N84e3FVsbKiQZCynNajjbrFXM7tZhVncd7heQAfYCSqZG",
+      "slot": 530580880
+    },
+    {
+      "operation": "settle/8Ks8oNyA7HM1ojUpbJ7vDrs45ek1fod7qgFf6A3dMdkq",
+      "signature": "5f8osUpG544gZDLBbes3QaivqSezX4QsRZSD6aiKSvUp3r1ddZUiAKLLWZxJTHBCh1Tyh3HyErNszi8XjePN1Mq1",
+      "slot": 530580906
+    },
+    {
+      "operation": "settle/F5aAirx3wHUUR2bnwaNcjtbV1oHLej4mMskAcqHKFEVb",
+      "signature": "p2YmGRLkGqG7riWk8vqUj1QzNVnJ9A7b9cwEHD2ofUBdPb6CWDC1WRQXccu1nwwyi71Hc4f1N6qsz6mUar9jh9j",
+      "slot": 530580932
+    },
+    {
+      "operation": "settle/DQRwsG8ge1gEfNEhuzHXnDpTmXuWGonEg6hXAC32VD6o",
+      "signature": "4fGNa5depeomvmi1P4c1J498Q6v41hoAQ3SkbGQDh39UAvjJShFNbVYKwa3wWwMcjtn1EC1vWDjbbFhHCDw7Rvhk",
+      "slot": 530580959
+    },
+    {
+      "operation": "settle/AwWBZkuusrFTYavdQobxqMyQ5wsJqB19NgKTB6ibJw1c",
+      "signature": "3W7UPxA2MRGQkHjaK57r7XdsZetdHVSYYHu7fpyZA8LRPFLb6JvR2pVY32z2YvxKdSv31BHPyShW3D9KMbxMqhk3",
+      "slot": 530580983
+    },
+    {
+      "operation": "settle/6Yw3JGgTXdR9ELzVDPyPL3u67J5SALpPcjtqiGroLktj",
+      "signature": "29KcDXapvQQ7RYBdeeqLq4gdfJWBcDqvVAxnCuBq1fXWK4HNTTU5uG7RZVSEpNGUkDdY9Yyq2JZqEzsnct2B4qKz",
+      "slot": 530581008
+    }
+  ]
+}

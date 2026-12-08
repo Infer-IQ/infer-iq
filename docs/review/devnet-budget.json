@@ -1,0 +1,49 @@
+{
+  "at": "2026-12-06T00:32:27.696Z",
+  "cost": {
+    "group": 3393700,
+    "leg": 27799525,
+    "fee": 5000,
+    "seed": 10,
+    "balance": 500000000,
+    "slot": 529924304
+  },
+  "configurations": [
+    {
+      "groups": 1,
+      "legs": 3,
+      "creation": 86797275,
+      "resolution": 20000,
+      "total": 86817275,
+      "mockUSDC": 30,
+      "shortfall": 0
+    },
+    {
+      "groups": 2,
+      "legs": 18,
+      "creation": 507183850,
+      "resolution": 100000,
+      "total": 507283850,
+      "mockUSDC": 180,
+      "shortfall": 7283850
+    },
+    {
+      "groups": 4,
+      "legs": 48,
+      "creation": 1347957000,
+      "resolution": 260000,
+      "total": 1348217000,
+      "mockUSDC": 480,
+      "shortfall": 848217000
+    },
+    {
+      "groups": 6,
+      "legs": 130,
+      "creation": 3634305450,
+      "resolution": 680000,
+      "total": 3634985450,
+      "mockUSDC": 1300,
+      "shortfall": 3134985450
+    }
+  ]
+}

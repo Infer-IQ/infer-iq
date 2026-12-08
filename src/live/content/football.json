@@ -1,0 +1,1726 @@
+[
+  {
+    "id": "Q45901",
+    "name": "Thierry Henry",
+    "pool": "players",
+    "source": "https://www.wikidata.org/wiki/Special:EntityData/Q45901.json?revision=2578294514",
+    "year": 1977,
+    "month": 8,
+    "facts": {
+      "citizenship": [
+        "France"
+      ],
+      "position": [
+        "forward"
+      ],
+      "team": [
+        "AS Monaco FC",
+        "Arsenal F.C.",
+        "FC Barcelona",
+        "France men's national association football team",
+        "France national under-16 association football team",
+        "France national under-17 association football team",
+        "France national under-18 association football team",
+        "France national under-19 association football team",
+        "France national under-20 association football team",
+        "France national under-21 association football team",
+        "Juventus FC",
+        "Red Bull New York"
+      ]
+    }
+  },
+  {
+    "id": "Q185389",
+    "name": "Dennis Bergkamp",
+    "pool": "players",
+    "source": "https://www.wikidata.org/wiki/Special:EntityData/Q185389.json?revision=2576156066",
+    "year": 1969,
+    "month": 5,
+    "facts": {
+      "citizenship": [
+        "Kingdom of the Netherlands"
+      ],
+      "position": [
+        "forward"
+      ],
+      "team": [
+        "AFC Ajax",
+        "Arsenal F.C.",
+        "Inter Milan",
+        "Netherlands national association football team",
+        "Netherlands national under-21 football team"
+      ]
+    }
+  },
+  {
+    "id": "Q46347",
+    "name": "Patrick Vieira",
+    "pool": "players",
+    "source": "https://www.wikidata.org/wiki/Special:EntityData/Q46347.json?revision=2575712812",
+    "year": 1976,
+    "month": 6,
+    "facts": {
+      "citizenship": [
+        "France"
+      ],
+      "position": [
+        "defensive midfielder"
+      ],
+      "team": [
+        "AC Milan",
+        "AS Cannes",
+        "Arsenal F.C.",
+        "France men's national association football team",
+        "France national under-21 association football team",
+        "Inter Milan",
+        "Juventus FC",
+        "Manchester City F.C."
+      ]
+    }
+  },
+  {
+    "id": "Q113156",
+    "name": "Robert Pires",
+    "pool": "players",
+    "source": "https://www.wikidata.org/wiki/Special:EntityData/Q113156.json?revision=2578099405",
+    "year": 1973,
+    "month": 10,
+    "facts": {
+      "citizenship": [
+        "France"
+      ],
+      "position": [
+        "midfielder",
+        "wing half"
+      ],
+      "team": [
+        "Arsenal F.C.",
+        "Aston Villa F.C.",
+        "FC Goa",
+        "FC Metz",
+        "France men's national association football team",
+        "France national under-20 association football team",
+        "France national under-21 association football team",
+        "Olympique de Marseille",
+        "Stade de Reims",
+        "Stade de Reims II",
+        "Villarreal CF"
+      ]
+    }
+  },
+  {
+    "id": "Q10560",
+    "name": "Freddie Ljungberg",
+    "pool": "players",
+    "source": "https://www.wikidata.org/wiki/Special:EntityData/Q10560.json?revision=2575710394",
+    "year": 1977,
+    "month": 4,
+    "facts": {
+      "citizenship": [
+        "Sweden"
+      ],
+      "position": [
+        "winger"
+      ],
+      "team": [
+        "Arsenal F.C.",
+        "Celtic F.C.",
+        "Chicago Fire FC",
+        "Halmstads BK",
+        "Mumbai City FC",
+        "Seattle Sounders FC",
+        "Shimizu S-Pulse",
+        "Sweden men's national football team",
+        "Sweden national under-17 football team",
+        "Sweden national under-18 football team",
+        "Sweden national under-19 football team",
+        "Sweden national under-21 football team",
+        "West Ham United F.C."
+      ]
+    }
+  },
+  {
+    "id": "Q2339",
+    "name": "Robin van Persie",
+    "pool": "players",
+    "source": "https://www.wikidata.org/wiki/Special:EntityData/Q2339.json?revision=2575710900",
+    "year": 1983,
+    "month": 8,
+    "facts": {
+      "citizenship": [
+        "Kingdom of the Netherlands"
+      ],
+      "position": [
+        "forward"
+      ],
+      "team": [
+        "Arsenal F.C.",
+        "Fenerbahçe Istanbul",
+        "Feyenoord Rotterdam",
+        "Manchester United F.C.",
+        "Netherlands national association football team",
+        "Netherlands national under-17 football team",
+        "Netherlands national under-19 football team",
+        "Netherlands national under-21 football team"
+      ]
+    }
+  },
+  {
+    "id": "Q48892",
+    "name": "Didier Drogba",
+    "pool": "players",
+    "source": "https://www.wikidata.org/wiki/Special:EntityData/Q48892.json?revision=2575711749",
+    "year": 1978,
+    "month": 3,
+    "facts": {
+      "citizenship": [
+        "France",
+        "Ivory Coast"
+      ],
+      "position": [
+        "forward"
+      ],
+      "team": [
+        "CF Montréal",
+        "Chelsea F.C.",
+        "En Avant de Guingamp",
+        "Galatasaray S.K.",
+        "Ivory Coast men's national football team",
+        "Le Mans F.C.",
+        "Levallois SC",
+        "Olympique de Marseille",
+        "Phoenix Rising FC",
+        "Shanghai Shenhua F.C."
+      ]
+    }
+  },
+  {
+    "id": "Q41533",
+    "name": "Frank Lampard",
+    "pool": "players",
+    "source": "https://www.wikidata.org/wiki/Special:EntityData/Q41533.json?revision=2575711450",
+    "year": 1978,
+    "month": 6,
+    "facts": {
+      "citizenship": [
+        "United Kingdom"
+      ],
+      "position": [
+        "midfielder"
+      ],
+      "team": [
+        "Chelsea F.C.",
+        "England men's national association football team",
+        "England national association football B team",
+        "England national under-21 association football team",
+        "Manchester City F.C.",
+        "New York City FC",
+        "Swansea City A.F.C.",
+        "West Ham United F.C."
+      ]
+    }
+  },
+  {
+    "id": "Q83456",
+    "name": "John Terry",
+    "pool": "players",
+    "source": "https://www.wikidata.org/wiki/Special:EntityData/Q83456.json?revision=2577987637",
+    "year": 1980,
+    "month": 12,
+    "facts": {
+      "citizenship": [
+        "United Kingdom"
+      ],
+      "position": [
+        "centre-back"
+      ],
+      "team": [
+        "Aston Villa F.C.",
+        "Chelsea F.C.",
+        "England men's national association football team",
+        "England national under-21 association football team",
+        "Nottingham Forest F.C."
+      ]
+    }
+  },
+  {
+    "id": "Q483137",
+    "name": "Petr Čech",
+    "pool": "players",
+    "source": "https://www.wikidata.org/wiki/Special:EntityData/Q483137.json?revision=2575711827",
+    "year": 1982,
+    "month": 5,
+    "facts": {
+      "citizenship": [
+        "Czech Republic"
+      ],
+      "position": [
+        "goalkeeper",
+        "goaltender"
+      ],
+      "team": [
+        "AC Sparta Prague",
+        "Arsenal F.C.",
+        "Chelsea F.C.",
+        "Czech Republic national under-17 football team",
+        "Czech Republic national under-18 football team",
+        "Czech Republic national under-19 football team",
+        "Czech Republic national under-20 football team",
+        "Czech Republic national under-21 football team",
+        "Czechia men's national football team",
+        "FK Chmel Blšany",
+        "Stade Rennais F.C."
+      ]
+    }
+  },
+  {
+    "id": "Q11948",
+    "name": "Michael Ballack",
+    "pool": "players",
+    "source": "https://www.wikidata.org/wiki/Special:EntityData/Q11948.json?revision=2574235836",
+    "year": 1976,
+    "month": 9,
+    "facts": {
+      "citizenship": [
+        "Germany"
+      ],
+      "position": [
+        "midfielder"
+      ],
+      "team": [
+        "1. FC Kaiserslautern",
+        "1. FC Kaiserslautern II",
+        "Bayer 04 Leverkusen",
+        "Chelsea F.C.",
+        "Chemnitzer FC",
+        "FC Bayern Munich",
+        "Germany men's national association football team",
+        "Germany national under-21 football team"
+      ]
+    }
+  },
+  {
+    "id": "Q969520",
+    "name": "Michael Essien",
+    "pool": "players",
+    "source": "https://www.wikidata.org/wiki/Special:EntityData/Q969520.json?revision=2562384121",
+    "year": 1982,
+    "month": 12,
+    "facts": {
+      "citizenship": [
+        "Ghana"
+      ],
+      "position": [
+        "midfielder"
+      ],
+      "team": [
+        "AC Milan",
+        "Chelsea F.C.",
+        "Ghana men's national football team",
+        "Ghana national under-17 football team",
+        "Ghana national under-20 football team",
+        "Olympique Lyonnais",
+        "Panathinaikos F.C.",
+        "Persib Bandung",
+        "Real Madrid Club de Fútbol",
+        "SC Bastia",
+        "Səbail FK"
+      ]
+    }
+  },
+  {
+    "id": "Q459830",
+    "name": "Steven Gerrard",
+    "pool": "players",
+    "source": "https://www.wikidata.org/wiki/Special:EntityData/Q459830.json?revision=2575757482",
+    "year": 1980,
+    "month": 5,
+    "facts": {
+      "citizenship": [
+        "United Kingdom"
+      ],
+      "position": [
+        "midfielder"
+      ],
+      "team": [
+        "England men's national association football team",
+        "England national under-21 association football team",
+        "LA Galaxy",
+        "Liverpool F.C."
+      ]
+    }
+  },
+  {
+    "id": "Q208104",
+    "name": "Xabi Alonso",
+    "pool": "players",
+    "source": "https://www.wikidata.org/wiki/Special:EntityData/Q208104.json?revision=2575757925",
+    "year": 1981,
+    "month": 11,
+    "facts": {
+      "citizenship": [
+        "Spain"
+      ],
+      "position": [
+        "midfielder"
+      ],
+      "team": [
+        "Antiguoko",
+        "Basque Country regional football team",
+        "FC Bayern Munich",
+        "Liverpool F.C.",
+        "Real Madrid Club de Fútbol",
+        "Real Sociedad",
+        "Real Sociedad B",
+        "SD Eibar",
+        "Spain men's national football team",
+        "Spain national under-18 football team",
+        "Spain national under-21 association football team"
+      ]
+    }
+  },
+  {
+    "id": "Q42731",
+    "name": "Fernando Torres",
+    "pool": "players",
+    "source": "https://www.wikidata.org/wiki/Special:EntityData/Q42731.json?revision=2575262749",
+    "year": 1984,
+    "month": 3,
+    "facts": {
+      "citizenship": [
+        "Spain"
+      ],
+      "position": [
+        "forward"
+      ],
+      "team": [
+        "AC Milan",
+        "Atlético Madrid",
+        "Chelsea F.C.",
+        "Liverpool F.C.",
+        "Sagan Tosu",
+        "Spain men's national football team",
+        "Spain national under-15 association football team",
+        "Spain national under-16 association football team",
+        "Spain national under-17 association football team",
+        "Spain national under-18 football team",
+        "Spain national under-19 football team",
+        "Spain national under-21 association football team"
+      ]
+    }
+  },
+  {
+    "id": "Q161571",
+    "name": "Javier Mascherano",
+    "pool": "players",
+    "source": "https://www.wikidata.org/wiki/Special:EntityData/Q161571.json?revision=2575166691",
+    "year": 1984,
+    "month": 6,
+    "facts": {
+      "citizenship": [
+        "Argentina",
+        "Italy"
+      ],
+      "position": [
+        "centre-back",
+        "midfielder"
+      ],
+      "team": [
+        "Argentina national football team",
+        "Argentina national under-17 football team",
+        "Argentina national under-20 football team",
+        "Argentina national under-23 football team",
+        "Club Atlético River Plate",
+        "Estudiantes de La Plata",
+        "FC Barcelona",
+        "Hebei F.C.",
+        "Liverpool F.C.",
+        "S.C. Corinthians Paulista",
+        "West Ham United F.C."
+      ]
+    }
+  },
+  {
+    "id": "Q11571",
+    "name": "Cristiano Ronaldo",
+    "pool": "players",
+    "source": "https://www.wikidata.org/wiki/Special:EntityData/Q11571.json?revision=2578255102",
+    "year": 1985,
+    "month": 2,
+    "facts": {
+      "citizenship": [
+        "Portugal"
+      ],
+      "position": [
+        "forward",
+        "wing half"
+      ],
+      "team": [
+        "Al-Nassr",
+        "C.D. Nacional",
+        "CF Andorinha",
+        "Juventus FC",
+        "Manchester United F.C.",
+        "Portugal Olympic football team",
+        "Portugal men's national football team",
+        "Portugal national under-15 football team",
+        "Portugal national under-17 football team",
+        "Portugal national under-20 football team",
+        "Portugal national under-21 football team",
+        "Real Madrid Club de Fútbol",
+        "Sporting C.P. Youth and Academy",
+        "Sporting CP"
+      ]
+    }
+  },
+  {
+    "id": "Q266613",
+    "name": "Wayne Rooney",
+    "pool": "players",
+    "source": "https://www.wikidata.org/wiki/Special:EntityData/Q266613.json?revision=2575765179",
+    "year": 1985,
+    "month": 10,
+    "facts": {
+      "citizenship": [
+        "United Kingdom"
+      ],
+      "position": [
+        "central midfielder",
+        "forward"
+      ],
+      "team": [
+        "D.C. United",
+        "Derby County F.C.",
+        "England men's national association football team",
+        "England national under-15 association football team",
+        "England national under-17 association football team",
+        "England national under-19 association football team",
+        "Everton F.C.",
+        "Everton F.C. Reserves and Academy",
+        "Manchester United F.C."
+      ]
+    }
+  },
+  {
+    "id": "Q45613",
+    "name": "Paul Scholes",
+    "pool": "players",
+    "source": "https://www.wikidata.org/wiki/Special:EntityData/Q45613.json?revision=2575764783",
+    "year": 1974,
+    "month": 11,
+    "facts": {
+      "citizenship": [
+        "United Kingdom"
+      ],
+      "position": [
+        "midfielder"
+      ],
+      "team": [
+        "England men's national association football team",
+        "England national under-18 association football team",
+        "Manchester United F.C."
+      ]
+    }
+  },
+  {
+    "id": "Q483417",
+    "name": "Rio Ferdinand",
+    "pool": "players",
+    "source": "https://www.wikidata.org/wiki/Special:EntityData/Q483417.json?revision=2575765253",
+    "year": 1978,
+    "month": 11,
+    "facts": {
+      "citizenship": [
+        "United Kingdom"
+      ],
+      "position": [
+        "centre-back",
+        "full-back"
+      ],
+      "team": [
+        "AFC Bournemouth",
+        "England men's national association football team",
+        "England national under-18 association football team",
+        "England national under-21 association football team",
+        "Leeds United F.C.",
+        "Manchester United F.C.",
+        "Queens Park Rangers F.C.",
+        "West Ham United F.C."
+      ]
+    }
+  },
+  {
+    "id": "Q10520",
+    "name": "David Beckham",
+    "pool": "players",
+    "source": "https://www.wikidata.org/wiki/Special:EntityData/Q10520.json?revision=2576678972",
+    "year": 1975,
+    "month": 5,
+    "facts": {
+      "citizenship": [
+        "United Kingdom"
+      ],
+      "position": [
+        "midfielder"
+      ],
+      "team": [
+        "AC Milan",
+        "England men's national association football team",
+        "England national under-18 association football team",
+        "England national under-21 association football team",
+        "LA Galaxy",
+        "Manchester United F.C.",
+        "Paris Saint-Germain FC",
+        "Preston North End F.C.",
+        "Real Madrid Club de Fútbol"
+      ]
+    }
+  },
+  {
+    "id": "Q45626",
+    "name": "Ruud van Nistelrooy",
+    "pool": "players",
+    "source": "https://www.wikidata.org/wiki/Special:EntityData/Q45626.json?revision=2575764846",
+    "year": 1976,
+    "month": 7,
+    "facts": {
+      "citizenship": [
+        "Kingdom of the Netherlands"
+      ],
+      "position": [
+        "forward"
+      ],
+      "team": [
+        "FC Den Bosch",
+        "Hamburger SV",
+        "Manchester United F.C.",
+        "Málaga CF",
+        "Netherlands national association football team",
+        "PSV Eindhoven",
+        "Real Madrid Club de Fútbol",
+        "SC Heerenveen"
+      ]
+    }
+  },
+  {
+    "id": "Q615",
+    "name": "Lionel Messi",
+    "pool": "players",
+    "source": "https://www.wikidata.org/wiki/Special:EntityData/Q615.json?revision=2578255213",
+    "year": 1987,
+    "month": 6,
+    "facts": {
+      "citizenship": [
+        "Argentina",
+        "Italy",
+        "Spain"
+      ],
+      "position": [
+        "forward",
+        "midfielder"
+      ],
+      "team": [
+        "Argentina national football team",
+        "Argentina national under-20 football team",
+        "Argentina national under-23 football team",
+        "FC Barcelona",
+        "FC Barcelona Atlètic",
+        "FC Barcelona C",
+        "Inter Miami CF",
+        "Paris Saint-Germain FC"
+      ]
+    }
+  },
+  {
+    "id": "Q43729",
+    "name": "Andrés Iniesta",
+    "pool": "players",
+    "source": "https://www.wikidata.org/wiki/Special:EntityData/Q43729.json?revision=2574340062",
+    "year": 1984,
+    "month": 5,
+    "facts": {
+      "citizenship": [
+        "Spain"
+      ],
+      "position": [
+        "midfielder"
+      ],
+      "team": [
+        "Catalonia national football team",
+        "Emirates Club",
+        "FC Barcelona",
+        "FC Barcelona Atlètic",
+        "Spain men's national football team",
+        "Spain national under-15 association football team",
+        "Spain national under-16 association football team",
+        "Spain national under-17 association football team",
+        "Spain national under-19 football team",
+        "Spain national under-20 football team",
+        "Spain national under-21 association football team",
+        "Vissel Kobe"
+      ]
+    }
+  },
+  {
+    "id": "Q17158",
+    "name": "Carles Puyol",
+    "pool": "players",
+    "source": "https://www.wikidata.org/wiki/Special:EntityData/Q17158.json?revision=2576765881",
+    "year": 1978,
+    "month": 4,
+    "facts": {
+      "citizenship": [
+        "Spain"
+      ],
+      "position": [
+        "centre-back"
+      ],
+      "team": [
+        "Catalonia national football team",
+        "FC Barcelona",
+        "FC Barcelona Atlètic",
+        "FC Barcelona C",
+        "Spain men's national football team",
+        "Spain national under-18 football team",
+        "Spain national under-21 association football team",
+        "Spain national under-23 football team"
+      ]
+    }
+  },
+  {
+    "id": "Q49704",
+    "name": "Sergio Busquets",
+    "pool": "players",
+    "source": "https://www.wikidata.org/wiki/Special:EntityData/Q49704.json?revision=2575596185",
+    "year": 1988,
+    "month": 7,
+    "facts": {
+      "citizenship": [
+        "Spain"
+      ],
+      "position": [
+        "defensive midfielder"
+      ],
+      "team": [
+        "Catalonia national football team",
+        "FC Barcelona",
+        "FC Barcelona Atlètic",
+        "FC Barcelona C",
+        "Inter Miami CF",
+        "Spain men's national football team",
+        "Spain national under-21 association football team",
+        "UE Lleida",
+        "UFB Jàbac i Terrassa"
+      ]
+    }
+  },
+  {
+    "id": "Q17507",
+    "name": "Gerard Piqué",
+    "pool": "players",
+    "source": "https://www.wikidata.org/wiki/Special:EntityData/Q17507.json?revision=2575764981",
+    "year": 1987,
+    "month": 2,
+    "facts": {
+      "citizenship": [
+        "Spain"
+      ],
+      "position": [
+        "defender"
+      ],
+      "team": [
+        "Catalonia national football team",
+        "FC Barcelona",
+        "Manchester United F.C.",
+        "Real Zaragoza",
+        "Spain men's national football team",
+        "Spain national under-16 association football team",
+        "Spain national under-17 association football team",
+        "Spain national under-19 football team",
+        "Spain national under-20 football team",
+        "Spain national under-21 association football team"
+      ]
+    }
+  },
+  {
+    "id": "Q1835",
+    "name": "Zinedine Zidane",
+    "pool": "players",
+    "source": "https://www.wikidata.org/wiki/Special:EntityData/Q1835.json?revision=2577918377",
+    "year": 1972,
+    "month": 6,
+    "facts": {
+      "citizenship": [
+        "France"
+      ],
+      "position": [
+        "attacking midfielder",
+        "midfielder"
+      ],
+      "team": [
+        "AS Cannes",
+        "FC Girondins de Bordeaux",
+        "France B national football team",
+        "France men's national association football team",
+        "France national under-16 association football team",
+        "France national under-17 association football team",
+        "France national under-18 association football team",
+        "France national under-21 association football team",
+        "Juventus FC",
+        "Real Madrid Club de Fútbol"
+      ]
+    }
+  },
+  {
+    "id": "Q11584",
+    "name": "Iker Casillas",
+    "pool": "players",
+    "source": "https://www.wikidata.org/wiki/Special:EntityData/Q11584.json?revision=2577658861",
+    "year": 1981,
+    "month": 5,
+    "facts": {
+      "citizenship": [
+        "Spain"
+      ],
+      "position": [
+        "goalkeeper"
+      ],
+      "team": [
+        "FC Porto",
+        "Real Madrid C",
+        "Real Madrid Castilla",
+        "Real Madrid Club de Fútbol",
+        "Spain men's national football team",
+        "Spain national under-15 association football team",
+        "Spain national under-16 association football team",
+        "Spain national under-17 association football team",
+        "Spain national under-18 football team",
+        "Spain national under-20 football team",
+        "Spain national under-21 association football team"
+      ]
+    }
+  },
+  {
+    "id": "Q531814",
+    "name": "Kaká",
+    "pool": "players",
+    "source": "https://www.wikidata.org/wiki/Special:EntityData/Q531814.json?revision=2578274699",
+    "year": 1982,
+    "month": 4,
+    "facts": {
+      "citizenship": [
+        "Brazil",
+        "Italy"
+      ],
+      "position": [
+        "winger"
+      ],
+      "team": [
+        "AC Milan",
+        "Brazil men's national football team",
+        "Brazil national under-20 football team",
+        "Clube de Regatas do Flamengo",
+        "Inter Milan",
+        "Orlando City SC",
+        "Real Madrid Club de Fútbol",
+        "São Paulo FC"
+      ]
+    }
+  },
+  {
+    "id": "Q43926",
+    "name": "Andrea Pirlo",
+    "pool": "players",
+    "source": "https://www.wikidata.org/wiki/Special:EntityData/Q43926.json?revision=2575296949",
+    "year": 1979,
+    "month": 5,
+    "facts": {
+      "citizenship": [
+        "Italy"
+      ],
+      "position": [
+        "midfielder"
+      ],
+      "team": [
+        "AC Milan",
+        "AS Reggina 1914",
+        "Brescia Calcio",
+        "Inter Milan",
+        "Italy men's national association football team",
+        "Italy national under-15 football team",
+        "Italy national under-16 football team",
+        "Italy national under-17 football team",
+        "Italy national under-18 football team",
+        "Italy national under-21 football team",
+        "Juventus FC",
+        "New York City FC"
+      ]
+    }
+  },
+  {
+    "id": "Q68060",
+    "name": "Gianluigi Buffon",
+    "pool": "players",
+    "source": "https://www.wikidata.org/wiki/Special:EntityData/Q68060.json?revision=2575402763",
+    "year": 1978,
+    "month": 1,
+    "facts": {
+      "citizenship": [
+        "Italy"
+      ],
+      "position": [
+        "goalkeeper"
+      ],
+      "team": [
+        "Italy men's national association football team",
+        "Italy national under-16 football team",
+        "Italy national under-17 football team",
+        "Italy national under-18 football team",
+        "Italy national under-21 football team",
+        "Italy national under-23 football team",
+        "Juventus FC",
+        "Paris Saint-Germain FC",
+        "Parma Calcio 1913"
+      ]
+    }
+  },
+  {
+    "id": "Q227892",
+    "name": "Alessandro Nesta",
+    "pool": "players",
+    "source": "https://www.wikidata.org/wiki/Special:EntityData/Q227892.json?revision=2568214481",
+    "year": 1976,
+    "month": 3,
+    "facts": {
+      "citizenship": [
+        "Italy"
+      ],
+      "position": [
+        "centre-back",
+        "defender"
+      ],
+      "team": [
+        "AC Milan",
+        "CF Montréal",
+        "Chennaiyin FC",
+        "Italy men's national association football team",
+        "Italy national under-18 football team",
+        "Italy national under-21 football team",
+        "SS Lazio"
+      ]
+    }
+  },
+  {
+    "id": "Q9617",
+    "name": "Arsenal F.C.",
+    "pool": "clubs",
+    "source": "https://www.wikidata.org/wiki/Special:EntityData/Q9617.json?revision=2532381290",
+    "year": 1886,
+    "month": 0,
+    "facts": {
+      "country": [
+        "United Kingdom"
+      ],
+      "ground": [
+        "Arsenal Stadium",
+        "Emirates Stadium"
+      ],
+      "league": [
+        "Premier League"
+      ],
+      "city": [
+        "London"
+      ]
+    }
+  },
+  {
+    "id": "Q1130849",
+    "name": "Liverpool F.C.",
+    "pool": "clubs",
+    "source": "https://www.wikidata.org/wiki/Special:EntityData/Q1130849.json?revision=2577622409",
+    "year": 1892,
+    "month": 6,
+    "facts": {
+      "country": [
+        "United Kingdom"
+      ],
+      "ground": [
+        "Anfield"
+      ],
+      "league": [
+        "Premier League"
+      ],
+      "city": [
+        "Liverpool"
+      ]
+    }
+  },
+  {
+    "id": "Q9616",
+    "name": "Chelsea F.C.",
+    "pool": "clubs",
+    "source": "https://www.wikidata.org/wiki/Special:EntityData/Q9616.json?revision=2564498550",
+    "year": 1905,
+    "month": 3,
+    "facts": {
+      "country": [
+        "United Kingdom"
+      ],
+      "ground": [
+        "Stamford Bridge"
+      ],
+      "league": [
+        "Premier League"
+      ],
+      "city": [
+        "London"
+      ]
+    }
+  },
+  {
+    "id": "Q18656",
+    "name": "Manchester United F.C.",
+    "pool": "clubs",
+    "source": "https://www.wikidata.org/wiki/Special:EntityData/Q18656.json?revision=2568672905",
+    "year": 1878,
+    "month": 0,
+    "facts": {
+      "country": [
+        "United Kingdom"
+      ],
+      "ground": [
+        "Old Trafford"
+      ],
+      "league": [
+        "Premier League"
+      ],
+      "city": [
+        "Manchester"
+      ]
+    }
+  },
+  {
+    "id": "Q50602",
+    "name": "Manchester City F.C.",
+    "pool": "clubs",
+    "source": "https://www.wikidata.org/wiki/Special:EntityData/Q50602.json?revision=2576782979",
+    "year": 1894,
+    "month": 4,
+    "facts": {
+      "country": [
+        "United Kingdom"
+      ],
+      "ground": [
+        "Etihad Stadium"
+      ],
+      "league": [
+        "Premier League"
+      ],
+      "city": [
+        "Manchester"
+      ]
+    }
+  },
+  {
+    "id": "Q18741",
+    "name": "Tottenham Hotspur F.C.",
+    "pool": "clubs",
+    "source": "https://www.wikidata.org/wiki/Special:EntityData/Q18741.json?revision=2567362688",
+    "year": 1882,
+    "month": 9,
+    "facts": {
+      "country": [
+        "United Kingdom"
+      ],
+      "ground": [
+        "Tottenham Hotspur Stadium",
+        "White Hart Lane"
+      ],
+      "league": [
+        "Premier League"
+      ],
+      "city": [
+        "London Borough of Haringey"
+      ]
+    }
+  },
+  {
+    "id": "Q5794",
+    "name": "Everton F.C.",
+    "pool": "clubs",
+    "source": "https://www.wikidata.org/wiki/Special:EntityData/Q5794.json?revision=2575563858",
+    "year": 1878,
+    "month": 0,
+    "facts": {
+      "country": [
+        "United Kingdom"
+      ],
+      "ground": [
+        "Hill Dickinson Stadium"
+      ],
+      "league": [
+        "Premier League"
+      ],
+      "city": [
+        "Liverpool"
+      ]
+    }
+  },
+  {
+    "id": "Q18711",
+    "name": "Aston Villa F.C.",
+    "pool": "clubs",
+    "source": "https://www.wikidata.org/wiki/Special:EntityData/Q18711.json?revision=2551438037",
+    "year": 1874,
+    "month": 11,
+    "facts": {
+      "country": [
+        "United Kingdom"
+      ],
+      "ground": [
+        "Villa Park"
+      ],
+      "league": [
+        "Premier League"
+      ],
+      "city": [
+        "Aston"
+      ]
+    }
+  },
+  {
+    "id": "Q7156",
+    "name": "FC Barcelona",
+    "pool": "clubs",
+    "source": "https://www.wikidata.org/wiki/Special:EntityData/Q7156.json?revision=2575721873",
+    "year": 1899,
+    "month": 11,
+    "facts": {
+      "country": [
+        "Spain"
+      ],
+      "ground": [
+        "Camp Nou",
+        "Camp de Les Corts",
+        "Camp del Carrer Indústria",
+        "Camp del carrer Muntaner",
+        "Johan Cruijff Stadium",
+        "Lluís Companys Olympic Stadium",
+        "Velòdrom de la Bonanova",
+        "camp de l’Hotel Casanovas"
+      ],
+      "league": [
+        "La Liga"
+      ],
+      "city": [
+        "Barcelona"
+      ]
+    }
+  },
+  {
+    "id": "Q8682",
+    "name": "Real Madrid Club de Fútbol",
+    "pool": "clubs",
+    "source": "https://www.wikidata.org/wiki/Special:EntityData/Q8682.json?revision=2576844981",
+    "year": 1902,
+    "month": 3,
+    "facts": {
+      "country": [
+        "Spain"
+      ],
+      "ground": [
+        "Bernabéu"
+      ],
+      "league": [
+        "La Liga"
+      ],
+      "city": [
+        "Madrid"
+      ]
+    }
+  },
+  {
+    "id": "Q8701",
+    "name": "Atlético Madrid",
+    "pool": "clubs",
+    "source": "https://www.wikidata.org/wiki/Special:EntityData/Q8701.json?revision=2575564867",
+    "year": 1903,
+    "month": 0,
+    "facts": {
+      "country": [
+        "Spain"
+      ],
+      "ground": [
+        "Estadio Metropolitano de Madrid",
+        "Metropolitano Stadium",
+        "Vicente Calderón Stadium"
+      ],
+      "league": [
+        "La Liga"
+      ],
+      "city": [
+        "Madrid"
+      ]
+    }
+  },
+  {
+    "id": "Q10333",
+    "name": "Valencia CF",
+    "pool": "clubs",
+    "source": "https://www.wikidata.org/wiki/Special:EntityData/Q10333.json?revision=2575560871",
+    "year": 1919,
+    "month": 3,
+    "facts": {
+      "country": [
+        "Spain"
+      ],
+      "ground": [
+        "Mestalla Stadium"
+      ],
+      "league": [
+        "La Liga"
+      ],
+      "city": [
+        "Valencia"
+      ]
+    }
+  },
+  {
+    "id": "Q10329",
+    "name": "Sevilla FC",
+    "pool": "clubs",
+    "source": "https://www.wikidata.org/wiki/Special:EntityData/Q10329.json?revision=2567752470",
+    "year": 1905,
+    "month": 0,
+    "facts": {
+      "country": [
+        "Spain"
+      ],
+      "ground": [
+        "Ramón Sánchez Pizjuán Stadium"
+      ],
+      "league": [
+        "La Liga"
+      ],
+      "city": [
+        "Seville"
+      ]
+    }
+  },
+  {
+    "id": "Q8687",
+    "name": "Athletic Club",
+    "pool": "clubs",
+    "source": "https://www.wikidata.org/wiki/Special:EntityData/Q8687.json?revision=2549854536",
+    "year": 1898,
+    "month": 7,
+    "facts": {
+      "country": [
+        "Spain"
+      ],
+      "ground": [
+        "Lezama Facilities",
+        "San Mamés Stadium"
+      ],
+      "league": [
+        "La Liga"
+      ],
+      "city": [
+        "Ibaigane Palace"
+      ]
+    }
+  },
+  {
+    "id": "Q10315",
+    "name": "Real Sociedad",
+    "pool": "clubs",
+    "source": "https://www.wikidata.org/wiki/Special:EntityData/Q10315.json?revision=2562320643",
+    "year": 1909,
+    "month": 9,
+    "facts": {
+      "country": [
+        "Spain"
+      ],
+      "ground": [
+        "Anoeta Stadium"
+      ],
+      "league": [
+        "La Liga"
+      ],
+      "city": [
+        "San Sebastián"
+      ]
+    }
+  },
+  {
+    "id": "Q1543",
+    "name": "AC Milan",
+    "pool": "clubs",
+    "source": "https://www.wikidata.org/wiki/Special:EntityData/Q1543.json?revision=2576857494",
+    "year": 1899,
+    "month": 12,
+    "facts": {
+      "country": [
+        "Italy"
+      ],
+      "ground": [
+        "Giuseppe Meazza Stadium"
+      ],
+      "league": [],
+      "city": [
+        "Milan"
+      ]
+    }
+  },
+  {
+    "id": "Q631",
+    "name": "Inter Milan",
+    "pool": "clubs",
+    "source": "https://www.wikidata.org/wiki/Special:EntityData/Q631.json?revision=2576844962",
+    "year": 1908,
+    "month": 3,
+    "facts": {
+      "country": [
+        "Italy"
+      ],
+      "ground": [
+        "Giuseppe Meazza Stadium"
+      ],
+      "league": [],
+      "city": [
+        "Milan"
+      ]
+    }
+  },
+  {
+    "id": "Q1422",
+    "name": "Juventus FC",
+    "pool": "clubs",
+    "source": "https://www.wikidata.org/wiki/Special:EntityData/Q1422.json?revision=2564964600",
+    "year": 1897,
+    "month": 11,
+    "facts": {
+      "country": [
+        "Italy",
+        "Kingdom of Italy"
+      ],
+      "ground": [
+        "Juventus Stadium",
+        "Stadio Olimpico Grande Torino",
+        "Stadio delle Alpi"
+      ],
+      "league": [
+        "Serie B"
+      ],
+      "city": [
+        "Turin"
+      ]
+    }
+  },
+  {
+    "id": "Q2739",
+    "name": "AS Roma",
+    "pool": "clubs",
+    "source": "https://www.wikidata.org/wiki/Special:EntityData/Q2739.json?revision=2567797169",
+    "year": 1927,
+    "month": 6,
+    "facts": {
+      "country": [
+        "Italy"
+      ],
+      "ground": [
+        "Stadio Olimpico"
+      ],
+      "league": [],
+      "city": [
+        "Rome"
+      ]
+    }
+  },
+  {
+    "id": "Q2609",
+    "name": "SS Lazio",
+    "pool": "clubs",
+    "source": "https://www.wikidata.org/wiki/Special:EntityData/Q2609.json?revision=2576857516",
+    "year": 1900,
+    "month": 1,
+    "facts": {
+      "country": [
+        "Italy"
+      ],
+      "ground": [
+        "Stadio Olimpico"
+      ],
+      "league": [],
+      "city": [
+        "Formello"
+      ]
+    }
+  },
+  {
+    "id": "Q2641",
+    "name": "SSC Napoli",
+    "pool": "clubs",
+    "source": "https://www.wikidata.org/wiki/Special:EntityData/Q2641.json?revision=2564966367",
+    "year": 1926,
+    "month": 0,
+    "facts": {
+      "country": [
+        "Italy"
+      ],
+      "ground": [
+        "Stadio Diego Armando Maradona"
+      ],
+      "league": [],
+      "city": [
+        "Naples"
+      ]
+    }
+  },
+  {
+    "id": "Q2052",
+    "name": "ACF Fiorentina",
+    "pool": "clubs",
+    "source": "https://www.wikidata.org/wiki/Special:EntityData/Q2052.json?revision=2576796341",
+    "year": 1926,
+    "month": 0,
+    "facts": {
+      "country": [
+        "Italy"
+      ],
+      "ground": [
+        "Stadio Artemio Franchi"
+      ],
+      "league": [
+        "Serie B"
+      ],
+      "city": [
+        "Florence"
+      ]
+    }
+  },
+  {
+    "id": "Q15789",
+    "name": "FC Bayern Munich",
+    "pool": "clubs",
+    "source": "https://www.wikidata.org/wiki/Special:EntityData/Q15789.json?revision=2576864986",
+    "year": 1900,
+    "month": 2,
+    "facts": {
+      "country": [
+        "Germany"
+      ],
+      "ground": [
+        "Allianz Arena",
+        "Grünwalder Stadion",
+        "Munich Olympic Stadium"
+      ],
+      "league": [
+        "Bundesliga"
+      ],
+      "city": [
+        "Munich",
+        "Säbener Straße"
+      ]
+    }
+  },
+  {
+    "id": "Q41420",
+    "name": "Borussia Dortmund",
+    "pool": "clubs",
+    "source": "https://www.wikidata.org/wiki/Special:EntityData/Q41420.json?revision=2575563397",
+    "year": 1909,
+    "month": 12,
+    "facts": {
+      "country": [
+        "Germany"
+      ],
+      "ground": [
+        "Westfalenstadion"
+      ],
+      "league": [
+        "Bundesliga"
+      ],
+      "city": [
+        "Dortmund"
+      ]
+    }
+  },
+  {
+    "id": "Q104761",
+    "name": "Bayer 04 Leverkusen",
+    "pool": "clubs",
+    "source": "https://www.wikidata.org/wiki/Special:EntityData/Q104761.json?revision=2567629233",
+    "year": 1904,
+    "month": 0,
+    "facts": {
+      "country": [
+        "Germany"
+      ],
+      "ground": [
+        "BayArena"
+      ],
+      "league": [
+        "Bundesliga"
+      ],
+      "city": [
+        "Leverkusen"
+      ]
+    }
+  },
+  {
+    "id": "Q4512",
+    "name": "VfB Stuttgart",
+    "pool": "clubs",
+    "source": "https://www.wikidata.org/wiki/Special:EntityData/Q4512.json?revision=2575563528",
+    "year": 1893,
+    "month": 0,
+    "facts": {
+      "country": [
+        "Germany"
+      ],
+      "ground": [
+        "MHPArena"
+      ],
+      "league": [
+        "2. Bundesliga",
+        "Bundesliga"
+      ],
+      "city": [
+        "Stuttgart"
+      ]
+    }
+  },
+  {
+    "id": "Q51974",
+    "name": "Hamburger SV",
+    "pool": "clubs",
+    "source": "https://www.wikidata.org/wiki/Special:EntityData/Q51974.json?revision=2572807482",
+    "year": 1887,
+    "month": 9,
+    "facts": {
+      "country": [
+        "Germany"
+      ],
+      "ground": [
+        "Volksparkstadion"
+      ],
+      "league": [
+        "2. Bundesliga",
+        "Bundesliga"
+      ],
+      "city": [
+        "Hamburg"
+      ]
+    }
+  },
+  {
+    "id": "Q32494",
+    "name": "Schalke 04",
+    "pool": "clubs",
+    "source": "https://www.wikidata.org/wiki/Special:EntityData/Q32494.json?revision=2532355806",
+    "year": 1904,
+    "month": 5,
+    "facts": {
+      "country": [
+        "Germany"
+      ],
+      "ground": [
+        "Arena AufSchalke"
+      ],
+      "league": [
+        "2. Bundesliga",
+        "Bundesliga"
+      ],
+      "city": [
+        "Gelsenkirchen"
+      ]
+    }
+  },
+  {
+    "id": "Q704",
+    "name": "Olympique Lyonnais",
+    "pool": "clubs",
+    "source": "https://www.wikidata.org/wiki/Special:EntityData/Q704.json?revision=2573683431",
+    "year": 1950,
+    "month": 0,
+    "facts": {
+      "country": [
+        "France"
+      ],
+      "ground": [
+        "Parc Olympique Lyonnais",
+        "Stade de Gerland"
+      ],
+      "league": [
+        "Ligue 1"
+      ],
+      "city": []
+    }
+  },
+  {
+    "id": "Q132885",
+    "name": "Olympique de Marseille",
+    "pool": "clubs",
+    "source": "https://www.wikidata.org/wiki/Special:EntityData/Q132885.json?revision=2556927487",
+    "year": 1899,
+    "month": 8,
+    "facts": {
+      "country": [
+        "France"
+      ],
+      "ground": [
+        "Stade Vélodrome"
+      ],
+      "league": [
+        "Ligue 1"
+      ],
+      "city": [
+        "Centre d'entraînement Robert Louis-Dreyfus",
+        "Marseille"
+      ]
+    }
+  },
+  {
+    "id": "Q180305",
+    "name": "AS Monaco FC",
+    "pool": "clubs",
+    "source": "https://www.wikidata.org/wiki/Special:EntityData/Q180305.json?revision=2563627493",
+    "year": 1924,
+    "month": 8,
+    "facts": {
+      "country": [
+        "Monaco"
+      ],
+      "ground": [
+        "Stade Louis II"
+      ],
+      "league": [
+        "Ligue 1"
+      ],
+      "city": [
+        "Commune of Monaco"
+      ]
+    }
+  },
+  {
+    "id": "Q483020",
+    "name": "Paris Saint-Germain FC",
+    "pool": "clubs",
+    "source": "https://www.wikidata.org/wiki/Special:EntityData/Q483020.json?revision=2574580974",
+    "year": 1970,
+    "month": 8,
+    "facts": {
+      "country": [
+        "France"
+      ],
+      "ground": [
+        "Parc des Princes"
+      ],
+      "league": [
+        "Ligue 1"
+      ],
+      "city": [
+        "Paris"
+      ]
+    }
+  },
+  {
+    "id": "Q128446",
+    "name": "FC Porto",
+    "pool": "clubs",
+    "source": "https://www.wikidata.org/wiki/Special:EntityData/Q128446.json?revision=2575561705",
+    "year": 1893,
+    "month": 9,
+    "facts": {
+      "country": [
+        "Portugal"
+      ],
+      "ground": [
+        "Estádio das Antas",
+        "Estádio do Dragão"
+      ],
+      "league": [
+        "Primeira Liga"
+      ],
+      "city": [
+        "Porto"
+      ]
+    }
+  },
+  {
+    "id": "Q131499",
+    "name": "S.L. Benfica",
+    "pool": "clubs",
+    "source": "https://www.wikidata.org/wiki/Special:EntityData/Q131499.json?revision=2551401049",
+    "year": 1904,
+    "month": 2,
+    "facts": {
+      "country": [
+        "Portugal"
+      ],
+      "ground": [
+        "Campo da Feiteira",
+        "Campo de Benfica",
+        "Campo de Sete Rios",
+        "Estádio da Luz",
+        "Estádio da Luz (1954)",
+        "Estádio das Amoreiras",
+        "Estádio do Campo Grande",
+        "Terras do Desembargador"
+      ],
+      "league": [
+        "Primeira Liga"
+      ],
+      "city": [
+        "Lisbon"
+      ]
+    }
+  },
+  {
+    "id": "Q81888",
+    "name": "AFC Ajax",
+    "pool": "clubs",
+    "source": "https://www.wikidata.org/wiki/Special:EntityData/Q81888.json?revision=2575564738",
+    "year": 1900,
+    "month": 3,
+    "facts": {
+      "country": [
+        "Netherlands"
+      ],
+      "ground": [
+        "De Meer Stadion",
+        "Het Houten Stadion",
+        "Johan Cruyff Arena"
+      ],
+      "league": [
+        "Eredivisie"
+      ],
+      "city": [
+        "Amsterdam"
+      ]
+    }
+  },
+  {
+    "id": "Q11938",
+    "name": "PSV Eindhoven",
+    "pool": "clubs",
+    "source": "https://www.wikidata.org/wiki/Special:EntityData/Q11938.json?revision=2565443132",
+    "year": 1913,
+    "month": 8,
+    "facts": {
+      "country": [
+        "Netherlands"
+      ],
+      "ground": [
+        "Philips Stadion"
+      ],
+      "league": [
+        "Eredivisie"
+      ],
+      "city": [
+        "Eindhoven"
+      ]
+    }
+  }
+]

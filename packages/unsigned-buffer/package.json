@@ -1,0 +1,9 @@
+{
+  "name": "@infer-iq/unsigned-buffer",
+  "version": "0.1.0",
+  "private": true,
+  "description": "JavaScript byte conversions for the unsigned Solana layout fields used by Infer-IQ",
+  "main": "index.cjs",
+  "types": "index.d.ts",
+  "files": ["index.cjs", "index.d.ts"]
+}

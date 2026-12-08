@@ -1,0 +1,25 @@
+{
+  "checkedAt": "2026-12-07T23:12:08.722Z",
+  "source": "Three published terminal devnet match archives",
+  "target": "New isolated local libSQL/SQLite database",
+  "counts": {
+    "markets": 3,
+    "reports": 3,
+    "observations": 1902,
+    "trade_receipts": 10,
+    "rooms": 0,
+    "sessions": 0,
+    "operations": 0,
+    "users": 0,
+    "email_codes": 0
+  },
+  "repeatedImportMatched": true,
+  "repairedMissingObservation": true,
+  "conflictingObservationRejected": true,
+  "allReportsAndJobsMatched": true,
+  "duelSignatures": 29,
+  "duelPriceObservations": 1344,
+  "integrityCheck": "ok",
+  "hostedImport": false,
+  "newTransactions": 0
+}

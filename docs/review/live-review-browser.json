@@ -1,0 +1,52 @@
+{
+  "at": "2026-12-07T18:57:43.629Z",
+  "browser": "158.0.8127.38",
+  "layouts": [
+    {
+      "width": 1440,
+      "theme": "dark",
+      "pages": [
+        "/arena",
+        "/markets"
+      ]
+    },
+    {
+      "width": 1440,
+      "theme": "light",
+      "pages": [
+        "/arena",
+        "/markets"
+      ]
+    },
+    {
+      "width": 320,
+      "theme": "dark",
+      "pages": [
+        "/arena",
+        "/markets"
+      ]
+    },
+    {
+      "width": 320,
+      "theme": "light",
+      "pages": [
+        "/arena",
+        "/markets"
+      ]
+    }
+  ],
+  "spectator": {
+    "code": "C05ABCE0AF",
+    "match": "3eacd1d2-2a42-4745-92b6-a80b26e95e52",
+    "candidates": 25,
+    "visibleClues": 10
+  },
+  "trader": {
+    "address": "7wsHjN7LQ2GMjDwHp6hZfJZRrPuAPAJAS22kWBxCnmHZ",
+    "sol": 0.02,
+    "mockUSDC": 1000,
+    "activePositions": 0,
+    "priorTraderResolvedPositions": 2,
+    "verification": "Read-only portfolio in an independent Chrome context"
+  }
+}

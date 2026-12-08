@@ -1,0 +1,114 @@
+{
+  "at": "2026-12-07T19:46:26Z",
+  "tests": {
+    "passed": 102,
+    "failed": 0,
+    "skipped": 0
+  },
+  "lint": "passed with zero warnings",
+  "types": "passed",
+  "productionBuild": "Next.js 15.5.29, local production preview on port 3142",
+  "productionDependencyAdvisories": 0,
+  "footballClues": [
+    {
+      "deck": "players",
+      "menus": 6930,
+      "options": 27720,
+      "dateOptions": 584,
+      "sharedAndSelective": 27562,
+      "fourDistinctCandidateSets": 6859
+    },
+    {
+      "deck": "clubs",
+      "menus": 7560,
+      "options": 30240,
+      "dateOptions": 1621,
+      "sharedAndSelective": 29203,
+      "fourDistinctCandidateSets": 7276
+    }
+  ],
+  "fundingCheck": {
+    "slot": 530556561,
+    "builderSOL": 0.983951675,
+    "builderMockUSDC": "818.007235",
+    "committedMarketFundsThisReview": 0,
+    "archivedClaimableBooks": 2,
+    "queuedReview": false,
+    "reservedReviewSignatures": 0,
+    "reviewLegs": [
+      2,
+      10
+    ],
+    "creationLamports": 340386700,
+    "resolutionLamports": 70000,
+    "recoveryReserveLamports": 100000,
+    "seedMockUSDC": 120
+  },
+  "phantom": {
+    "publicAddress": "7wsHjN7LQ2GMjDwHp6hZfJZRrPuAPAJAS22kWBxCnmHZ",
+    "confirmedNetwork": "Solana Devnet",
+    "connection": "Owner-approved and observed in the local portfolio",
+    "portfolio": {
+      "sol": 0.02,
+      "mockUSDC": 1000,
+      "positions": 0
+    },
+    "unsentMemo": "The connected Phantom provider signed the exact requested memo. The client verified its signature and signer; the visible receipt survived a full page reload.",
+    "memoBroadcast": false,
+    "verifiedAt": "2026-12-07T19:44:47.861Z",
+    "signatureSHA256": "c55e7ac5ab10c8becf8ebf61f658e06e844f90c3b931a82e9ce7ccbffc3157af",
+    "solFeePaid": 0,
+    "priorCheck": "The earlier transient status was replaced by a balance refresh and could not independently establish that first signature.",
+    "latestFinalizedActivityCheck": {
+      "slot": 530571844,
+      "latestSignature": "3oVvrgVscEFMv6UivQq1AuainMn7SABAK1xmjnnPqrzSkCTqx599MMvJBcA1KvUgpbpyfwRjagnpUeNT159s2ZFU",
+      "latestSignatureSlot": 530548412,
+      "event": "Previously verified sponsor faucet",
+      "sol": 0.02,
+      "mockUSDC": 1000
+    }
+  },
+  "unsignedTicketCheck": "live-review-ticket-check.json",
+  "signedArchiveEvidence": [
+    "devnet-winner.json",
+    "devnet-identity.json"
+  ],
+  "browser": {
+    "version": "158.0.8127.38",
+    "report": "live-review-browser.json",
+    "viewportWidths": [
+      320,
+      1440
+    ],
+    "themes": [
+      "dark",
+      "light"
+    ],
+    "verifiedPriorClosedPositions": 2
+  },
+  "archiveJournalSHA256": {
+    "winner": "88eac141fe372ff202c8c152cb167cdad09dfff7b3ea87800ff991438c167681",
+    "identity": "98fb7586d0ef37252d445d153703f78eb3440645765bfafb3ca526fe86f563b2"
+  },
+  "lastPortfolioCheck": {
+    "traderPositions": 0,
+    "traderSOL": 0.02,
+    "traderMockUSDC": 1000,
+    "resolvedAndRedeemedArchivePositions": 2
+  },
+  "heldReview": {
+    "match": "f7c07f28-d499-4925-b4d3-7ae8e0fc6b08",
+    "code": "6D3E194BE2",
+    "state": "On hold",
+    "inActiveQueue": false,
+    "marketJobs": 0,
+    "journaledTransactions": 0,
+    "latestPricingSlot": 530569688,
+    "builderSOL": 0.983951675,
+    "builderMockUSDC": "818.007235",
+    "lifecycleLamports": 340456700,
+    "recoveryReserveLamports": 100000,
+    "mockUSDC": 120,
+    "shortfall": 0
+  }
+}

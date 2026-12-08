@@ -1,0 +1,20 @@
+{
+  "checkedAt": "2026-12-07T13:52:07.089Z",
+  "guest": 200,
+  "authorizedAccount": 200,
+  "logout": 200,
+  "retiredCookie": 401,
+  "httpOnly": true,
+  "workerHeartbeatAgeMs": 290,
+  "newMarketFundingEnabled": false,
+  "markets": [
+    [
+      "67ac72b0-268e-48c2-af9f-9eef647d40d9",
+      "CLAIMABLE"
+    ],
+    [
+      "e709b477-dd5d-415f-83df-078ddd680f90",
+      "CLAIMABLE"
+    ]
+  ]
+}

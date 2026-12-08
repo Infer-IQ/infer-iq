@@ -1,0 +1,23 @@
+{
+  "checkedAt": "2026-12-07T15:46:15.918Z",
+  "source": "local SQLite WAL",
+  "readOnlySource": true,
+  "integrityCheck": "ok",
+  "allTableRowsMatched": true,
+  "tables": [
+    "commands",
+    "email_codes",
+    "ledger",
+    "limits",
+    "markets",
+    "observations",
+    "operations",
+    "performances",
+    "ratings",
+    "reports",
+    "rooms",
+    "sessions",
+    "trade_receipts",
+    "users"
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "at": "2026-12-08T01:26:08.106Z",
+  "heartbeat": 1796693170039,
+  "admissionSchedule": {
+    "state": "Battles in progress",
+    "nextAt": 1796693209000,
+    "fixtures": [
+      {
+        "size": 3,
+        "roster": [
+          "IQ-04",
+          "IQ-02",
+          "IQ-03"
+        ],
+        "after": 1796693209000
+      },
+      {
+        "size": 4,
+        "roster": [
+          "IQ-02",
+          "IQ-03",
+          "IQ-05",
+          "IQ-01"
+        ],
+        "after": 1796694109000
+      },
+      {
+        "size": 5,
+        "roster": [
+          "IQ-04",
+          "IQ-02",
+          "IQ-05",
+          "IQ-03",
+          "IQ-01"
+        ],
+        "after": 1796695009000
+      },
+      {
+        "size": 2,
+        "roster": [
+          "IQ-05",
+          "IQ-03"
+        ],
+        "after": 1796695909000
+      }
+    ]
+  },
+  "rooms": [
+    {
+      "code": "4A755EB41D",
+      "id": "48eb7aef-4225-484c-a566-a9691fab3233",
+      "division": 2,
+      "phase": "LIVE"
+    },
+    {
+      "code": "87F81C3C30",
+      "id": "b15976d9-38a8-4925-9f11-a77e149af333",
+      "division": 2,
+      "phase": "OPEN"
+    },
+    {
+      "code": "C84F734380",
+      "id": "8ce0cd73-b1ae-4554-8b7f-252f98d08181",
+      "division": 5,
+      "phase": "OPEN"
+    },
+    {
+      "code": "69EC103385",
+      "id": "39e40f75-11fe-4144-9738-7e51b8d22426",
+      "division": 4,
+      "phase": "OPEN"
+    },
+    {
+      "code": "BCFEDD4001",
+      "id": "ecd1b089-8fd7-4042-86c2-cd16df65562c",
+      "division": 3,
+      "phase": "OPEN"
+    }
+  ],
+  "history": [
+    {
+      "code": "6D3E194BE2",
+      "id": "f7c07f28-d499-4925-b4d3-7ae8e0fc6b08",
+      "phase": "CLAIMABLE"
+    },
+    {
+      "code": "F90D3F348A",
+      "id": "67ac72b0-268e-48c2-af9f-9eef647d40d9",
+      "phase": "CLAIMABLE"
+    },
+    {
+      "code": "CC3AF6AC4C",
+      "id": "e709b477-dd5d-415f-83df-078ddd680f90",
+      "phase": "CLAIMABLE"
+    }
+  ],
+  "web": "dpl_WVxybkvtRgwo9JQBwp5WDMQKngbH",
+  "worker": "dpl_8CGkW8Gkre41tpa5g5HN42gqqzY7",
+  "vercelReady": 1,
+  "vercelDesired": 1,
+  "localMonitorStopped": true
+}

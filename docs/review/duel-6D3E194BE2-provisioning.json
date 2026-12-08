@@ -1,0 +1,262 @@
+{
+  "code": "6D3E194BE2",
+  "match": "f7c07f28-d499-4925-b4d3-7ae8e0fc6b08",
+  "cluster": "devnet",
+  "checkedAt": "2026-12-07T19:57:10.912Z",
+  "finalizedAccountSlot": 530574665,
+  "chainClockUTC": "2026-12-07T19:57:11.000Z",
+  "authority": "Hk9Q71GVHUkcXiPMGbBueGxUF8ycfcfFYwecbpRH8kAx",
+  "collateralMint": "3WQ8hCqTNwjrh8WzE2XyoZoUrd1miPcwWfMkmFPUMEWZ",
+  "program": "GV1FMGHRYBjQLaghE5fnGuYCuCcpdt3GD5xEX3TwN16y",
+  "commitment": "a96897697f41636c8af177acfd8ddcce3506c6041fcbb5507e9b7b654fcc0848",
+  "commitmentMemoVerified": true,
+  "openedUTC": "2026-12-07T19:52:44.000Z",
+  "deadlineUTC": "2026-12-07T20:21:08.000Z",
+  "openingWindowSeconds": 1704,
+  "requiredWindowSeconds": 1200,
+  "seedPerLegMockUSDC": 10,
+  "seedTotalMockUSDC": 120,
+  "groups": [
+    {
+      "id": "winner",
+      "target": null,
+      "address": "8RBBBKrftSF5iQ42Tq9T8Ep7R4XB8J3eBFUH4Vu8w5B4",
+      "headerSignature": "57sVDMXoNHN5zkpNfD5Nm1vefYnXj9CPQq1XUPjPP5xR7vZvdPhESJLW5XB58ctXesnBKQ41kQpeF3hvmj4Gvpbf",
+      "legs": [
+        {
+          "outcome": "VELIQ",
+          "key": "bot-IQ-04",
+          "market": "ACZrkcVykMBwXEAfNTwLjrYZFMA4bLg2vDCrL2s1HL5G",
+          "signature": "2q81oRSDuAvHgcEj7a1pecrSkB1Z69Rj2scXWP6povjoXcGTkZnM313eLt7u3hV9eAUwhMpeUeRV5R4sJSEVR1as",
+          "builderDepositRaw": "10000000",
+          "vault": "EoQdzYomGPZdZgLm8rLjduVBLEK8tWTLSQDJq7civ3NU",
+          "vaultBalanceRaw": "10000000",
+          "oneMockUsdcYesQuoteRaw": 1896321,
+          "oneMockUsdcNoQuoteRaw": 1896321
+        },
+        {
+          "outcome": "VANTIQ",
+          "key": "bot-IQ-01",
+          "market": "Dpqb9cYa2YQHZmkweLsrnEH4g6yMNj5GVjdEoxADuPrx",
+          "signature": "5Z6VvtkXdbLZhc8VDcNE2h3Cr78ytNwwQLG4fsDpKfGTcQ9dZ3pfQUqd6wgyrLjNUmTm5xJVFzPbYFvZFkwnu7jz",
+          "builderDepositRaw": "10000000",
+          "vault": "EN7vt8iTvWFJLfPLdkHZFy6HnsAFBBQFuKeJNxEtwKPf",
+          "vaultBalanceRaw": "10000000",
+          "oneMockUsdcYesQuoteRaw": 1896405,
+          "oneMockUsdcNoQuoteRaw": 1896405
+        }
+      ]
+    },
+    {
+      "id": "identity-bot-IQ-04",
+      "target": "bot-IQ-04",
+      "address": "4LBgJkNMeWieDHTGUiyvaA7AKZ2T1Dx6ituHzkfGCvPT",
+      "headerSignature": "433cZfoRtmmQZ7Zz32zBpWD34qs6pJANoGVorFudjWbev8GLe5RiyeGWkMoLGToF8FPdQyh5c6supEFJcJ7ZHso",
+      "legs": [
+        {
+          "outcome": "Cristiano Ronaldo",
+          "key": "Q11571",
+          "market": "2W86D46TKSXDk8eS6Ac3UMMbKTovttaeJmYvnbNuVun1",
+          "signature": "8pXbLGzfXFo1Rr6kg3y9ZgN2WBzX5s9UHD6cZahNk5YA5YZB5zhU6UBDuKzZovM3CXHBqzt3c2NCUcoQWzQJ2G2",
+          "builderDepositRaw": "10000000",
+          "vault": "UzyuyuzYZufoi1HiZid8mqxLyiUPgZ77DyrVpeusA18",
+          "vaultBalanceRaw": "10000000",
+          "oneMockUsdcYesQuoteRaw": 5170943,
+          "oneMockUsdcNoQuoteRaw": 1073440
+        },
+        {
+          "outcome": "Paul Scholes",
+          "key": "Q45613",
+          "market": "3Zy1ZV3Mjsxkzm6AaYSgvmQKuQ1yPpmSqes3LmejHdA8",
+          "signature": "4ov4SojZcZVfoX4JE4Fsp71oTynwaWG5FWB9w5feKfQweqMDnHhvZRWwJtnNr6ELvhH1v4KAmHTx1P9eK9yjtPZJ",
+          "builderDepositRaw": "10000000",
+          "vault": "HgDac7gt1FXxzEGTofCKYeT6QKBi655hZwogcoVv3k3s",
+          "vaultBalanceRaw": "10000000",
+          "oneMockUsdcYesQuoteRaw": 5174760,
+          "oneMockUsdcNoQuoteRaw": 1073468
+        },
+        {
+          "outcome": "Petr Čech",
+          "key": "Q483137",
+          "market": "wPgjqURG4Zbc1R7CdhcNn3bZKxW4tDweALnWVafeDfB",
+          "signature": "2uJMuQMmJcf7Mv6fCKz85oS6daaDiqRfpgcFRmvbTq6pUDz6sCRx21htytCFJFreauzXqSwbZjnZbSXArDnFtxkJ",
+          "builderDepositRaw": "10000000",
+          "vault": "4cYkd4kBdMZtDEnGEmzZNK7Dcbwc5JnkEocL8QvwTV3w",
+          "vaultBalanceRaw": "10000000",
+          "oneMockUsdcYesQuoteRaw": 5178045,
+          "oneMockUsdcNoQuoteRaw": 1073491
+        },
+        {
+          "outcome": "Andrea Pirlo",
+          "key": "Q43926",
+          "market": "6L432wMEtg8dhdLwk4hMx5hDU9hasja4ZXW7DB9YGuE4",
+          "signature": "3MqJH3ndatY7aiTPJu5gbsx3jvdDigk2s4wJ69CHSqkwE4DxAKVx8GfFEp45da3K5yWhzpoAUTEZMtARXcSW7R3K",
+          "builderDepositRaw": "10000000",
+          "vault": "4g16js7K2F9e3LBgQBmC4biPCTUJhU8NGc7QpCWfeq4j",
+          "vaultBalanceRaw": "10000000",
+          "oneMockUsdcYesQuoteRaw": 5181341,
+          "oneMockUsdcNoQuoteRaw": 1073515
+        },
+        {
+          "outcome": "Alessandro Nesta",
+          "key": "Q227892",
+          "market": "GkpN5A7yFdZ7rcX5BJBW2u1kqz279sDfABBwXHPEDHCT",
+          "signature": "4EcL8XsydfFeHnSMGMhnbZGvRzqW8DjfVm2MGqTB73FVspwre6MoZLeC9HAPDHMUK8Hf3EBHvrSfGrmK9pm2HHTR",
+          "builderDepositRaw": "10000000",
+          "vault": "GoJvQTS6hvUx2UBcqMFmsmLyR3aKTbyL8gvzdoyQ4BWC",
+          "vaultBalanceRaw": "10000000",
+          "oneMockUsdcYesQuoteRaw": 5184649,
+          "oneMockUsdcNoQuoteRaw": 1073539
+        },
+        {
+          "outcome": "Steven Gerrard",
+          "key": "Q459830",
+          "market": "8Ks8oNyA7HM1ojUpbJ7vDrs45ek1fod7qgFf6A3dMdkq",
+          "signature": "s4qohRm2X8jdW9EsLusfKnGB9k6x7nytzbSxuuANZR5WtSjci3Xm1NH8k9Uye73ePaXv8E3EfgjHbq5BZDnwpHF",
+          "builderDepositRaw": "10000000",
+          "vault": "7JfjHvjEnxxVwphNcGq5gXYFaV91XaJpd9XDTH4CL6w6",
+          "vaultBalanceRaw": "10000000",
+          "oneMockUsdcYesQuoteRaw": 5187969,
+          "oneMockUsdcNoQuoteRaw": 1073563
+        },
+        {
+          "outcome": "Lionel Messi",
+          "key": "Q615",
+          "market": "F5aAirx3wHUUR2bnwaNcjtbV1oHLej4mMskAcqHKFEVb",
+          "signature": "STsTgkLNf9keew7DqK3wQx7ywGzmgrKy2x7vsc3aZLhXfRD9dbqFNUn4aKrvbQfmGmd5C5f1UbxhKki2dogZrBo",
+          "builderDepositRaw": "10000000",
+          "vault": "CwjxBqHsQJTpKbH3wVciBDQPGJrHWLUDiCfjtmasTtJf",
+          "vaultBalanceRaw": "10000000",
+          "oneMockUsdcYesQuoteRaw": 5191301,
+          "oneMockUsdcNoQuoteRaw": 1073587
+        },
+        {
+          "outcome": "Zinedine Zidane",
+          "key": "Q1835",
+          "market": "DQRwsG8ge1gEfNEhuzHXnDpTmXuWGonEg6hXAC32VD6o",
+          "signature": "4WyaCpsM8Wbi2EmsyerQxLU2ubyLNm2Xukp9kSSLAxr63fQSFML6t7sA2yVEcjz1qpS3MKirxghQfK5SBtp7VBL",
+          "builderDepositRaw": "10000000",
+          "vault": "2t84PiqdWSQRRzZZ4pnAj852Ae6NNUojbMQgKnzX3AYv",
+          "vaultBalanceRaw": "10000000",
+          "oneMockUsdcYesQuoteRaw": 5194644,
+          "oneMockUsdcNoQuoteRaw": 1073612
+        },
+        {
+          "outcome": "Kaká",
+          "key": "Q531814",
+          "market": "AwWBZkuusrFTYavdQobxqMyQ5wsJqB19NgKTB6ibJw1c",
+          "signature": "4sm8eQ7CiE4dH7q72f7dhfTwnN2oyiYY4AfHBWCSHEPvcQhzAaJtnDr1ZJRktkPyPicvuFnX4xAXAZYXBEexgRkA",
+          "builderDepositRaw": "10000000",
+          "vault": "B8KtHxJYrLAhTh75mDmvhkVqB1rtvbTrUBpzU1p3suLY",
+          "vaultBalanceRaw": "10000000",
+          "oneMockUsdcYesQuoteRaw": 5198000,
+          "oneMockUsdcNoQuoteRaw": 1073636
+        },
+        {
+          "outcome": "Ruud van Nistelrooy",
+          "key": "Q45626",
+          "market": "6Yw3JGgTXdR9ELzVDPyPL3u67J5SALpPcjtqiGroLktj",
+          "signature": "ZtRtQv2BjyttV15oe3uvbyCUBEygVpYvV2FWHB8y7x2T9cLNjchFYJdwuy2XkWbhDbiaCkCNeTyDKbqo2vERSGj",
+          "builderDepositRaw": "10000000",
+          "vault": "9i5f5bL6D5qa96AWMVizKvVxFNG3nHigfx2W4GMPjoKD",
+          "vaultBalanceRaw": "10000000",
+          "oneMockUsdcYesQuoteRaw": 5201368,
+          "oneMockUsdcNoQuoteRaw": 1073660
+        }
+      ]
+    }
+  ],
+  "receipts": [
+    {
+      "operation": "commitment",
+      "signature": "46SND4qjcNoDbJF52VbMGWPSLVdkGEkskWgh3NXd4WzpGc2FskHbjRoZVTkgPmxygB8BYaqgtNPdSiVWUBiLcruE",
+      "slot": 530573177,
+      "status": "finalized"
+    },
+    {
+      "operation": "winner",
+      "signature": "57sVDMXoNHN5zkpNfD5Nm1vefYnXj9CPQq1XUPjPP5xR7vZvdPhESJLW5XB58ctXesnBKQ41kQpeF3hvmj4Gvpbf",
+      "slot": 530573200,
+      "status": "finalized"
+    },
+    {
+      "operation": "ACZrkcVykMBwXEAfNTwLjrYZFMA4bLg2vDCrL2s1HL5G",
+      "signature": "2q81oRSDuAvHgcEj7a1pecrSkB1Z69Rj2scXWP6povjoXcGTkZnM313eLt7u3hV9eAUwhMpeUeRV5R4sJSEVR1as",
+      "slot": 530573233,
+      "status": "finalized"
+    },
+    {
+      "operation": "Dpqb9cYa2YQHZmkweLsrnEH4g6yMNj5GVjdEoxADuPrx",
+      "signature": "5Z6VvtkXdbLZhc8VDcNE2h3Cr78ytNwwQLG4fsDpKfGTcQ9dZ3pfQUqd6wgyrLjNUmTm5xJVFzPbYFvZFkwnu7jz",
+      "slot": 530573256,
+      "status": "finalized"
+    },
+    {
+      "operation": "identity-bot-IQ-04",
+      "signature": "433cZfoRtmmQZ7Zz32zBpWD34qs6pJANoGVorFudjWbev8GLe5RiyeGWkMoLGToF8FPdQyh5c6supEFJcJ7ZHso",
+      "slot": 530573278,
+      "status": "finalized"
+    },
+    {
+      "operation": "2W86D46TKSXDk8eS6Ac3UMMbKTovttaeJmYvnbNuVun1",
+      "signature": "8pXbLGzfXFo1Rr6kg3y9ZgN2WBzX5s9UHD6cZahNk5YA5YZB5zhU6UBDuKzZovM3CXHBqzt3c2NCUcoQWzQJ2G2",
+      "slot": 530573303,
+      "status": "finalized"
+    },
+    {
+      "operation": "3Zy1ZV3Mjsxkzm6AaYSgvmQKuQ1yPpmSqes3LmejHdA8",
+      "signature": "4ov4SojZcZVfoX4JE4Fsp71oTynwaWG5FWB9w5feKfQweqMDnHhvZRWwJtnNr6ELvhH1v4KAmHTx1P9eK9yjtPZJ",
+      "slot": 530573332,
+      "status": "finalized"
+    },
+    {
+      "operation": "wPgjqURG4Zbc1R7CdhcNn3bZKxW4tDweALnWVafeDfB",
+      "signature": "2uJMuQMmJcf7Mv6fCKz85oS6daaDiqRfpgcFRmvbTq6pUDz6sCRx21htytCFJFreauzXqSwbZjnZbSXArDnFtxkJ",
+      "slot": 530573360,
+      "status": "finalized"
+    },
+    {
+      "operation": "6L432wMEtg8dhdLwk4hMx5hDU9hasja4ZXW7DB9YGuE4",
+      "signature": "3MqJH3ndatY7aiTPJu5gbsx3jvdDigk2s4wJ69CHSqkwE4DxAKVx8GfFEp45da3K5yWhzpoAUTEZMtARXcSW7R3K",
+      "slot": 530573384,
+      "status": "finalized"
+    },
+    {
+      "operation": "GkpN5A7yFdZ7rcX5BJBW2u1kqz279sDfABBwXHPEDHCT",
+      "signature": "4EcL8XsydfFeHnSMGMhnbZGvRzqW8DjfVm2MGqTB73FVspwre6MoZLeC9HAPDHMUK8Hf3EBHvrSfGrmK9pm2HHTR",
+      "slot": 530573406,
+      "status": "finalized"
+    },
+    {
+      "operation": "8Ks8oNyA7HM1ojUpbJ7vDrs45ek1fod7qgFf6A3dMdkq",
+      "signature": "s4qohRm2X8jdW9EsLusfKnGB9k6x7nytzbSxuuANZR5WtSjci3Xm1NH8k9Uye73ePaXv8E3EfgjHbq5BZDnwpHF",
+      "slot": 530573432,
+      "status": "finalized"
+    },
+    {
+      "operation": "F5aAirx3wHUUR2bnwaNcjtbV1oHLej4mMskAcqHKFEVb",
+      "signature": "STsTgkLNf9keew7DqK3wQx7ywGzmgrKy2x7vsc3aZLhXfRD9dbqFNUn4aKrvbQfmGmd5C5f1UbxhKki2dogZrBo",
+      "slot": 530573457,
+      "status": "finalized"
+    },
+    {
+      "operation": "DQRwsG8ge1gEfNEhuzHXnDpTmXuWGonEg6hXAC32VD6o",
+      "signature": "4WyaCpsM8Wbi2EmsyerQxLU2ubyLNm2Xukp9kSSLAxr63fQSFML6t7sA2yVEcjz1qpS3MKirxghQfK5SBtp7VBL",
+      "slot": 530573481,
+      "status": "finalized"
+    },
+    {
+      "operation": "AwWBZkuusrFTYavdQobxqMyQ5wsJqB19NgKTB6ibJw1c",
+      "signature": "4sm8eQ7CiE4dH7q72f7dhfTwnN2oyiYY4AfHBWCSHEPvcQhzAaJtnDr1ZJRktkPyPicvuFnX4xAXAZYXBEexgRkA",
+      "slot": 530573505,
+      "status": "finalized"
+    },
+    {
+      "operation": "6Yw3JGgTXdR9ELzVDPyPL3u67J5SALpPcjtqiGroLktj",
+      "signature": "ZtRtQv2BjyttV15oe3uvbyCUBEygVpYvV2FWHB8y7x2T9cLNjchFYJdwuy2XkWbhDbiaCkCNeTyDKbqo2vERSGj",
+      "slot": 530573531,
+      "status": "finalized"
+    }
+  ],
+  "verifiedTraderQuoteFile": "duel-6D3E194BE2-opening-quotes.json"
+}

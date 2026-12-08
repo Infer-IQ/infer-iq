@@ -1,0 +1,28 @@
+{
+  "origin": "https://playinferiq.com",
+  "cluster": "devnet",
+  "deployment": "dpl_WVxybkvtRgwo9JQBwp5WDMQKngbH",
+  "fixture": "4A755EB41D",
+  "match": "48eb7aef-4225-484c-a566-a9691fab3233",
+  "wallet": "7wsHjN7LQ2GMjDwHp6hZfJZRrPuAPAJAS22kWBxCnmHZ",
+  "at": "2026-12-08T00:28:28.013Z",
+  "unsignedOnly": true,
+  "records": [
+    {
+      "group": "winner",
+      "leg": "2c6iMxGZDBj6nPhCKVpW4b7ohts2kEb8kZhV2Ee2TePy",
+      "slot": 530642523,
+      "minimum": 1876435,
+      "expected": 1895389,
+      "networkFeeLamports": 5000
+    },
+    {
+      "group": "identity-bot-IQ-02",
+      "leg": "5zsK169ra4xr3FubB8prv4W85eXZofu4EbUvefKvAwhi",
+      "slot": 530642525,
+      "minimum": 5083108,
+      "expected": 5134453,
+      "networkFeeLamports": 5000
+    }
+  ]
+}

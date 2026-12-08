@@ -1,0 +1,421 @@
+{
+  "webDeployment": "dpl_8A7SnDEUvZ9EdxjwTfsC8gkTM8hX",
+  "workerDeployment": "dpl_8CGkW8Gkre41tpa5g5HN42gqqzY7",
+  "cluster": "devnet",
+  "fixtures": {
+    "48eb7aef-4225-484c-a566-a9691fab3233": {
+      "code": "4A755EB41D",
+      "size": 2,
+      "wave": 1,
+      "commitment": "7bb365df96d82b00d3c518ba60e9006b68c4d973d93c7ab1d8022e55b125e06c",
+      "deadline": 1796693209,
+      "groups": [
+        {
+          "id": "winner",
+          "address": "CjiaHsznJzoWPNKfZT9nAkgNALrg3YmX6465Go7tKYBB",
+          "legs": [
+            "2c6iMxGZDBj6nPhCKVpW4b7ohts2kEb8kZhV2Ee2TePy",
+            "FEh8rEjdL58jH8tpsGzvdiraWxePm9D4GgijStvv73XR"
+          ]
+        },
+        {
+          "id": "identity-bot-IQ-02",
+          "address": "6yBP3dQKmtFSw5gJ3BYwtGnh7q28QRQ74Q7UCqKWDMJ6",
+          "legs": [
+            "5zsK169ra4xr3FubB8prv4W85eXZofu4EbUvefKvAwhi",
+            "Au9TPFGkDWxcCstoiPwBPQg4hYALLrXu7boL99RYnsEh",
+            "CXqJr646to8bDTwLb8jPXPaeNqaVcS5ePWLtB2HG9nhH",
+            "FpyAZWExBUysQXBWQ6PJPEvcNYXvpPxKRrnqRghjvCzK",
+            "x8wnwNum86KakPxiVuBvEn1MJnxcEzAnNXct9PdQoeN",
+            "7tnTo1ddJuMjEuyj22gqG1N9N4oyAjLm5xHwz74Q3E9S",
+            "3RUwcENABdEQhtJSPqEtQ9pFht7qAzB5f2Tzq2qbhEni",
+            "11tEw4GtCuVVmi6hqJTb8VkeSKkpTMf9oSmbnz9vs9w",
+            "BPyg7seFpZibbNuANNWN5icxZuFtLm71ZAxsw7i1aHoM",
+            "BDjnDvHM5rZmVjhrxS7vLa9vRN51qbR6AgkNLyDpsDEn"
+          ]
+        }
+      ],
+      "phase": "LIVE",
+      "signatures": {
+        "commitment": "5AZsHmod1PgKz71GJYFr6AEZr9b5guKbdaSEyL2hBDpXmMXtd1qsoTorSuFUBzQpWk2h1ovFjnVMVKRUBfvtJoEX",
+        "winner": "1uM7W5w9BAwijRGjejpXTjUrRu8WbDK71RCKxcNUJ7YuptWTUHfY1RuqCUEVJW5qK8Frpa46Q7U7ryUvT8U6mur",
+        "2c6iMxGZDBj6nPhCKVpW4b7ohts2kEb8kZhV2Ee2TePy": "5TrQVVoKz4gt5Z1CAybVTC3Xry3MasneqRWxdYQ7Z1CJWedeEedXTKBx8HrFfZWzGoSTEDPSwsYiCxoi1PzZbKEc",
+        "FEh8rEjdL58jH8tpsGzvdiraWxePm9D4GgijStvv73XR": "4fqtfNWtk3qLuUhhF7kFV2PSSr8vYDN8tHCpSQidCnzvf1bKKyGnW5GZyQru4NRz23cwbqKzSSGkQSS5SW2wrEuC",
+        "identity-bot-IQ-02": "3WbNKzB3H7dqhg1NwuozY877z1ZrbyVSbsxJVFEk68rE5mRhVxwjGnDFBo8vXUpk9unfNomkHTtBgQyUb4vW1YqX",
+        "5zsK169ra4xr3FubB8prv4W85eXZofu4EbUvefKvAwhi": "Cgt1LYkqRsswtaxaQrePMjY9b5BMJvSofwYiv1PBfDuakxLVWXB7EdYQMN8nSgdFJL4UHwrrnz6Xw8mwn9dKH36",
+        "Au9TPFGkDWxcCstoiPwBPQg4hYALLrXu7boL99RYnsEh": "2q5wJEhZkMNSgZcvRF8k7Km5PZFqQDDj6chHJh1BwP4aeowgRarjWVC2a1N9WCcXi2m14vPdXzthP6vfEdxYbGNF",
+        "CXqJr646to8bDTwLb8jPXPaeNqaVcS5ePWLtB2HG9nhH": "3r1XeJavNxZusLjanNU3wH3MSWrkbzpBnaEw5fckST1ufzmziQs5jKWmKUveHRpAz5xQ781Q5Vsi8CyW8WSDCnbb",
+        "FpyAZWExBUysQXBWQ6PJPEvcNYXvpPxKRrnqRghjvCzK": "31usyKiTts8DBcE3c2QLgRmhE515EHto4D8zjAbcBV65eHeL8GzQ4oc5K9YQ1LUrEFU15Xe8tgguqTDCftohnVzn",
+        "x8wnwNum86KakPxiVuBvEn1MJnxcEzAnNXct9PdQoeN": "3zSqwCKQYPE9XALmRqDSbQRaaJsYGZ9VrSrdVupauCfh16yDbemGySYDMbRasKH7EMKidHVfqdQ6PU3k89mCnMiv",
+        "7tnTo1ddJuMjEuyj22gqG1N9N4oyAjLm5xHwz74Q3E9S": "K9vpdu7ZnxZBJwASUuMbMak2VA3swVQ3JhYgNRCvLJN8yqXXgRDKNmyFj19XUp1cBca2UiWs7rjjdwNcmDDjFSK",
+        "3RUwcENABdEQhtJSPqEtQ9pFht7qAzB5f2Tzq2qbhEni": "3A44BYKw4HfWUR3LPHbikTzdnqWmXmo4hLu3AePvf8avKpq7KRGWGDxmKLs2CFj8L2kfUVrd43VcYV9UG36ny3vF",
+        "11tEw4GtCuVVmi6hqJTb8VkeSKkpTMf9oSmbnz9vs9w": "3XkPpyMeLJXd98YDnuXXyod89DHFVfUh8h1or9w77mAh9ujDkYYSFRb6mZUWdBZfmm8xqwVeHtYP73GWceHpRqps",
+        "BPyg7seFpZibbNuANNWN5icxZuFtLm71ZAxsw7i1aHoM": "2TanrpVvVpsKCKfa7rDLYa2mTGzTxuWaCeKSZ9zomYbWuynE71Zgx3KjQcarWRfuvSqY7JznXL33fkwEFFBBMdBu",
+        "BDjnDvHM5rZmVjhrxS7vLa9vRN51qbR6AgkNLyDpsDEn": "3GeXuiEpQYDveTjFAJAnxCUCVAZRdpKJrpK2wjSfstuFWVMjm8JAVEw2opS9uq5MPgATfpGn2WfzBHV1MtuepYfg"
+      },
+      "openedAt": 1796688793,
+      "opening": {
+        "at": "2026-12-08T00:18:33.141Z",
+        "finalizedSignatures": 15,
+        "groups": [
+          {
+            "id": "winner",
+            "slot": 530640043,
+            "oneMockUsdcUnsignedBuySlot": 530640045
+          },
+          {
+            "id": "identity-bot-IQ-02",
+            "slot": 530640047,
+            "oneMockUsdcUnsignedBuySlot": 530640048
+          }
+        ]
+      }
+    },
+    "ecd1b089-8fd7-4042-86c2-cd16df65562c": {
+      "code": "BCFEDD4001",
+      "size": 3,
+      "wave": 1,
+      "commitment": "145baba73b41765717f65d48b242f2a87c75c261a3c4c32efd0e0d6fe0901c21",
+      "deadline": 1796694109,
+      "groups": [
+        {
+          "id": "winner",
+          "address": "Axa9Dtr297NTMBshcQUFmE6TznZYT1B33Pe2YKBxqY9z",
+          "legs": [
+            "AEpoRa6npWvZLLjzyNSXjPRV29zDugVwH86AFSPSRMrW",
+            "2r7sECwMYvS3x6SYzuMGUx2woy6tg2dwXeQYAU2jAFUo",
+            "3A4vRDkfvHWhKqjB8fQPGhsNqrrncEGkyP6HExK47SAT"
+          ]
+        },
+        {
+          "id": "identity-bot-IQ-01",
+          "address": "Cj9W9gCmfkMhwog4hhgNi6TBgw9HUHaF56QquCRZ96mF",
+          "legs": [
+            "6ipe6bq8bQJtrbWwLgRaMXfP72q3o9NNoWmaHLQdZuNs",
+            "68P46ZGJTNgF5f2625npKe9M4VMkt4f6nf7vwXL8B9QG",
+            "Agvw4q7trXyxrctFbYrEdTnxnN1QkYo1NEPiv1dpjJfU",
+            "AY6nsMmW6fws6fWXB9fK5kRb9v6Mq3qNJVbwwzjr31p",
+            "9BrgChBrLp9so7UyeFLrvbCCCwXmtLrkqCv5aJ6HKsUc",
+            "6KBpdb31z5wKQgcuByAr7CUMUSRjTPrycP3viQTwWdyR",
+            "HpnpGKUj3bfWF4BmxQ5kZC31Q2uiNJagDywWxJkfwpGQ",
+            "C9NG8aEeGZcpvZfLcX4NHQEvjkgAzffAwPdnEpo2eFxH",
+            "AY8DfsPxmsqTkZyYSNDmP9aRxJt4RTUUJbfi5ZrZjHUz",
+            "7V2xe97tjd1ozUfeaaLpm2QDd6dDmZTYtFu2rcfEpMvy",
+            "ADnxHiYrEPsgLpfcE4dUhnzS4a8KcsMxYuX7fuaTGygV",
+            "7jNsAT9Es9MJcCRaP9DqEmzrfMmJjjG6nMa4VzoEnsnQ",
+            "65mXJEDHmaiEMyiaQDvycmmBsrnqfGoGaNUpdHz3oe9B",
+            "CMWRWoDCPHeN3tS2yxLjR2dFyPUGy7HzWEeB6ajzJeSg",
+            "4Diu2rNzMvhCWesPb5MJ3MxSWMmsbfkgkiWoToUmGKJQ"
+          ]
+        }
+      ],
+      "phase": "OPEN",
+      "signatures": {
+        "commitment": "H8uhsp8pvaD8VAkxmE6o4PoTV8iawsuBjGeWq3C8Qaq8UvzyyJW9hy6sJsX5rEusaMboRkfQHJFWiiFDacs6Qk8",
+        "winner": "W6gjeTXqGi9MH7iqUKfqXx8B356oktps9pJtCrdXcETSdvKQx6yH6Qm9hUznG9wXTcCjmJmDQeWpkU4LFqBiPT1",
+        "AEpoRa6npWvZLLjzyNSXjPRV29zDugVwH86AFSPSRMrW": "k7YGxXkKoWx4UPUGLNALiQTGYxtoN7fnyeWw6iYXikaTcQBEiz3sUuYmVdtjN5xNjGXBAQsFZXZhMDF1ZZ8PWAH",
+        "2r7sECwMYvS3x6SYzuMGUx2woy6tg2dwXeQYAU2jAFUo": "4mMySEJfmy8yE7QK6DNRkjGpMZkFT7djATP7nahZJFekVcxfUnfJkY2huD5p1WzdXaZASwRP1edg38yyQLEuD7HC",
+        "3A4vRDkfvHWhKqjB8fQPGhsNqrrncEGkyP6HExK47SAT": "4cs1ZMnwVViV3YkcMZXpV1EMBvwRxxpEWDW1advnHHX23MMJKkHj1fE34PwgLnRoWrVY8goHvaM62jKa3RwzdVmt",
+        "identity-bot-IQ-01": "4mjqotWawpjk1Sq1GhgyZ6iWUpCNzPLxju5uBqKHYauA69u4jhaKazPHKLuXK6AMp4xZP6D4rLHs6apudAwGV4G",
+        "6ipe6bq8bQJtrbWwLgRaMXfP72q3o9NNoWmaHLQdZuNs": "2MZRwEuLyrsgrDtT6UkYtPVi52TWVjjCh8YvDce21pmRip5uG957bu2a2HgqpRiFjbdpKZma9QFiCWkThjfvjkSp",
+        "68P46ZGJTNgF5f2625npKe9M4VMkt4f6nf7vwXL8B9QG": "4KH9M6bEFykqJcwV6eYpVV1PNj2XB9ynK2H8J2SkvZmcDo6KrWHSJrFWHa6q8wayC8yMP3ibcjRTxv8KAVNDAye1",
+        "Agvw4q7trXyxrctFbYrEdTnxnN1QkYo1NEPiv1dpjJfU": "3XSJ3AmjyJjWAmVP9rVq9T8aAupHEi5W2nwV6bMCHiD1iFnvh7XKAPGXAMQc4wAsMHMq4dPyXpaz29kRak3MwyEE",
+        "AY6nsMmW6fws6fWXB9fK5kRb9v6Mq3qNJVbwwzjr31p": "4Ge4SkjtDZZQM5iTgKmwjUM2tqRwa7aej7JD2jHyGDknZ7zyBKDZ9DQx6ovHYwXeR3xVaFrWAjdC2Bz89PLjLWXh",
+        "9BrgChBrLp9so7UyeFLrvbCCCwXmtLrkqCv5aJ6HKsUc": "HBrM4sMysV4qpNxkWnzn5JVUENP232xbotMwWxtZL9M1MTmWLYsfoQLoqQxLascmXRMUcHPXS6NCFzJPqcAmuic",
+        "6KBpdb31z5wKQgcuByAr7CUMUSRjTPrycP3viQTwWdyR": "4K1urWCM6GLwWnWXhVWaeXTwNwzGXEbEKKC513ZvVh93XtnQvKU9Z19VdCvWTfj9UBPHp9E8W1FhG3WEobNbqzk2",
+        "HpnpGKUj3bfWF4BmxQ5kZC31Q2uiNJagDywWxJkfwpGQ": "4DxxLbqgcRyytZLDPkkeH7GWX39GaM1iRMAYu9nwGVWL1xgvYNpuQg4cNJ1sB2JyavrEtUteZ2rgCyAdYhJ9QsyJ",
+        "C9NG8aEeGZcpvZfLcX4NHQEvjkgAzffAwPdnEpo2eFxH": "4JwWrPSg6fnLMd2woPMBTEspEGz1Wqdk3JeoRdeF9WenTBsfoASggkcFEnznuW4WKhxxVHVr9sjgh1yNk8wGdswz",
+        "AY8DfsPxmsqTkZyYSNDmP9aRxJt4RTUUJbfi5ZrZjHUz": "5vBic85bzU2t2RN6fdEKT5apiALBu37xyCFguoKmRyR1fV94LrH6szzchUuHgGtGHiQm3Tgbf2d64VyK5aBy22jw",
+        "7V2xe97tjd1ozUfeaaLpm2QDd6dDmZTYtFu2rcfEpMvy": "3xox5sJ7YJeYfisTXDGsfswngp1jRW1jn8thQ3quk69torwYpLk2vSXM7YvaXQzWXfXRNp6LUhve3KC1SPxMiZRD",
+        "ADnxHiYrEPsgLpfcE4dUhnzS4a8KcsMxYuX7fuaTGygV": "hSk9Dwi4eKAPpeCqjkUgKL5RJZ76GrwDc6kEPL79q2ZgbqzuVPGPezN57owoPuBp1ZiQy26TuXRg3Wqn1aXiod4",
+        "7jNsAT9Es9MJcCRaP9DqEmzrfMmJjjG6nMa4VzoEnsnQ": "51AJPHZ6zxZ2EVpCbrTgpSgmXZAgocdeT9PcXB8TxFYTKSnZZSACoY5QS4DRnUi3YTE1GYSWvuLiPhg6k5iSkDNg",
+        "65mXJEDHmaiEMyiaQDvycmmBsrnqfGoGaNUpdHz3oe9B": "2tzx9NA4XbH9xsHtKwx8rqQE9cGWDPnKfPYuQAuWkA1QwcoQcMYKV7gRHVjibrBzikwqnLKQ37rYpu4mvqB3AtMA",
+        "CMWRWoDCPHeN3tS2yxLjR2dFyPUGy7HzWEeB6ajzJeSg": "4AgyPL7VxFcjzYXSbveGv5qQoNKy9t3LsqLKqEiJDPwqkZYsKJKKtWmEh5395UaxeeosSKftTEmtiTkQEX4Jdz33",
+        "4Diu2rNzMvhCWesPb5MJ3MxSWMmsbfkgkiWoToUmGKJQ": "2uUp9c2RZuUYzTn6d6RATvrvwTc1Wu4tAXwXcLA8Rec5X1VDTSGTVKf9umcGgScu7oxyi6nkHMsnJfLubdhnqiup"
+      },
+      "openedAt": 1796689720,
+      "opening": {
+        "at": "2026-12-08T00:29:16.812Z",
+        "finalizedSignatures": 21,
+        "groups": [
+          {
+            "id": "winner",
+            "slot": 530642721,
+            "oneMockUsdcUnsignedBuySlot": 530642723
+          },
+          {
+            "id": "identity-bot-IQ-01",
+            "slot": 530642723,
+            "oneMockUsdcUnsignedBuySlot": 530642723
+          }
+        ]
+      }
+    },
+    "39e40f75-11fe-4144-9738-7e51b8d22426": {
+      "code": "69EC103385",
+      "size": 4,
+      "wave": 1,
+      "commitment": "493f3a7c5c143534224d1f88dc0b617350832d54441b047e0135775602a965a7",
+      "deadline": 1796695009,
+      "groups": [
+        {
+          "id": "winner",
+          "address": "XQ96CMgEZJCh8Mv2xUhxnmmFC6Desjjt8ihR8TTEskt",
+          "legs": [
+            "7Zoa74ruAeCfQX5EprhVZYGuBLduNn2RMyPJCVf5ZP2V",
+            "HFPPGJeV3LaWS2KJHvQPxM3eJ5TG2BEFxscYSHCBwpks",
+            "J4GBSEXZwqJAT8Wdrwuk1YwyaEkMEzCxrGtY6xVpxbxp",
+            "J2Cd3oqupZvWp69ANNq18r6bAw5PNJnZUujwYfWXfxbK"
+          ]
+        },
+        {
+          "id": "identity-bot-IQ-05",
+          "address": "Ep4Dad2Ygxqed3LvfYKpjp52mHHY1o3AtwzBRAGUPEvM",
+          "legs": [
+            "EAocCehxtaA9oYSYz3W3rL6EjF4rq85cfY7R1aNhLuXJ",
+            "9ryVtq8UQ7MvjHSN4SJve2VvorkMjDR3rHAYvWA3ofuV",
+            "EbLnM3SHJtasjyZhD2cTj1uHzavtNgLQem5ZkBc8PCh6",
+            "7jnP92cuPnh16G7xGbLdHBSuYwyT7qU1QdMMAfrU26K2",
+            "8pjeBpgMyorLr5ioTDnSQpmvz4KJKruv9Edouso37NMJ",
+            "7eq5Mb2jyHUNDJ95DvR1rz6K5fdc6MqRss6BugRz6gjW",
+            "HZeNdWun6zjUzW1FxCE7wMfFPkEg4FAwdzXWLrJDkf8z",
+            "5n7vosvAYGGcMpk4fZSNJ63sXZeLxCKXALqzAy7wLGee",
+            "BryQm8mVboB5w6Yx9Dqnoqm8T7VDHYZCxAaW9p6U7yT1",
+            "3SCaPBayqpuhFQktCDyWS7gxxeySt5DDZQGDqpKfbwC8",
+            "BFVESFnBB4ecDCk7qR3bsTCcjeW5reLfCvCj9fxFAxJ4",
+            "D1zPHzTqoQ82Sokdk2PEvvAquEs2z8RJC952t8j2f8VF",
+            "2gLfvjhbgma5VHDU2Bs9HNA34uP7vDukiE6uTbaudsdy",
+            "HsLhgAiWvmJxBQNS6QohKNZNWM5DPnw1dSpxNoNtj8CG",
+            "CFHmSpivTZhryuN5EBizUghYaXMVG3ub8ququbn9rYL2",
+            "3PuszJhURMXGxAMPS5bq5Rma9WJ8Zvon3B37gQM5XWqw",
+            "6ERyszWqUW8cX1DaEHiYXTR2QZCb4RAbgRos5mJFjqYP",
+            "9pVAYojgfV3ka9WGrjFDf1wETnKUn4JQyR7Prj2cuykd",
+            "Hcxa7dLUYzzB9y6gfJCczTUwmkraGy33teYkL6xqobhb",
+            "7m7GqHFhbY9hbAQAqjV2cBEr97bGiq6gx88gfM6N4yk9"
+          ]
+        }
+      ],
+      "phase": "OPEN",
+      "signatures": {
+        "commitment": "5tHXYDYoyhSr5pvAqyJR6BbVZYJxPfxonQbhxkhdBKhLexu4yKScMNuM2Y24VWqrWJHKUdizp5KJG8ep1pXguzTL",
+        "winner": "htHRZvVsGKpUiPxCKfqEU45ZnyabNMzc9hkTB7WTtbo5FG4wcBJ4zx5PcnLvbXb2ohL197gGQPnimdEkdqRmDeT",
+        "7Zoa74ruAeCfQX5EprhVZYGuBLduNn2RMyPJCVf5ZP2V": "2UpGHu8yPJkJW7Q1KX6LXCmesmW5Ey75DYLshn9WXAQPpB1kgE8ytNoXZZq9AfZTLY9PV9hGWFA7gPyVMbaHCkzs",
+        "HFPPGJeV3LaWS2KJHvQPxM3eJ5TG2BEFxscYSHCBwpks": "2rJJRCEvoekMnB5WTuS4ZP73JTpZ1gV1eKdbuJFnGfbG4GQB2S3cAe8zQ8dGaa2GuR4QmcLD9kMC4S3NQgqkn7F8",
+        "J4GBSEXZwqJAT8Wdrwuk1YwyaEkMEzCxrGtY6xVpxbxp": "56MHgeZX8dbNrka1SpG6ypfdzaLG4wCCApRHCZFdaDgpyw7f7B8WEqYi1J8fCV9zcAaF6ouXJh7Gp1JujL43wkWz",
+        "J2Cd3oqupZvWp69ANNq18r6bAw5PNJnZUujwYfWXfxbK": "h29mrqoXHLWR78XB7Tv1Y56E4ZBFrd7GE2ApDnWzPh1Z3MCqeS1BLfxTCfMCEnS29xnJuK3Ngo2cVK2eNtrZkwL",
+        "identity-bot-IQ-05": "3sQqH7t4PaLFhSkwFAXG7hvD3mMfruQfqRfJHBF9oFnTYzaAvDVhw6ZuV61J3SJkqMfHL76SymXdBwcrhnMXbAbV",
+        "EAocCehxtaA9oYSYz3W3rL6EjF4rq85cfY7R1aNhLuXJ": "37LVD3pggX5mJDjQ8Ti1yuKVsgnGxugS7HRdvxrQ6dMQakWP8hywXfCsuVJ4KXySNbYSkee5pePoArUUbea3jour",
+        "9ryVtq8UQ7MvjHSN4SJve2VvorkMjDR3rHAYvWA3ofuV": "5qbRUegZESGLPsKgGau8oxjMouw22JsNi4Gkv8u9mbqotpPfCJ2s6CupPaPrV7zQNUCtFddLsD2ZVuC3TPeokBno",
+        "EbLnM3SHJtasjyZhD2cTj1uHzavtNgLQem5ZkBc8PCh6": "5ntwDD1sN9y6VmFquXWyXGM4SMCKnAHq3AyfhhjfN3vvkRswJZQcmmX35MHJxMJKHkeAAMrkHCLBhLYFmGSXRMAj",
+        "7jnP92cuPnh16G7xGbLdHBSuYwyT7qU1QdMMAfrU26K2": "NJzPWiwmgnNmMQBSUDTDL5URCJUU3rGu4SZjfF7eRiFyFzxbXGPKfs85x7aEPEL8nBz8jgnhkoNW21gJi68jPcX",
+        "8pjeBpgMyorLr5ioTDnSQpmvz4KJKruv9Edouso37NMJ": "3Wn1i5AqcFPrgKngzmnRrYcRkwk6h455BPhsphZ2kfMeqDRB8up7iQz6YhZRysUXawu4VRYL738Ni8isvZKECQoL",
+        "7eq5Mb2jyHUNDJ95DvR1rz6K5fdc6MqRss6BugRz6gjW": "pMKngbHuv2N9xYdHP2tvS921V2Guvm17PNSj1VUGPRf8KW6hGSK5HBqQUKF4xJseAn49KZVm1yytS43RzAJXR1G",
+        "HZeNdWun6zjUzW1FxCE7wMfFPkEg4FAwdzXWLrJDkf8z": "ULyaEg61DP5gDfVa4BzkfMGxQV7JPkWvY62WaKpJXMaHALgTSg3K3dXzVjU6vdCP9pCC7y8JhKwxBC77zMFXKF9",
+        "5n7vosvAYGGcMpk4fZSNJ63sXZeLxCKXALqzAy7wLGee": "44duwCQHYAfqVddXz4fSrZ5aEm76rdphaig8NNySRWDB1adnnp3d5r5ThiPJJsbvzqqWxxxZTA2R9xMUokAL18in",
+        "BryQm8mVboB5w6Yx9Dqnoqm8T7VDHYZCxAaW9p6U7yT1": "rswYovrySdW9BkEzyaRi4e4E4XhBm9TLP4RYApb9Y4niuqTf3LBqAEmZ5YV55ajJPQPfExhhsYYXhCmEedTY9Yp",
+        "3SCaPBayqpuhFQktCDyWS7gxxeySt5DDZQGDqpKfbwC8": "3ktKJ7CMRZBEp7yMkKjCB8mKip6NawAB3F24Zyis1dLmKxNLNUpb3JLRb4LHChEy3RuEmjUh75a7d76fSpSZMvjH",
+        "BFVESFnBB4ecDCk7qR3bsTCcjeW5reLfCvCj9fxFAxJ4": "2hDWWZbAYa8zLdTQQAvVuw8TR5ASn5DoL5RrHpykr87jB3uUjYZNWJer8rv92o7qvJrQbE6Nhm4Msb4AShnEDcbH",
+        "D1zPHzTqoQ82Sokdk2PEvvAquEs2z8RJC952t8j2f8VF": "23hJWwLtHa5i5eF54kUh35wLEAzUgBLuZnfRdJ8bXf4oZRMBks4fZXzjR8JATUXmNghzqercZyui9pepdFySRi7P",
+        "2gLfvjhbgma5VHDU2Bs9HNA34uP7vDukiE6uTbaudsdy": "5BVrxeUByi1xR2RKWjX5n7QpcSCPSUxQyYstqaYB1iwNGjfXc4GybkjSVBeRwbZ4FUNsBhchfeUQ96mdc814PvD3",
+        "HsLhgAiWvmJxBQNS6QohKNZNWM5DPnw1dSpxNoNtj8CG": "7EzJegjmu3uAdyhnKPhbV7R7MYLGnUWor1VAmA25Y2tCaExDGTZBxy3Z28AYNVcyKVNrLobtJm9K53kt3XHuVUP",
+        "CFHmSpivTZhryuN5EBizUghYaXMVG3ub8ququbn9rYL2": "5swbPgnvb2HHRwRppqccb6aKNzmtU19Cpimbd62tZQkLe2zM3VR7P5mDh2gSSEqB2tMrdkrQPuqPzKdv3ueQRXa4",
+        "3PuszJhURMXGxAMPS5bq5Rma9WJ8Zvon3B37gQM5XWqw": "2N6cFgKwT9wrWMAoiz8Su1G1gWohSbPgxyQnGBWoLEtmgfqXDHwHzdX7JCC3FW66rS5uGpjBobSyMTCqDGJFekXh",
+        "6ERyszWqUW8cX1DaEHiYXTR2QZCb4RAbgRos5mJFjqYP": "7rs1sbYemVBPpXeDEmHfJwpmn51JWjN3qJvXmpsp94BfwooUggZCPUUWR3jY5KPtseqbjcFLbXVkfQwiw9RpVYx",
+        "9pVAYojgfV3ka9WGrjFDf1wETnKUn4JQyR7Prj2cuykd": "v78HdRWjKdJujEW8DPhDUJ38NuMvEVqaEudUk7xo9hZjLzWBxepfo9Wn6q2nhRA5ZBrGt7VtHEYGM1JztgrWAob",
+        "Hcxa7dLUYzzB9y6gfJCczTUwmkraGy33teYkL6xqobhb": "5DvqGJERchXoGtwCv8s35DUt4iVUn9zLUhoNYtuUAe4uKMpsWpbttm7ZiEFLbq7x9Q9PnKFL26mvbJ6so3HBqpbM",
+        "7m7GqHFhbY9hbAQAqjV2cBEr97bGiq6gx88gfM6N4yk9": "4Cw3ZzdWh86o9KKCJvfwVAurYFopW8fY3RcnNrmdJr4WqnxNG1TqmARtNEcACNfCwcckajbXYBxLxR6By3yC1q5h"
+      },
+      "openedAt": 1796690673,
+      "opening": {
+        "at": "2026-12-08T00:45:24.535Z",
+        "finalizedSignatures": 27,
+        "groups": [
+          {
+            "id": "winner",
+            "slot": 530646753,
+            "oneMockUsdcUnsignedBuySlot": 530646755
+          },
+          {
+            "id": "identity-bot-IQ-05",
+            "slot": 530646756,
+            "oneMockUsdcUnsignedBuySlot": 530646759
+          }
+        ]
+      }
+    },
+    "8ce0cd73-b1ae-4554-8b7f-252f98d08181": {
+      "code": "C84F734380",
+      "size": 5,
+      "wave": 1,
+      "commitment": "f3afc7e89f34357f3848936d5aff567b8b2243a3368ac43e72c6eb4f6d77dca3",
+      "deadline": 1796695909,
+      "groups": [
+        {
+          "id": "winner",
+          "address": "AXtz6hzgPa2CZgzVFzmcs7b6LgfemEPPhBqJd2NbiNJX",
+          "legs": [
+            "8WkWg4QthjmSvKf2XZ1Uo6yPZ3HdyXgW2etn9GrRpcGb",
+            "DZ1AjnWBo851KbySnPQHLsxS484LN3dE1Yz4qWqgrCov",
+            "8PJBLhK7N6TTg75krmJaG2SdGXAPfU3gCbrQCa9AMVYU",
+            "4at3qkKWHyFpZwsBEjXo1j33mMDwJ1usDU1xsudp9FXd",
+            "4MmHgXuyNTC14g1qQ5rHr4Mb4p86ZyaSNztVN4dCN9Ep"
+          ]
+        },
+        {
+          "id": "identity-bot-IQ-03",
+          "address": "9U1TTkZo3C9V78Q1x4sTXDndHfKiAnjZa7LiN8ZFrCMq",
+          "legs": [
+            "GDgqvgaD6VYECSxNLXUtTgtnjmJ6wHsSKyNATd6VzTV9",
+            "phavHfcetKqz9ZSUMiDYLLLWccy74wsAV1gVCisDbin",
+            "EEx7qeK2LLA1ogYsc7e1uq1pG1bqgkbXQHfe7gcHh4Td",
+            "9X2ZGgf5KMcXTShVWs9fncqnLyj7F6zaaVKPjXYk5oCA",
+            "2eYqbJQy6w1pD7KP54H4mJNJ15dcncDmhw2CSc4e1qjq",
+            "A3FKMjfs4Y9rWz5zsTCoz741NMhbohGHzfuvFngci7mZ",
+            "GN5a3EUPyE9kYPbNgQF6NNCrShK3Cq6QzrC4cNzMKarh",
+            "78YvsTretFD6m25UyHuiaBhPoWPb5sB9LXvdUDcfK4hs",
+            "HzGXi3pDy16q4YLtNZTFULAQukCNFsbmUBpgnwS6AgHx",
+            "CVHoixaSueZPMYQSp1aYHqkwQPuVygsA2HK2g8XqUcr7",
+            "AchvE74NtpS6U9FMV6nonUGr4guhdHQPyFoMqeaK4jjw",
+            "3MCUqptjyqG5xWe9198Ar21rrvQHzpAG4wquBU9Sfv8S",
+            "G4V2Sysm1tB5QGBGeu7RbiKK73ejEw1Bsz6M2TKKHJ41",
+            "3LGijQ4EQdJUnSrBfxeU26UV63ctQ3paFYvpoUgdMpZL",
+            "GVn38WC1AiygUqU9ubgRLGLF5hhKghH8hBQ5x6Rn4cCv",
+            "zt3XF87sySqCp8DH7LDZsfd57seF1NX8GQhAQHiYTjj",
+            "DHe2puY6oTWPVoh2bpuobagd7jzRPNxxEgsq7kmAPoF8",
+            "63LSz5zVC49HNgXupRWdxonxrHHEYPV5rVVERNfUMrhH",
+            "H14b3Dg6rdGikjrUY8JUMfzJ4eaREeCua4oh8XHMTa53",
+            "FohdZwJKazgJnj1Tpg1KQSvRZDhsZ7q42td1KWQgap8h",
+            "CYSf4G5JtCGmJbyeBcpj6EQYP1MokT7fQuGqoa9buKNp",
+            "CzEwBccLDKYfoHZhm6zkvw6xCkVKUQhBVvbK9sknAdm4",
+            "9iVKCW7EyubJ79LuCX2sDYMdpCKB5DtVw39GxMRPmumQ",
+            "BTkQnpyCmEExxTsst2SqMiW9cyTDnTGMk3TRyYWsCThU",
+            "7hJ1Rz98sapYsRkB7GzqMGy1FPaeXxYa4tvBBGABeNof"
+          ]
+        }
+      ],
+      "phase": "OPEN",
+      "signatures": {
+        "commitment": "46XhuQxPGtnE2Ux3xFC386rncTTfjhNiegJkyz2S4a34yHQZ2rEin3Rf3ghaEyhTMAefe94XSzAywjiN6SJttpg8",
+        "winner": "4uM9qWj4TEo1scP1vkzBBF2Vg9MT3hT8fcuMNGxFfDRrVVszFvLGW5G51AQuqPE88oiRjuDiQZLTTMPQRn2a3P8M",
+        "8WkWg4QthjmSvKf2XZ1Uo6yPZ3HdyXgW2etn9GrRpcGb": "3AuDdxBjUhAeQYNw7Dm7dzeX3XPUnzteVpYpRoDgdZaWp7EEaZJEJTfrTQC28Tm6ABW9cLuvzenqnWx2HjuZ4vK6",
+        "DZ1AjnWBo851KbySnPQHLsxS484LN3dE1Yz4qWqgrCov": "3HALBhA7WXoYMFYQwWQiYe7aoPk8H6kAM3wshqp3bCVi9Pr4Gd8GZZ46Nctqsznik6GPS4GBE5PjpZDq2hK8E7m3",
+        "8PJBLhK7N6TTg75krmJaG2SdGXAPfU3gCbrQCa9AMVYU": "53ZJJXvmjNxRWVtLJEfeoeiF5bQ82eutzEerApx8HWZpdYE7wa9VdpvhdxtUA4Bv3gQBx6gWarn3tHjB5kaGCyzz",
+        "4at3qkKWHyFpZwsBEjXo1j33mMDwJ1usDU1xsudp9FXd": "2ATT6hnwRzSM7dnpdktN6M7iNj8MWbGPerNcRmXsgFsSR5htwphKfN8Y2qZVA8GoN8UGUoV6xSXA9Tyv1rRKiVZ9",
+        "4MmHgXuyNTC14g1qQ5rHr4Mb4p86ZyaSNztVN4dCN9Ep": "3wp1vkCVkTXZzeyWkbwFDVexzuDZ6KQDN2udwj9PMbSPnVPhjzk6yRmRdnWAd4WwKmToMYX4sbwi9aRqpH23Rymj",
+        "identity-bot-IQ-03": "4g4ZNXcxdLezpK7Qo9e6mQkN45TBEsMBGp3sNCHWeVmsFqnPnoncLusux2DbvkUN11DQ99j6QUXNdzPNJJEtZaUo",
+        "GDgqvgaD6VYECSxNLXUtTgtnjmJ6wHsSKyNATd6VzTV9": "2nbBLyqg426obEihDguTmjS1ou9LLH61fCsGRu44BiaDnKfPWgfP5KGorJDMN7BwDAHJ3hQpv8jmuGoPDUufryDb",
+        "phavHfcetKqz9ZSUMiDYLLLWccy74wsAV1gVCisDbin": "5CjheWNXYnkVmLL1iaxKKjbe5cdG1pw7HGk6tQBEDTRMTahKwbHKiVKR2mq5BEfHrfzhSNNbAuQ1xCzereDRF3Hx",
+        "EEx7qeK2LLA1ogYsc7e1uq1pG1bqgkbXQHfe7gcHh4Td": "a1iKmWxAE5abFDX85n1hAY3bTcbrsjny4qDbUCsQep7aWbwvfBWJF6rFKK5v5YtJGgBjFLnjvDWWM4PeBPg7uev",
+        "9X2ZGgf5KMcXTShVWs9fncqnLyj7F6zaaVKPjXYk5oCA": "KK1uKBQwZwH6NRsUAwZrVHM4anqGVLXjeSP3yigfB75bpV9agh3Yq9prRpASFL4k2faxRYDuxU1WGndN9CGWcZ8",
+        "2eYqbJQy6w1pD7KP54H4mJNJ15dcncDmhw2CSc4e1qjq": "4bfk1QrX1u5odY8eXZWzfThRoS11D4gZRc75sNTJxvTvYuyBFFF92cSXQVZE33d9aHbiZMwCojHwGLbou9Ke3WEg",
+        "A3FKMjfs4Y9rWz5zsTCoz741NMhbohGHzfuvFngci7mZ": "4UkFKsFHrPezHyZWYKzm76PknXwUEod3BMA5fgJFyPAe9FPvQ8Gvy1zFe95voHANTiuD6FLYpS22Eq5bx7u4p5wr",
+        "GN5a3EUPyE9kYPbNgQF6NNCrShK3Cq6QzrC4cNzMKarh": "3ma4RF9SbQvz2kPLMxqzxzuM17cCCNzBxTcNA6VA9YpwENVPcGvs1TXTcja6PQCmKWHpFpxVLHgMUpqBCSV1cZ8v",
+        "78YvsTretFD6m25UyHuiaBhPoWPb5sB9LXvdUDcfK4hs": "63k9Xpvk88Lzyxv6hPuGzGJ7BjKvLAwmfefBEdtnbJ1ac4j2FR89RVoSN3x94HAUM1HrKVTs6z43uMUWNVvfuNXk",
+        "HzGXi3pDy16q4YLtNZTFULAQukCNFsbmUBpgnwS6AgHx": "3xki1hTcWuyDGdskjzphAysF3V6jyyt7hAB73fUaC22mNnA1337z8vo9igqbkkpDBypbQuohptpqwJ2Bszqr7wAn",
+        "CVHoixaSueZPMYQSp1aYHqkwQPuVygsA2HK2g8XqUcr7": "5Z644YChaptR176xKyzjpbeB3gHRq4fhPP4odvWQFBr8JpEZ3y6T7AJobLq387923ycwfwVGxKeKFLmdiNjUiv3F",
+        "AchvE74NtpS6U9FMV6nonUGr4guhdHQPyFoMqeaK4jjw": "2oNedCSgnZetRc2bBspTQDjiNpmCrLzDUvVEthaiYU55Z1Cc2We8Tcxekygo5i4urbwe48k4h1L93CDCGNPEBwaH",
+        "3MCUqptjyqG5xWe9198Ar21rrvQHzpAG4wquBU9Sfv8S": "2YNvxiDnhXdBCaNEF4B7cr1WTShRcQrejKX8rMfxRfBTie525td4ivf9EfKakpqYfzSBQbRvDYfoYtm3mC5mNYBR",
+        "G4V2Sysm1tB5QGBGeu7RbiKK73ejEw1Bsz6M2TKKHJ41": "5Mk8k5qNcN7p8WxRUTfhRd3HTGKUftYLGQDZwnHUBsQ3g8Wn23GzZhcphvhPsDECzdFciKPPF9frndtV9aHGiwbb",
+        "3LGijQ4EQdJUnSrBfxeU26UV63ctQ3paFYvpoUgdMpZL": "5P1cE13oZ6SfgdJAESYKckNW7tuXpcAWQgyMWFEZVnv2k5q8ErMAf6cdNzLP6ieuvmUS86T5NYrbWFr8aTY41YYR",
+        "GVn38WC1AiygUqU9ubgRLGLF5hhKghH8hBQ5x6Rn4cCv": "4jS4L4Kqjao1hCzYNttmUopdQqgSjMNzZuZ1pnp78oMieE7VYgSCXP2MFHTqyeCk6ZbFaf48Azki1NUgw2FuLX85",
+        "zt3XF87sySqCp8DH7LDZsfd57seF1NX8GQhAQHiYTjj": "4C5PzU5tWWU9WXKyRJGnTVKLuEcjn2nd8U5Kx2mFnRGBgWmkfVEFRsyTvRrtMrJfnTzfwHeKP6VrwBjNfooqBEiY",
+        "DHe2puY6oTWPVoh2bpuobagd7jzRPNxxEgsq7kmAPoF8": "5mcWTh8ZuNo9ao6136eMUfcNaxtTzaFPzpHWvVXxTBUxY4FZtKRvQZVWKYiBJnqyu4E1uVxs63ioy1KcnhzN5Di",
+        "63LSz5zVC49HNgXupRWdxonxrHHEYPV5rVVERNfUMrhH": "65UpZqG9adqQnEyd3oVEjYB4o5EVsLAKAkYnonvJu4KSPFg1iKmqVNLoirwF5ZScXVWg4aH5siwmVroYWwQ5ZiWM",
+        "H14b3Dg6rdGikjrUY8JUMfzJ4eaREeCua4oh8XHMTa53": "2eRvKEFwK2ifV7DQRxBVVtFaehBK7qwgBUQZS3SnK3Hpf6nq956jxcFZv9zYur4L3maxuLb3txc1whvF1yQSLEQR",
+        "FohdZwJKazgJnj1Tpg1KQSvRZDhsZ7q42td1KWQgap8h": "64QavBixZsJ9zLL1oVj4J7VzhDm14rPWjMkKirqwYAMeiUQXz5QV6sF56RgifHNTCceHwXBnw9QsXjxX54JMankq",
+        "CYSf4G5JtCGmJbyeBcpj6EQYP1MokT7fQuGqoa9buKNp": "YrTLTcsMHUASRnUrz7ZDL4wUq256TCyGwyNeFYvHZwEcn4GWYmq2ERcW91aKzmS7n7peaDk65MV7ZCzca89Lwbf",
+        "CzEwBccLDKYfoHZhm6zkvw6xCkVKUQhBVvbK9sknAdm4": "5RTGZAXBaio9Eaxoc2DcFt1871LEdQqw5xCsuC4pncbBvjYgXk2soxRhqd4Fh1R9Hpvipmfc9Bc4Ybv6o1aQL6Fc",
+        "9iVKCW7EyubJ79LuCX2sDYMdpCKB5DtVw39GxMRPmumQ": "4QcHRWVUdFgewzDVV6vtuDr7igbH4JCwSfmsts3ronep8Nwhj44cDPhRkAJ7GrtGq9GDnYeSQChvFaeEchf6YUbc",
+        "BTkQnpyCmEExxTsst2SqMiW9cyTDnTGMk3TRyYWsCThU": "5VAyQPND6zK9w3BFWMWCprbw7758Pv7PRZPiXYqy2tfjSkJSoHzNywpR3dpbFenhuzqDpm6VP8msjWjAybMYmgHW",
+        "7hJ1Rz98sapYsRkB7GzqMGy1FPaeXxYa4tvBBGABeNof": "5ud5KLA3vkQuvyFaKiMg9n6n3z9QDCndiCJFoiETAQYrjJgjKnvMhp98LzNFL3vMLVrmfp88GA4BhAF4DN4JKq2C"
+      },
+      "openedAt": 1796691603,
+      "opening": {
+        "at": "2026-12-08T01:00:41.422Z",
+        "finalizedSignatures": 33,
+        "groups": [
+          {
+            "id": "winner",
+            "slot": 530650575,
+            "oneMockUsdcUnsignedBuySlot": 530650579
+          },
+          {
+            "id": "identity-bot-IQ-03",
+            "slot": 530650580,
+            "oneMockUsdcUnsignedBuySlot": 530650581
+          }
+        ]
+      }
+    },
+    "b15976d9-38a8-4925-9f11-a77e149af333": {
+      "code": "87F81C3C30",
+      "size": 2,
+      "wave": 2,
+      "commitment": "feb4ee5e6a434f7b688a8d1337d38258e3eea7662f4bbedb43e487aa34fd82f2",
+      "deadline": 1796696809,
+      "groups": [
+        {
+          "id": "winner",
+          "address": "3dL7Gs8dabfFheUw5GbJzkuezjPBgwCYEgTf3zg92J8F",
+          "legs": [
+            "ih2n4nQAzUzuWF2wJxAYQrEYx18iMT8EkcxBPupoazu",
+            "3aJEZVCjbHZthf1qxWg5E1xokdwWT3ySVaRNkRa3qCae"
+          ]
+        },
+        {
+          "id": "identity-bot-IQ-01",
+          "address": "CN3YHkwsNSPUYqCo7XfKzmFAZ1B9RQeBCh3r5XsS1Zun",
+          "legs": [
+            "BXSxwyGUFpPGZ619s55nQSfLTbQZASHauzp3jWq5ANoX",
+            "6etfGynF2nFpUfn9YZui1SrgdJMXS6eAHr4rpLWUHAjW",
+            "J2vVCvkEhqWwqNnYShWa522P7Jv4yBgMWeUAuqBh4Mm6",
+            "EAkJMt2qMt3hDcTM7vEf43Kk5LjPUwsK5qiYyX37jUnB",
+            "4781ra2agH51429PHESShZ8eCCnyXNMB6dGZVP61kHto",
+            "8aQB1izHoBsqaxKUgv3LbYajTn2BRt6Qu7FvGoWEJ68a",
+            "B697pJbrz2Pe4PDnQSkiYHQcmXdL5mAopUF8knSHL7qJ",
+            "6xfMoowKSY7rF82JE6fs2B5sMXYtv5WB8H5vtfKV2wsc",
+            "FdJjEnfcUYx9MrrtSQ4P8tqhPVDgpvZA8kA78P3kKaNw",
+            "4FekzfmZA4f2v4CKmfxTyXKAZ4H76YAP8adTJDzd2DYd"
+          ]
+        }
+      ],
+      "phase": "OPEN",
+      "signatures": {
+        "commitment": "2shY4F8f7XFwvuiFg57HUzj5YhfSHQYetjymTPYf6ATZJwoBgmRXqho6pGcboK7YAYiNtT22hZAV7NjL2WwebGHs",
+        "winner": "5wmmZfXhdXVbfDand4ZkR8vjA4B6ZE5jZxmm8xZUu3fEDtMwexxX6X2iXhSdh1H9rZvW5TMGXgs5xm3C4Yzf3ijm",
+        "ih2n4nQAzUzuWF2wJxAYQrEYx18iMT8EkcxBPupoazu": "2u9vpMtLMq1VDEN3X2rYSHdoSsMWAqA5b5NzG7E8dH8qK8UyTYTYaaM2um3yQXj5GW3Xy1BLCLmKP5GmskaUj5X9",
+        "3aJEZVCjbHZthf1qxWg5E1xokdwWT3ySVaRNkRa3qCae": "66qXyKRpkyUvUE4eqty4uSg2cvKu6zPdgiguGNqeyLwkwoZx3fu83szCQ51kvwiNc8nFXYAvt2CSuQX72c3ZLUHW",
+        "identity-bot-IQ-01": "26AzYW6p3DMyziyJd1fZ3JA7tLbtCvj26Tg1jrM161FKUoWpaR5zNU4LzoQhNQdgK98an7neHwDaip8oVi2WyQnc",
+        "BXSxwyGUFpPGZ619s55nQSfLTbQZASHauzp3jWq5ANoX": "33jFCN2o4ebVtWcTmVsrzikk2DovUPpHJZ52nt2SiZ2rG6o3mdZVZfjyr7F9PmcSs6DRWXWiHjJxKXnwp2zDge3p",
+        "6etfGynF2nFpUfn9YZui1SrgdJMXS6eAHr4rpLWUHAjW": "FinRUA6Jpb5FNQUDPoPSiXMoN3LgpV8uLkQFjgpKzJaHBcZb8mqMfF78ogvkXQ4pHTERe3wr63TKdydiLP8rt8n",
+        "J2vVCvkEhqWwqNnYShWa522P7Jv4yBgMWeUAuqBh4Mm6": "5wN1XhCFJQqHMqWcewN1fZvVh2kFLUoKesw26H97wekCf4DkYru4ReHV9QEo1eLWuotWgN9KbX358391vuPMm9sv",
+        "EAkJMt2qMt3hDcTM7vEf43Kk5LjPUwsK5qiYyX37jUnB": "23B7q7m9p8ppa3HcjDM9DkymHehdK2jB96et5NtUZtwTjRiQFbypmCG63YoWeXtsoJZJEAxFXKKjeAeF7KNH1eAo",
+        "4781ra2agH51429PHESShZ8eCCnyXNMB6dGZVP61kHto": "3bZ3NSKdZzkpUNyiK84uQwNc7QvDbXWgm2YSacE9zD5Q93Ucvm9Y3c229hcdRSEFemMqfqk3hU7ZBziWcMWC4WhU",
+        "8aQB1izHoBsqaxKUgv3LbYajTn2BRt6Qu7FvGoWEJ68a": "3aPqr8oUu8KNNz1zZHhXTC1Jy6CpoEnkhjjkEDZCpNsza6MVqsBCk7iih7W8QahGGAv6S5E4tmb4Aujdr9X5pkAa",
+        "B697pJbrz2Pe4PDnQSkiYHQcmXdL5mAopUF8knSHL7qJ": "2MTS7xwFjEoW95Ncbjg44ZFkwMBJZj4hvLmTEmaMFrF8vpoKxLh7qXn7pV2MjBD2mxprEu3T6T7dEyEgJnHG6RAZ",
+        "6xfMoowKSY7rF82JE6fs2B5sMXYtv5WB8H5vtfKV2wsc": "5LQogoEvopod1mkneLfVHDskTAAxBYLkXk8gaqc57MqWfERQzieVc4Cfht8Kk55fgBmzCWnr3Dift9naUBnpztq7",
+        "FdJjEnfcUYx9MrrtSQ4P8tqhPVDgpvZA8kA78P3kKaNw": "2vinurBycGGEjmNoT3uvfGT28U6LBxxdjn1D7pmguNtXMAsm5TxmfCywJ4aWJQjLqJp2geaD6BWpoEQFLwM52Afy",
+        "4FekzfmZA4f2v4CKmfxTyXKAZ4H76YAP8adTJDzd2DYd": "4BbPJr4XGuQz59hi6DT7b9xG6pEbZAnvE3izHrbQj4nLiDMmrQ3kPLJHHExZDistiJeRp6tshJo9Qx5F1cMHUmVE"
+      },
+      "openedAt": 1796692396,
+      "opening": {
+        "at": "2026-12-08T01:14:00.764Z",
+        "finalizedSignatures": 15,
+        "groups": [
+          {
+            "id": "winner",
+            "slot": 530653908,
+            "oneMockUsdcUnsignedBuySlot": 530653911
+          },
+          {
+            "id": "identity-bot-IQ-01",
+            "slot": 530653911,
+            "oneMockUsdcUnsignedBuySlot": 530653915
+          }
+        ]
+      }
+    }
+  },
+  "checkedAt": "2026-12-08T01:24:29.897Z",
+  "heartbeat": 1796693070748
+}

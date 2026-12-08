@@ -1,0 +1,115 @@
+{
+  "checkedAt": "2026-12-07T17:16:27.526Z",
+  "browser": "158.0.8127.38",
+  "viewports": [
+    {
+      "width": 320,
+      "theme": "dark",
+      "dossiers": 5,
+      "stages": 5,
+      "overlaps": 0,
+      "horizontalOverflow": false
+    },
+    {
+      "width": 320,
+      "theme": "light",
+      "dossiers": 5,
+      "stages": 5,
+      "overlaps": 0,
+      "horizontalOverflow": false
+    },
+    {
+      "width": 390,
+      "theme": "dark",
+      "dossiers": 5,
+      "stages": 5,
+      "overlaps": 0,
+      "horizontalOverflow": false
+    },
+    {
+      "width": 390,
+      "theme": "light",
+      "dossiers": 5,
+      "stages": 5,
+      "overlaps": 0,
+      "horizontalOverflow": false
+    },
+    {
+      "width": 768,
+      "theme": "dark",
+      "dossiers": 5,
+      "stages": 5,
+      "overlaps": 0,
+      "horizontalOverflow": false
+    },
+    {
+      "width": 768,
+      "theme": "light",
+      "dossiers": 5,
+      "stages": 5,
+      "overlaps": 0,
+      "horizontalOverflow": false
+    },
+    {
+      "width": 1024,
+      "theme": "dark",
+      "dossiers": 5,
+      "stages": 5,
+      "overlaps": 0,
+      "horizontalOverflow": false
+    },
+    {
+      "width": 1024,
+      "theme": "light",
+      "dossiers": 5,
+      "stages": 5,
+      "overlaps": 0,
+      "horizontalOverflow": false
+    },
+    {
+      "width": 1440,
+      "theme": "dark",
+      "dossiers": 5,
+      "stages": 5,
+      "overlaps": 0,
+      "horizontalOverflow": false
+    },
+    {
+      "width": 1440,
+      "theme": "light",
+      "dossiers": 5,
+      "stages": 5,
+      "overlaps": 0,
+      "horizontalOverflow": false
+    }
+  ],
+  "journeys": [
+    {
+      "pool": "clubs",
+      "candidates": 10,
+      "action": "Shortlist selection and confirmed lock",
+      "publicFields": [
+        "id",
+        "name"
+      ]
+    },
+    {
+      "pool": "players",
+      "candidates": 10,
+      "action": "Shortlist selection and confirmed lock",
+      "publicFields": [
+        "id",
+        "name"
+      ]
+    },
+    {
+      "action": "Live spectator view",
+      "format": 5,
+      "publicFields": [
+        "id",
+        "name"
+      ]
+    }
+  ],
+  "errors": []
+}

@@ -1,0 +1,25 @@
+{
+  "checkedAt": "2026-12-07T15:48:21.658Z",
+  "baseline": "2b4e2e0",
+  "branch": "codex/hackathon-overhaul",
+  "node": "v24.15.0",
+  "automatedTests": {
+    "total": 78,
+    "passed": 78,
+    "failed": 0
+  },
+  "lint": "passed, zero warnings permitted",
+  "typecheck": "passed",
+  "nextProductionBuild": "passed",
+  "productionRegistryAdvisories": 0,
+  "cleanProductionInstall": true,
+  "localBackupTablesMatched": 14,
+  "protectedEvidenceFilesHashMatched": 5,
+  "checkedTextFiles": 182,
+  "credentialPatternMatches": [],
+  "reviewDocuments": 14,
+  "localDocumentLinksChecked": 130,
+  "browserVerification": "post-remediation-browser.json",
+  "state": "Local review candidate",
+  "newSignedDevnetTransactions": 0
+}

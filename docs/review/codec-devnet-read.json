@@ -1,0 +1,28 @@
+{
+  "checkedAt": "2026-12-07T15:43:11.506Z",
+  "cluster": "devnet",
+  "balanceCommitment": "finalized",
+  "balanceSlot": 530510989,
+  "balances": [
+    {
+      "role": "engineering builder",
+      "address": "Hk9Q71GVHUkcXiPMGbBueGxUF8ycfcfFYwecbpRH8kAx",
+      "lamports": 983951675,
+      "mockUsdcRaw": "818007235"
+    },
+    {
+      "role": "engineering trader",
+      "address": "4YWqm74QAAxLhe1QHyJGv4PSQJmAhhsg8NLH99sVXB9e",
+      "lamports": 7950000,
+      "mockUsdcRaw": "1783557"
+    }
+  ],
+  "tokenAmountCheck": "SPL decoder matched the raw six-decimal amount for both engineering collateral accounts",
+  "archivedSdkRead": {
+    "address": "a9sXAcJkvue9UShXiXQMVhCg8gLf95UrT9k9QDa9HAY",
+    "label": "John Terry",
+    "side": "YES",
+    "resolved": true
+  },
+  "signedTransactions": 0
+}
