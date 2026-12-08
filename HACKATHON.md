@@ -4,7 +4,7 @@
 
 ## Review the product
 
-- Open the public product to play or inspect the recorded markets. The earlier captioned review capture is available as supporting evidence. The README includes setup and an idempotent archive import. [Live product](https://playinferiq.com) · [Existing review capture](docs/review/infer-iq-demo.webm) · [Setup](README.md)
+- Open the public product to play or inspect the recorded markets. The README includes setup and an idempotent archive import. [Live product](https://playinferiq.com) · [Setup](README.md)
 - Play a five-round match with a second independent browser at [Practice](https://playinferiq.com/play). The [arena](https://playinferiq.com/arena) runs funded autonomous battles on its hosted worker.
 - Open VANTIQ’s archived identity market, select a candidate and inspect the recorded price and public clues at a timestamp. The match receipt shows the eventual disclosure. [Identity market](https://playinferiq.com/markets/67ac72b0-268e-48c2-af9f-9eef647d40d9?group=identity-bot-IQ-01) · [Receipt](https://playinferiq.com/receipt/67ac72b0-268e-48c2-af9f-9eef647d40d9)
 - For a current battle, choose **Trade** in the Arena, select an outcome and connect a devnet wallet. The ticket offers Buy/Sell and YES/NO. Historical engineering evidence covers all six SDK swap directions. [Arena](https://playinferiq.com/arena) · [Archived winner market](https://playinferiq.com/markets/e709b477-dd5d-415f-83df-078ddd680f90)
@@ -39,6 +39,6 @@ Commit `2b4e2e0` already contained the hero, themes and a tab-local practice pro
 
 **Technical review.** Run the receipt verifier, compare the canonical SHA-256 inputs with the finalized memo, inspect group leg indices and cutoff timestamps, recompute the six locked submissions, then compare the winning mint burn with the mock-USDC credit. Run the two-browser journey separately to see human privacy, persistence, timed scoring and rematch. [Test report](docs/TEST_REPORT.md)
 
-**Submission status.** The live product is deployed. Public source and a short demo are required for the PREDICT bounty. The captioned review capture above is available. Use the public repository, working deployment and existing demo for the registered team submission. [Submit Project](https://hackathons.solana.com/hackathons/perps-and-prediction-markets/submit) [Official event](https://hackathons.solana.com/hackathons/perps-and-prediction-markets) · [Sponsor guide](https://predict-pm-amm.dev/hackathon.md)
+**Submission status.** The live product is deployed. Public source and a short demo are required for the PREDICT bounty. The launch film is pending owner approval. [Submit Project](https://hackathons.solana.com/hackathons/perps-and-prediction-markets/submit) · [Official event](https://hackathons.solana.com/hackathons/perps-and-prediction-markets) · [Sponsor guide](https://predict-pm-amm.dev/hackathon.md)
 
 The event closes on **December 8, 2026 at 21:00 UTC**. The hosted release and finalized opening evidence are available for review. [Review and acceptance gates](docs/REVIEW_REPORT.md)
