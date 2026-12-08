@@ -1,3 +1,4 @@
+import { retiredClue } from "./public-clues.ts";
 import { createHash, randomBytes, randomInt, randomUUID } from "node:crypto";
 import {
   buildIndex,
@@ -288,6 +289,20 @@ function prepareRound(room: LiveRoom) {
     };
   }
 }
+// Re-offer only unchosen menus left open by the previous release.
+export function refreshPendingOffers(room: LiveRoom) {
+  const g = room.game;
+  if (!g || g.finished || g.revealed) return;
+  const pending = Object.entries(g.choices).filter(([, choice]) =>
+    !choice.selected && choice.options.some(retiredClue),
+  );
+  if (!pending.length) return;
+  const index = buildIndex(g.cards);
+  for (const [id, choice] of pending) {
+    const card = g.cards.find((c) => c.id === g.assignments[id])!;
+    choice.options = offer(card, g.cards, g.history.filter((c) => c.target === id), g.round, index);
+  }
+}
 function revealIfReady(g: Game, at: number) {
   if (
     g.revealed ||
@@ -422,7 +437,8 @@ export function playerAction(
     const clue = g.history.find((c) => c.id === a.clue && c.target === target);
     requireRule(clue, "Select a public clue from this opponent.");
     const index = buildIndex(g.cards),
-      original = index.get(clue.id)!;
+      original = index.get(clue.id);
+    requireRule(original, "Choose a current football clue for a deep dive.");
     const refinement = describe(card)
       .filter(
         (c) =>

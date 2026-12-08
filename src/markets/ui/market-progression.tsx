@@ -321,7 +321,7 @@ export function MarketProgression({
           <p>
             {state.preMatch !== null
               ? "The first public clues appear during Round 1."
-              : "No public clues at this stage."}
+              : "No public football clues listed for this stage."}
           </p>
         )}
         {inspect === 3 && state.completed >= 3 && (

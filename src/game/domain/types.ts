@@ -88,6 +88,7 @@ export type ClueFamily =
   | "identity";
 
 export type CluePredicate =
+  | Readonly<{ kind: "campaign"; clubs: readonly string[] }>
   | Readonly<{
     kind: "all";
     predicates: readonly CluePredicate[];

@@ -1,3 +1,4 @@
+import { presentRoom } from "./public-clues.ts";
 import { database } from "./db.ts";
 import { requireRule, type RoomView } from "./types.ts";
 import { tradingFrom, type MarketJob } from "../markets/model.ts";
@@ -176,7 +177,7 @@ export async function publicReceipt(match: string) {
     "Private room.",
     403,
   );
-  return result;
+  return presentRoom(result);
 }
 export async function agentStats(id: string) {
   const db = await database();

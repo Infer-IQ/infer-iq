@@ -138,6 +138,8 @@ export function doesClueApplyToCard(
   card: FootballClubCard,
 ): boolean {
   switch (predicate.kind) {
+    case "campaign":
+      return predicate.clubs.includes(card.id);
     case "all":
       return predicate.predicates.every((part) => doesClueApplyToCard(part, card));
     case "country":

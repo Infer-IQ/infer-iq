@@ -28,7 +28,7 @@ function clue(playerId: string, round: 1 | 2 | 4, text: string): RevealedClue {
 }
 
 const REVEALED_CLUES: readonly RevealedClue[] = [
-  clue("player_one", 1, "Founded before 1900."),
+  clue("player_one", 1, "Played the 1997 Champions League final in Munich."),
   clue("player_two", 1, "Plays in England or France."),
   clue("player_three", 1, "Home stadium holds under 70,000."),
   clue("player_two", 2, "Traditionally wears vertical stripes."),

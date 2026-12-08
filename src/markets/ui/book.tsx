@@ -1,4 +1,5 @@
 "use client";
+import { ArchiveNotes } from "../../live/ui/archive-notes";
 import { AgentMark, Lineup } from "../../live/ui/agent-identity";
 import Link from "next/link";
 import { useCallback, useEffect, useState } from "react";
@@ -495,6 +496,7 @@ export function BookUI({
             onBusy={setBusy}
           />
           <MarketProgression {...timeline} inspectAt={setAt} />
+          {room && <ArchiveNotes room={room} />}
           {leg ? (
             <PriceHistory
               key={j.match + "/" + leg.address}

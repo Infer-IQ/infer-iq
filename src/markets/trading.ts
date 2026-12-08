@@ -1,3 +1,4 @@
+import { presentRoom } from "../live/public-clues.ts";
 import {
   ComputeBudgetProgram,
   PublicKey,
@@ -157,7 +158,7 @@ export async function marketBook(match: string, includeRoom = false) {
     saved?.match?.id === match &&
     saved.code === j.code &&
     (!saved.match.result || canReveal)
-      ? saved
+      ? presentRoom(saved)
       : null;
   let publicRoom: RoomView | null = null;
   if (
@@ -167,7 +168,7 @@ export async function marketBook(match: string, includeRoom = false) {
   ) {
     const r = await readRoom(db, j.code);
     if (r.game?.id === match && (!r.game.result || canReveal))
-      publicRoom = view(r, null, Date.now(), true);
+      publicRoom = presentRoom(view(r, null, Date.now(), true));
   }
   return {
     job: j,

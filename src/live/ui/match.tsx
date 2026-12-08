@@ -1,4 +1,5 @@
 "use client";
+import { ArchiveNotes } from "./archive-notes";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useState } from "react";
@@ -498,6 +499,7 @@ export function Results({ r }: { r: RoomView }) {
           </li>
         ))}
       </ol>
+      <ArchiveNotes room={r} />
       {m.own && (
         <details>
           <summary>Your prediction history</summary>

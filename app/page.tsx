@@ -47,13 +47,22 @@ type Phase = {
   visualDetail: string;
 };
 
+const footballClues = ["Reached three straight European Cup finals", "Won the UEFA Cup or Europa League", "Has competed in Serie A"];
+const musicClues = ["Features on Wizkid’s “Essence”", "Co-wrote “Lift Me Up”", "Won a Grammy for “Wait for U”"];
+const movieClues = ["Adapted from Margot Lee Shetterly’s book", "Follows NASA’s Mercury program", "Oscar-nominated adapted screenplay"];
+const archiveRound = [
+  { agent: "IQ-01", clue: "Lifted the European Cup or Champions League" },
+  { agent: "IQ-04", clue: "Won the UEFA Cup or Europa League" },
+  { agent: "IQ-03", clue: "Made the last 16 during Porto’s 2003/04 Champions League run" },
+].map(({ agent, clue }) => ({ agent: agents.find((a) => a.id === agent)!, clue }));
+
 const categories: Category[] = [
   {
     id: "mix",
     label: "Culture Mix",
     index: "00",
     descriptor: "A shared signal, still unresolved.",
-    clues: ["European", "Released after 2015", "Award winner"],
+    clues: [footballClues[0], musicClues[0], movieClues[0]],
     confidence: "??? — 50%",
     confidenceNote: "Evidence gathering",
     pool: ["Football", "Music", "Movies"],
@@ -64,11 +73,7 @@ const categories: Category[] = [
     label: "Football",
     index: "01",
     descriptor: "The archive narrows around the game.",
-    clues: [
-      "European club",
-      "Won continental silverware",
-      "Founded before 1900",
-    ],
+    clues: footballClues,
     confidence: "??? — 50%",
     confidenceNote: "Pattern forming",
     pool: ["Football Clubs", "Football Players"],
@@ -79,7 +84,7 @@ const categories: Category[] = [
     label: "Music",
     index: "02",
     descriptor: "A rhythm appears through the distortion.",
-    clues: ["Debuted after 2010", "Award winner", "African artist"],
+    clues: musicClues,
     confidence: "??? — 75%",
     confidenceNote: "Signal sharpened",
     pool: ["Artists", "Albums", "Songs"],
@@ -90,7 +95,7 @@ const categories: Category[] = [
     label: "Movies",
     index: "03",
     descriptor: "The frame has almost given it away.",
-    clues: ["Released after 2015", "Award-winning", "Based on a true story"],
+    clues: movieClues,
     confidence: "LOCKED",
     confidenceNote: "Decision committed",
     pool: ["Films", "Actors", "Characters"],
@@ -104,7 +109,7 @@ const heroCategories: HeroCategory[] = [
     label: "Music",
     index: "02",
     art: "/hero/music-card.webp",
-    clues: ["Debuted after 2010", "Award winner", "African artist"],
+    clues: musicClues,
     prediction: "???",
     confidence: "75% SURE",
   },
@@ -113,7 +118,7 @@ const heroCategories: HeroCategory[] = [
     label: "Football",
     index: "01",
     art: "/hero/football-card.webp",
-    clues: ["European", "Won continental silverware", "Founded before 1900"],
+    clues: footballClues,
     prediction: "???",
     confidence: "50% SURE",
   },
@@ -122,7 +127,7 @@ const heroCategories: HeroCategory[] = [
     label: "Movies",
     index: "03",
     art: "/hero/movies-card.webp",
-    clues: ["Released after 2015", "Award-winning", "Based on a true story"],
+    clues: movieClues,
     prediction: "???",
     confidence: "75% SURE",
   },
@@ -759,11 +764,11 @@ export default function Home() {
           </div>
           <div className="room-demo">
             <div className="room-demo__header">
-              <span>Round 2 · Public reveal</span>
-              <strong>6 Dec 2026</strong>
+              <span>Round 1 · Football Clubs</span>
+              <strong>8 Dec 2026</strong>
             </div>
             <div className="room-demo__players">
-              {[agents[0], agents[4], agents[1]].map((agent) => (
+              {archiveRound.map(({ agent }) => (
                 <div key={agent.id}>
                   <SeatName seat={{ name: agent.name, agent: agent.id }} />
                   <i>Hidden card</i>
@@ -772,13 +777,13 @@ export default function Home() {
             </div>
             <div className="room-demo__clues">
               <span>PUBLIC CLUES</span>
-              <div><i /> VANTIQ · Born between October and December</div>
-              <div><i /> QUANTIQ · Born between January and June</div>
-              <div><i /> RAZIQ · Born between April and June</div>
+              {archiveRound.map(({ agent, clue }) => (
+                <div key={agent.id}><i /> {agent.name} · {clue}</div>
+              ))}
             </div>
             <div className="room-demo__private">
               <span>Who was VANTIQ holding?</span>
-              <Link className="text-button" href="/markets">Inspect market history <ArrowIcon /></Link>
+              <Link className="text-button" href="/markets/ecd1b089-8fd7-4042-86c2-cd16df65562c?group=identity-bot-IQ-01">Inspect market history <ArrowIcon /></Link>
             </div>
           </div>
         </section>

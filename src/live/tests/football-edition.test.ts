@@ -11,7 +11,10 @@ import {
 import { decisions } from "../reason.ts";
 import { begin, makeRoom, makeSeat, view } from "../engine.ts";
 import { agents } from "../profiles.ts";
-import type { PublicClue } from "../types.ts";
+import type { PublicClue, RoomView } from "../types.ts";
+import { readFileSync } from "node:fs";
+import { presentRoom, retiredClue } from "../public-clues.ts";
+import { refreshPendingOffers } from "../engine.ts";
 
 for (const deck of ["players", "clubs"] as const) {
   test(
@@ -71,7 +74,7 @@ for (const deck of ["players", "clubs"] as const) {
             }
           }
         }
-      assert.ok(dates / count < 0.15);
+      assert.equal(dates, 0);
       assert.ok(shared / count > 0.9);
       t.diagnostic(
         JSON.stringify({
@@ -137,4 +140,50 @@ test("agents interpret competition clues against the public shortlist without as
   const action = decisions(m, seats, agents[0].id, "predict")[0];
   assert.equal(action.card, kaka.id);
   assert.ok(m.cards.every((c) => Object.keys(c).length === 2));
+});
+
+test("archived football notes stay out of the evidence that traders saw", () => {
+  const fixtures: { room: RoomView }[] = JSON.parse(readFileSync(
+    new URL("../../../docs/review/market-archive.json", import.meta.url), "utf8",
+  ));
+  const original = fixtures.find(({ room }) => room.code === "F90D3F348A")!.room;
+  const before = JSON.stringify(original);
+  const archive = presentRoom(original).match!;
+  const m = original.match!;
+  assert.ok(m.history.some(retiredClue));
+  assert.deepEqual(archive.history, m.history.filter((c) => !retiredClue(c)));
+  assert.deepEqual(archive.result!.reveals, m.result!.reveals.filter((c) => !retiredClue(c)));
+  assert.equal(archive.commitment, m.commitment);
+  assert.deepEqual(archive.cards, m.cards);
+  assert.equal(archive.result!.receipt, m.result!.receipt);
+  assert.equal(archive.archiveNotes?.length, 3);
+  for (const note of archive.archiveNotes!) {
+    assert.equal(m.result!.assignments[note.target], note.card);
+    assert.ok(describe(catalog.find((c) => c.id === note.card)!).some((c) => c.text === note.text));
+  }
+  const beforeDisclosure = presentRoom({
+    ...original, match: { ...m, result: null, phase: "verifying", cards: m.cards.map(({id, name}) => ({id, name})) },
+  }).match!;
+  assert.equal(beforeDisclosure.archiveNotes, undefined);
+  assert.equal(beforeDisclosure.result, null);
+  assert.equal(beforeDisclosure.history.some(retiredClue), false);
+  assert.equal(JSON.stringify(original), before);
+});
+
+test("resuming an earlier round refreshes unchosen menus and preserves a confirmed clue", () => {
+  const seats = agents.slice(0, 2).map((a) => makeSeat("bot-" + a.id, a.name, a.id));
+  const r = makeRoom("MENUS", seats[0], 2, "players");
+  r.seats = seats;
+  begin(r, 100);
+  const g = r.game!;
+  const old = { field: "calendar", text: "Earlier calendar clue", id: "calendar/earlier" };
+  for (const choice of Object.values(g.choices)) choice.options = [old];
+  g.choices[seats[0].id].selected = old.id;
+  const commitment = g.commitment;
+  refreshPendingOffers(r);
+  assert.equal(g.choices[seats[0].id].selected, old.id);
+  assert.deepEqual(g.choices[seats[0].id].options, [old]);
+  assert.equal(g.choices[seats[1].id].options.length, 4);
+  assert.ok(g.choices[seats[1].id].options.every((c) => !retiredClue(c)));
+  assert.equal(g.commitment, commitment);
 });

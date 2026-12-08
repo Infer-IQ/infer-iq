@@ -81,6 +81,7 @@ export type MatchView = {
   phase: "opening" | "playing" | "verifying" | "results";
   cards: Candidate[];
   history: PublicClue[];
+  archiveNotes?: { target: string; card: string; text: string }[];
   info: number;
   commitment: string;
   result: Result | null;

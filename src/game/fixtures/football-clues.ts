@@ -13,6 +13,91 @@ const R4 = [4] as const;
  * editorial verification before new clubs or fact families are introduced.
  */
 export const FOOTBALL_CLUE_DEFINITIONS = [
+  // UEFA season brackets. Membership is restricted to clubs in this prototype deck.
+  {
+    id: "clue_euro_finals_2000s", family: "history", factKey: "campaign:euro_finals_2000s",
+    text: "Played a European Cup final in the 2000s.",
+    predicate: { kind: "campaign", clubs: ["fc_arsenal", "fc_liverpool", "fc_barcelona", "fc_real_madrid", "fc_ac_milan", "fc_juventus", "fc_bayern_munich", "fc_bayer_leverkusen", "fc_monaco"] },
+    allowedRounds: [1], validation: "curated",
+  },
+  {
+    id: "clue_euro_finals_2010s", family: "history", factKey: "campaign:euro_finals_2010s",
+    text: "Played a European Cup final in the 2010s.",
+    predicate: { kind: "campaign", clubs: ["fc_liverpool", "fc_barcelona", "fc_real_madrid", "fc_atletico_madrid", "fc_inter_milan", "fc_juventus", "fc_bayern_munich", "fc_borussia_dortmund"] },
+    allowedRounds: [1], validation: "curated",
+  },
+  {
+    id: "clue_last_eight_2012", family: "history", factKey: "campaign:last_eight_2012",
+    text: "Reached the 2011/12 Champions League quarter-finals.",
+    predicate: { kind: "campaign", clubs: ["fc_marseille", "fc_bayern_munich", "fc_ac_milan", "fc_barcelona", "fc_real_madrid"] },
+    allowedRounds: [2], validation: "curated",
+  },
+  {
+    id: "clue_lisbon_2020", family: "history", factKey: "campaign:lisbon_2020",
+    text: "Reached the Champions League’s final eight in Lisbon.",
+    predicate: { kind: "campaign", clubs: ["fc_psg", "fc_bayern_munich", "fc_atletico_madrid", "fc_manchester_city", "fc_barcelona"] },
+    allowedRounds: [2], validation: "curated",
+  },
+  {
+    id: "clue_last_eight_2004", family: "history", factKey: "campaign:last_eight_2004",
+    text: "Reached the 2003/04 Champions League quarter-finals.",
+    predicate: { kind: "campaign", clubs: ["fc_arsenal", "fc_ac_milan", "fc_monaco", "fc_real_madrid"] },
+    allowedRounds: [2, 4], validation: "curated",
+  },
+  {
+    id: "clue_last_four_1991", family: "history", factKey: "campaign:last_four_1991",
+    text: "Reached the 1990/91 European Cup semi-finals.",
+    predicate: { kind: "campaign", clubs: ["fc_marseille", "fc_bayern_munich"] },
+    allowedRounds: [4], validation: "curated",
+  },
+  {
+    id: "clue_last_four_2002", family: "history", factKey: "campaign:last_four_2002",
+    text: "Reached the 2001/02 Champions League semi-finals.",
+    predicate: { kind: "campaign", clubs: ["fc_bayer_leverkusen", "fc_barcelona", "fc_real_madrid"] },
+    allowedRounds: [2, 4], validation: "curated",
+  },
+  {
+    id: "clue_last_four_2005", family: "history", factKey: "campaign:last_four_2005",
+    text: "Reached the 2004/05 Champions League semi-finals.",
+    predicate: { kind: "campaign", clubs: ["fc_liverpool", "fc_ac_milan"] },
+    allowedRounds: [4], validation: "curated",
+  },
+  {
+    id: "clue_last_four_2010", family: "history", factKey: "campaign:last_four_2010",
+    text: "Reached the 2009/10 Champions League semi-finals.",
+    predicate: { kind: "campaign", clubs: ["fc_bayern_munich", "fc_barcelona", "fc_inter_milan"] },
+    allowedRounds: [2, 4], validation: "curated",
+  },
+  {
+    id: "clue_last_four_2013", family: "history", factKey: "campaign:last_four_2013",
+    text: "Reached the 2012/13 Champions League semi-finals.",
+    predicate: { kind: "campaign", clubs: ["fc_borussia_dortmund", "fc_real_madrid", "fc_bayern_munich", "fc_barcelona"] },
+    allowedRounds: [2, 4], validation: "curated",
+  },
+  {
+    id: "clue_last_four_2016", family: "history", factKey: "campaign:last_four_2016",
+    text: "Reached the 2015/16 Champions League semi-finals.",
+    predicate: { kind: "campaign", clubs: ["fc_manchester_city", "fc_real_madrid", "fc_atletico_madrid", "fc_bayern_munich"] },
+    allowedRounds: [2, 4], validation: "curated",
+  },
+  {
+    id: "clue_last_four_2017", family: "history", factKey: "campaign:last_four_2017",
+    text: "Reached the 2016/17 Champions League semi-finals.",
+    predicate: { kind: "campaign", clubs: ["fc_monaco", "fc_juventus", "fc_atletico_madrid", "fc_real_madrid"] },
+    allowedRounds: [2, 4], validation: "curated",
+  },
+  {
+    id: "clue_last_four_2020", family: "history", factKey: "campaign:last_four_2020",
+    text: "Reached the 2019/20 Champions League semi-finals.",
+    predicate: { kind: "campaign", clubs: ["fc_psg", "fc_bayern_munich"] },
+    allowedRounds: [4], validation: "curated",
+  },
+  {
+    id: "clue_munich_final_1997", family: "history", factKey: "campaign:munich_final_1997",
+    text: "Played the 1997 Champions League final in Munich.",
+    predicate: { kind: "campaign", clubs: ["fc_juventus", "fc_borussia_dortmund"] },
+    allowedRounds: R4, validation: "curated",
+  },
   // Round 1 — useful broad information (5–9 matches in the 15-card pool).
   {
     id: "clue_r1_country_england_germany_france",
@@ -47,20 +132,6 @@ export const FOOTBALL_CLUE_DEFINITIONS = [
     family: "colors", factKey: "traditional_color:white",
     text: "White is a traditional home colour.",
     predicate: { kind: "color", values: ["white"], mode: "any" },
-    allowedRounds: R1, validation: "curated",
-  },
-  {
-    id: "clue_r1_founded_before_1900",
-    family: "history", factKey: "founded:before_1900",
-    text: "Founded before 1900.",
-    predicate: { kind: "founded", maxInclusive: 1899 },
-    allowedRounds: R1, validation: "curated",
-  },
-  {
-    id: "clue_r1_founded_1900_or_later",
-    family: "history", factKey: "founded:1900_or_later",
-    text: "Founded in 1900 or later.",
-    predicate: { kind: "founded", minInclusive: 1900 },
     allowedRounds: R1, validation: "curated",
   },
   {
@@ -171,20 +242,6 @@ export const FOOTBALL_CLUE_DEFINITIONS = [
     allowedRounds: R2, validation: "curated",
   },
   {
-    id: "clue_r2_founded_1900s",
-    family: "history", factKey: "founded:1900_1909",
-    text: "Founded between 1900 and 1909.",
-    predicate: { kind: "founded", minInclusive: 1900, maxInclusive: 1909 },
-    allowedRounds: R2, validation: "curated",
-  },
-  {
-    id: "clue_r2_founded_1890s",
-    family: "history", factKey: "founded:1890_1899",
-    text: "Founded in the 1890s.",
-    predicate: { kind: "founded", minInclusive: 1890, maxInclusive: 1899 },
-    allowedRounds: R2, validation: "curated",
-  },
-  {
     id: "clue_r2_national_capital",
     family: "geography", factKey: "city:national_capital",
     text: "Based in a national capital.",
@@ -286,48 +343,6 @@ export const FOOTBALL_CLUE_DEFINITIONS = [
     family: "colors", factKey: "traditional_colors:blue_white",
     text: "Traditionally wears blue and white.",
     predicate: { kind: "color", values: ["blue", "white"], mode: "all" },
-    allowedRounds: R4, validation: "curated",
-  },
-  {
-    id: "clue_r4_founded_before_1890",
-    family: "history", factKey: "founded:before_1890",
-    text: "Founded before 1890.",
-    predicate: { kind: "founded", maxInclusive: 1889 },
-    allowedRounds: R4, validation: "curated",
-  },
-  {
-    id: "clue_r4_founded_1890_to_1898",
-    family: "history", factKey: "founded:1890_1898",
-    text: "Founded between 1890 and 1898.",
-    predicate: { kind: "founded", minInclusive: 1890, maxInclusive: 1898 },
-    allowedRounds: R4, validation: "curated",
-  },
-  {
-    id: "clue_r4_founded_1899",
-    family: "history", factKey: "founded:1899",
-    text: "Founded in 1899.",
-    predicate: { kind: "founded", minInclusive: 1899, maxInclusive: 1899 },
-    allowedRounds: R4, validation: "curated",
-  },
-  {
-    id: "clue_r4_founded_1900_to_1904",
-    family: "history", factKey: "founded:1900_1904",
-    text: "Founded between 1900 and 1904.",
-    predicate: { kind: "founded", minInclusive: 1900, maxInclusive: 1904 },
-    allowedRounds: R4, validation: "curated",
-  },
-  {
-    id: "clue_r4_founded_1905_to_1909",
-    family: "history", factKey: "founded:1905_1909",
-    text: "Founded between 1905 and 1909.",
-    predicate: { kind: "founded", minInclusive: 1905, maxInclusive: 1909 },
-    allowedRounds: R4, validation: "curated",
-  },
-  {
-    id: "clue_r4_founded_after_1910",
-    family: "history", factKey: "founded:after_1910",
-    text: "Founded after 1910.",
-    predicate: { kind: "founded", minInclusive: 1911 },
     allowedRounds: R4, validation: "curated",
   },
   {

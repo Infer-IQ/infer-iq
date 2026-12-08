@@ -4,7 +4,7 @@ import type { Action, MatchView, Seat } from "./types.ts";
 
 // Fixed football knowledge is independent of every live match. Lookups below use
 // only clues already visible to this seat, against names in its own shortlist.
-const index = buildIndex([...legacyCatalog, ...catalog]);
+const index = buildIndex([...catalog, ...legacyCatalog]);
 export function decisions(
   v: MatchView,
   seats: Seat[],
@@ -18,7 +18,7 @@ export function decisions(
       (c) =>
         c.id !== own.card &&
         v.history
-          .filter((h) => h.target === target)
+          .filter((h) => h.target === target && index.has(h.id))
           .every((h) => index.get(h.id)?.includes(c.id)) &&
         (own.intel?.target !== target || own.intel.possible.includes(c.id)),
     );
@@ -47,7 +47,7 @@ export function decisions(
   if (!targets.length) return [];
   if (step === "intel") {
     const target = targets[targets.length - 1],
-      clue = v.history.find((c) => c.target === target.id);
+      clue = v.history.find((c) => c.target === target.id && index.has(c.id));
     if (strategy === "IQ-02" && target.choices.length >= 3)
       return [
         {

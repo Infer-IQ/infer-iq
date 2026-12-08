@@ -1,3 +1,4 @@
+import { presentRoom } from "./public-clues.ts";
 import { randomBytes } from "node:crypto";
 import { rate, rating } from "openskill";
 import { database, limit, write, type Database } from "./db.ts";
@@ -5,6 +6,7 @@ import { balance, hash, journal } from "./accounts.ts";
 import {
   addAgent,
   begin,
+  refreshPendingOffers,
   makeRoom,
   makeSeat,
   playerAction,
@@ -23,7 +25,9 @@ export async function readRoom(db: Database, code: string) {
     })
   ).rows[0];
   requireRule(row, "Room not found. Check the invitation code.", 404);
-  return JSON.parse(String(row.body)) as LiveRoom;
+  const room = JSON.parse(String(row.body)) as LiveRoom;
+  refreshPendingOffers(room);
+  return room;
 }
 export async function save(
   db: Database,
@@ -203,7 +207,7 @@ export async function command(
         "That action identifier already exists.",
         409,
       );
-      return view(await readRoom(db, String(seen.room)), id, now);
+      return presentRoom(view(await readRoom(db, String(seen.room)), id, now));
     }
     await limit(db, "commands/" + id, 100, 60000);
     let r: LiveRoom;
@@ -318,7 +322,7 @@ export async function command(
       sql: "INSERT INTO commands VALUES(?,?,?,?)",
       args: [id, key, fingerprint, r.code],
     });
-    return view(r, id, now);
+    return presentRoom(view(r, id, now));
   });
 }
 export async function snapshot(
@@ -346,5 +350,5 @@ export async function snapshot(
   }
   const version = visibleVersion(r, spectator ? null : id);
   if (since === version) return { unchanged: true, now: Date.now(), version };
-  return view(r, id, Date.now(), spectator);
+  return presentRoom(view(r, id, Date.now(), spectator));
 }
