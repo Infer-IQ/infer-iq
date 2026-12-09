@@ -550,6 +550,17 @@ export async function marketWork(code: string, leaseToken?: string) {
     await persist();
   }
   const cu = ComputeBudgetProgram.setComputeUnitLimit({ units: 1200000 });
+  // Adopt settled arena jobs under the existing lease and preserve their signed journals.
+  if (process.env.INFER_RECYCLE_SETTLED_LP === "1" && j.phase === "CLAIMABLE" &&
+      j.continuous && !j.recycling && j.budget && room.mode === "arena" && !room.engineering) {
+    const bh = await connection.getLatestBlockhash("finalized");
+    const message = new Transaction({ feePayer: authority, recentBlockhash: bh.blockhash }).add(cu).compileMessage();
+    const fee = (await connection.getFeeForMessage(message)).value;
+    requireRule(fee !== null && fee > 0 && fee <= 10000, "Unverified LP recovery fee.", 503);
+    j.recycling = {complete: false, skipped: [], feePerLeg: fee};
+    j.budget.lamports += fee * j.groups.reduce((sum, group) => sum + group.legs.length, 0);
+    await persist();
+  }
   if (j.phase === "CLAIMABLE" && j.recycling && !j.recycling.complete) {
     for (const leg of j.groups.flatMap((group) => group.legs)) {
       const key = "lp/" + leg.address;

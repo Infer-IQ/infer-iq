@@ -303,10 +303,13 @@ export async function work() {
            : "COALESCE(json_extract(r.body,'$.engineering'),0)=0"
        }
          AND (r.status='preparing' OR m.state NOT IN ('CANCELLED','CLAIMABLE','FAILED') OR
-              (m.state='CLAIMABLE' AND json_extract(m.body,'$.recycling.complete')=0))
+              (m.state='CLAIMABLE' AND (json_extract(m.body,'$.recycling.complete')=0 OR
+                (${process.env.INFER_RECYCLE_SETTLED_LP === "1" ? 1 : 0}=1
+                 AND json_extract(m.body,'$.continuous')=1 AND json_type(m.body,'$.recycling') IS NULL
+                 AND json_extract(r.body,'$.mode')='arena'))))
          AND NOT EXISTS (SELECT 1 FROM operations hold WHERE hold.key='market-hold/'||m.match)
          AND COALESCE(json_extract(lease.value,'$.until'),0) <= unixepoch('subsec')*1000
-       ORDER BY COALESCE(json_extract(lease.value,'$.until'),0),COALESCE(m.updated,r.updated) LIMIT 4`,
+       ORDER BY (m.state='CLAIMABLE'),COALESCE(json_extract(lease.value,'$.until'),0),COALESCE(m.updated,r.updated) LIMIT 4`,
     )
   ).rows;
   if (!jobs.length) return;

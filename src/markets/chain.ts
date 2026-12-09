@@ -6,6 +6,7 @@ import {
 } from "@solana/spl-token";
 import { GENESIS, MINT, PROGRAM, PUBLIC_RPC } from "./model.ts";
 import { requireRule } from "../live/types.ts";
+import { devnetSelector, heliusTransport } from "./devnet-provider.ts";
 
 const modules = createRequire(import.meta.url);
 const { PmAmmClient, PROTOCOL_DAO } = modules(
@@ -14,16 +15,7 @@ const { PmAmmClient, PROTOCOL_DAO } = modules(
 export const protocolDao = PROTOCOL_DAO;
 export const program = new PublicKey(PROGRAM),
   mint = new PublicKey(MINT);
-let shared: Connection | undefined;
-export async function checkedChain() {
-  const connection = (shared ??= new Connection(
-    process.env.SOLANA_DEVNET_RPC || PUBLIC_RPC,
-    {
-      commitment: "confirmed",
-      disableRetryOnRateLimit: true,
-      confirmTransactionInitialTimeout: 35000,
-    },
-  ));
+async function verifyChain(connection: Connection) {
   const [genesis, accounts] = await Promise.all([
     connection.getGenesisHash(),
     connection.getMultipleAccountsInfo(
@@ -46,6 +38,41 @@ export async function checkedChain() {
     now,
     client: PmAmmClient.readOnly(connection, program, mint),
   };
+}
+let select: (() => ReturnType<typeof verifyChain>) | undefined;
+const config = {
+  commitment: "confirmed",
+  disableRetryOnRateLimit: true,
+  confirmTransactionInitialTimeout: 35000,
+} as const;
+
+export function verifyHeliusDevnet(endpoint: string) {
+  const primary = new Connection(PUBLIC_RPC, {
+    ...config,
+    fetch: heliusTransport(endpoint),
+  });
+  return verifyChain(primary);
+}
+
+export function checkedChain() {
+  if (!select) {
+    const endpoint = process.env.INFER_HELIUS_DEVNET_RPC;
+    const fallback = new Connection(
+      endpoint ? PUBLIC_RPC : process.env.SOLANA_DEVNET_RPC || PUBLIC_RPC,
+      config,
+    );
+    if (endpoint) {
+      const primary = new Connection(PUBLIC_RPC, {
+        ...config,
+        fetch: heliusTransport(endpoint),
+      });
+      select = devnetSelector(
+        () => verifyChain(primary),
+        () => verifyChain(fallback),
+      );
+    } else select = () => verifyChain(fallback);
+  }
+  return select();
 }
 export async function funds(
   connection: Connection,

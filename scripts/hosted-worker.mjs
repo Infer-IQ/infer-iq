@@ -32,4 +32,17 @@ if (process.env.INFER_MARKETS === "1") {
   }
 }
 delete process.env.INFER_BUILDER_KEY_JSON;
+if (process.env.INFER_HELIUS_DEVNET_RPC) {
+  const { verifyHeliusDevnet, funds } = await import("../src/markets/chain.ts");
+  try {
+    const { connection, now } = await verifyHeliusDevnet(process.env.INFER_HELIUS_DEVNET_RPC);
+    if (Math.abs(Date.now()/1000-now)>90) throw Error();
+    const { PublicKey } = await import("@solana/web3.js");
+    await funds(connection, new PublicKey(process.env.INFER_BUILDER_ADDRESS), "finalized");
+    console.log("Worker Helius Devnet preflight passed.");
+  } catch {
+    delete process.env.INFER_HELIUS_DEVNET_RPC;
+    console.error("Worker Helius preflight unavailable; using existing Devnet RPC until restart.");
+  }
+}
 await import("./worker.mjs");

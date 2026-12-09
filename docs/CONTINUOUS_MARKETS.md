@@ -45,6 +45,21 @@ Unsigned devnet checks accepted the daily and eight-day deadlines, including the
 
 ## Liquidity, claims and rent
 
+With `INFER_RECYCLE_SETTLED_LP=1`, the production worker also adopts previously
+settled continuous Arena jobs under their existing room lease. Each job keeps
+its original markets and journal. The worker prices a bounded fee allowance,
+simulates each eligible builder redemption and waits for finalized signatures.
+Only reconciled wallet balances count toward subsequent admissions. Engineering
+archives are excluded. Active matches take scheduling priority over recovery.
+
+The optional worker-only `INFER_AUTO_BUILDER_FAUCET=1` requests builder funds
+from the official PREDICT faucet below 301 mock USDC. A database reservation
+prevents concurrent requests. Successful requests are spaced at least six hours
+apart; explicit rate limits and disabled deployments defer another request at
+least a day. An ambiguous response or interrupted request holds further claims
+for reconciliation. Faucet availability and outstanding LP proceeds are never
+credited to the funding budget in advance.
+
 The 12 settled legs of fixture `6D3E194BE2` returned a combined **119.999990 mock USDC** in unsigned simulations. The two official instructions mint the builder's accrued YES/NO entitlements and burn winning tokens for collateral. Aggregate estimated transaction fees were **0.000060000 SOL**. The builder held zero winning tokens before each simulation. The simulated post-claim vaults covered the remaining winning-token supply. Builder LP accounts retained **702,975 lamports apiece**. Newly created builder outcome token accounts had zero rent remaining after claim. Nothing was broadcast. Balances and all historical signatures are unchanged by simulation. [Per-leg account deltas](review/continuous-market-simulations.json)
 
 An additional finalized read of the 18 previously traded winner/identity archive legs found zero external winning-token supply remaining. The archives therefore cannot demonstrate recovery while another winner still holds tokens on-chain. The program burns only the signer's tokens. The new worker additionally simulates the exact redemption, checks the builder gain against the vault debit, verifies collateral coverage for the remaining winning supply, and skips builder accounts holding pre-existing outcome tokens. Local tests include outside winners, equality at exact coverage, and refusal on a one-unit deficit. Recovery is conditional on price movements, LP ownership and solvency. It can return less than the original seed. [External-holder inspection](review/continuous-lp-claims.json) · [Official pm-AMM instruction reference](https://github.com/sparkfun-labs/pm-amm/blob/main/doc/api-reference.md)
